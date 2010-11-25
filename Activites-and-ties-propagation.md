@@ -7,6 +7,8 @@ Hemos hablado todo el rato de que cuando un User recibe una Activity, se la guar
 Está claro que esa descripción es perfectamente razonable si nos limitamos únicamente a mensajes privados entre actores. Sin embargo ... una Activity es algo más general. 
 
 Si tenemos una Activity que es "A *pide ayuda a* B" (entiendo que son algo así) y se lo envía a B con un TTL=2  permitiendole hacer broadcast, si es un Group, hará broadcast, pero si es un User no. ¿Podría ser interesante entender que ciertas Activities pueden ser difundidas (modelado con broadcast_mode) por usuarios a través de sus Ties, que al fin y al cabo, son similares a los de un grupo? El resultado hipotético podría ser "A *pide ayuda a" B y B *le pide su apoyo a* C".
+
+Es interesante porque abajo hago comentarios como *TTL = 1 es similar a "solo mis amigos"*. Sin embargo, no es cierto, pues si soy un User yo no reenviaré nada a mis amigos, únicamente los Group lo harán, en cuyo caso sería más bien *"solo mis miembros"*.
 [/Duda]
 
 ## Tie, Activity and TieActivity
