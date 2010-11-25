@@ -1,1 +1,2 @@
-Welcome to the social_stream wiki!
+* [[Database schema]]
+* [[Activites and ties propagation]]
