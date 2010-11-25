@@ -19,7 +19,7 @@ Dos de los campos más importantes de la tabla TieActivity son *time_to_live* y 
 
 *TTL* o *time_to_live*  modela la profundidad que va a alcanzar nuestro mensaje en la red social. Es el máximo número de saltos que la Activity podrá dar de Agent a Agent. De esta manera definir un TTL = 1 implica que únicamente nuestro primer destinatario lo recibirá, pues únicamente permitimos un salto. Esto es equivalente en las redes sociales actuales a un nivel de privacidad "solo mis amigos". Un TTL = 2 permite que el Agent que reciba en primer lugar la reenvíe ...(aquí me he quedado)
 
-## Propagating the activities: Two phase mecanism
+## Propagating the activities: Two phase mechanism
 
 ### Phase 1: Reaching the potential targets
 #### Agent receives an activity
