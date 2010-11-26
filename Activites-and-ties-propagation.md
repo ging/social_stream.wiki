@@ -52,6 +52,10 @@ A tie is represented with \( t_{abp} \), where:
 * *b* is another actor *B*
 * *p* is a relation defined by *A* (there may be common typical relations defined in the system, but we will use particular ones)
 
+### Prioritary cases
+
+This cases must be supported at November, 30
+
 ### Case 1: A sends a private message to B
 #### [TTL=1, broadcast_mode=1]
 
@@ -74,7 +78,7 @@ A tie is represented with \( t_{abp} \), where:
 <tr>
 <td>2</td>
 <td>false</td>
-<td> \( t_{baq} \) </td>
+<td> \( t_{bap} \) </td>
 </tr>
 
 </table>
@@ -95,7 +99,7 @@ A tie is represented with \( t_{abp} \), where:
 <tr>
 <td>1</td>
 <td>true</td>
-<td> \( t_{gar} \) </td>
+<td> \( t_{gap} \) </td>
 </tr>
 
 <tr>
@@ -127,38 +131,23 @@ A tie is represented with \( t_{abp} \), where:
 <tr>
 <td>2</td>
 <td>false</td>
-<td> \( t_{gar} \) </td>
+<td> \( t_{gap} \) </td>
 </tr>
 
 </table>
 
-### Case X: A group sends a private message to another Group
-To a Group through another group maybe?
+### Case X: A a posts a photo to friend B. All friends of A and B can see the photo. Others cannot.
 [IMAGE]
 
-### Case X:A makes a post to B that can be accessed by some set of User B contacts
+A has [ B, C ] as friend
 
-A has B as friend
+B has [ A, D ] as amigo
 
-B has A as amigo and should receive the tie
+A posts a photo to B as friend
 
-C has A as pana and should receive the tie
+[A, B, C, D] receive the photo
 
-D has A as ignore and should not receive the tie
-
-B has E as amigo
-
-E has B as colega and should receive the tie
-
-B has F as amigo
-
-F has B as ignore and should not receive the tie
-
-B has not G as amigo
-
-G has B as colega and should not receive the tie
-
-[IMAGE]
+E cannot see the foto
 
 <table>
 
@@ -177,30 +166,137 @@ G has B as colega and should not receive the tie
 <tr>
 <td>2</td>
 <td>false</td>
-<td> \( t_{baa} \) </td>
+<td> \( t_{acf} \) </td>
 </tr>
 
 <tr>
 <td>3</td>
 <td>false</td>
-<td> \( t_{cap} \) </td>
+<td> \( t_{baa} \) </td>
 </tr>
 
 <tr>
 <td>4</td>
 <td>false</td>
-<td> \( t_{ebc} \) </td>
+<td> \( t_{bda} \) </td>
 </tr>
-
 
 </table>
 
 
-### Case X: User A makes a post to User B that can be accessed by everybody
+### Group cases
+
+
+### Other cases
+
+These cases are not currently implemented in any social network system.
+
+### Case X: A group sends a private message to another Group
+To a Group through another group maybe?
 [IMAGE]
 
-### Case X: 
+### Case X:A makes a post to B about a party that must not be seen by boss
+
+A has B as party
+
+B has A as juerga
+
+A has C as boss
+
+B has C as boss
+
+C has A as employee
+
+C has B as employee
+
+A post B a photo about party
+
+B should receive photo
+
+C should not receive photo
+
 [IMAGE]
 
-### Case X: 
+<table>
+
+<tr>
+<th>id</th>
+<th>original?</th>
+<th>tie</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>true</td>
+<td> \( t_{abp} \) </td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>false</td>
+<td> \( t_{baj} \) </td>
+</tr>
+
+</table>
+
+### Case X:A makes a post to B about a party that must be seen by other party friends, but not be seen by boss
+
+A has [ B, D ] as party
+
+B has [ A, E ] as juerga
+
+A has C as boss
+
+B has C as boss
+
+C has A as employee
+
+C has B as employee
+
+D has A as fiestero
+
+E has B as colega
+
+A post B a photo about party
+
+[ B, D, E ] should receive photo
+
+C should not receive photo
+
 [IMAGE]
+
+<table>
+
+<tr>
+<th>id</th>
+<th>original?</th>
+<th>tie</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>true</td>
+<td> \( t_{abp} \) </td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>false</td>
+<td> \( t_{baj} \) </td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>false</td>
+<td> \( t_{daf} \) </td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>false</td>
+<td> \( t_{bec} \) </td>
+</tr>
+
+</table>
+
+
