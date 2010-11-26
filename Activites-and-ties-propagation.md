@@ -48,11 +48,11 @@ Dos de los campos más importantes de la tabla TieActivity son *time_to_live* y 
 
 A tie is represented with \( t_{abp} \), where:
 
-* *a* is an actor
-* *b* is another actor
-* *p* is a relation defined by *a* (there may be common typical relations defined in the system, but we will use particular ones)
+* *a* is an actor *A*
+* *b* is another actor *B*
+* *p* is a relation defined by *A* (there may be common typical relations defined in the system, but we will use particular ones)
 
-### Case 1: An user sends a private message to another user
+### Case 1: A sends a private message to B
 #### [TTL=1, broadcast_mode=1]
 
 #### ActivityTies:
@@ -81,18 +81,120 @@ A tie is represented with \( t_{abp} \), where:
 
 [IMAGE]
 
-### Case 2: A group sends a private message to an user
+### Case 2: G sends a private message to A
 [IMAGE]
 
-### Case X: An user sends a private message to a Group
+<table>
+
+<tr>
+<th>id</th>
+<th>original?</th>
+<th>tie</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>true</td>
+<td> \( t_{gar} \) </td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>false</td>
+<td> \( t_{agp} \) </td>
+</tr>
+
+</table>
+
+
+### Case X: A sends a private message to G
 [IMAGE]
+
+<table>
+
+<tr>
+<th>id</th>
+<th>original?</th>
+<th>tie</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>true</td>
+<td> \( t_{agp} \) </td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>false</td>
+<td> \( t_{gar} \) </td>
+</tr>
+
+</table>
 
 ### Case X: A group sends a private message to another Group
 To a Group through another group maybe?
 [IMAGE]
 
-### Case X:User A makes a post to User B that can be accessed by some set of User B contacts
+### Case X:A makes a post to B that can be accessed by some set of User B contacts
+
+A has B as friend
+
+B has A as amigo and should receive the tie
+
+C has A as pana and should receive the tie
+
+D has A as ignore and should not receive the tie
+
+B has E as amigo
+
+E has B as colega and should receive the tie
+
+B has F as amigo
+
+F has B as ignore and should not receive the tie
+
+B has not G as amigo
+
+G has B as colega and should not receive the tie
+
 [IMAGE]
+
+<table>
+
+<tr>
+<th>id</th>
+<th>original?</th>
+<th>tie</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>true</td>
+<td> \( t_{abf} \) </td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>false</td>
+<td> \( t_{baa} \) </td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>false</td>
+<td> \( t_{cap} \) </td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>false</td>
+<td> \( t_{ebc} \) </td>
+</tr>
+
+
+</table>
+
 
 ### Case X: User A makes a post to User B that can be accessed by everybody
 [IMAGE]
