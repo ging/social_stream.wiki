@@ -74,7 +74,7 @@ A tie is represented with \( t_{abp} \), where:
 <tr>
 <td>2</td>
 <td>false</td>
-<td> \( t_{abq} \) </td>
+<td> \( t_{baq} \) </td>
 </tr>
 
 </table>
