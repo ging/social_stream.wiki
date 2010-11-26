@@ -11,13 +11,25 @@ Si tenemos una Activity que es "A *pide ayuda a* B" (entiendo que son algo así)
 Es interesante porque abajo hago comentarios como *TTL = 1 es similar a "solo mis amigos"*. Sin embargo, no es cierto, pues si soy un User yo no reenviaré nada a mis amigos, únicamente los Group lo harán, en cuyo caso sería más bien *"solo mis miembros"*.
 [/Duda]
 
+[atd] Sí, es interesante que los usuarios reenvíen también. Tanto grupos como usuarios (u otro tipo de actores futuros, como serán los eventos) deberían de tratarse con las mismas reglas. Todos pueden "reenviar" las actividades a quien esté interesado en ellas.
+
+En el caso de un usuario, puede recibir un mensaje que es sólo para él, o otro que es para sus amigos y se rebotaría a todos los amigos del receptor.
+
+
 ## Tie, Activity and TieActivity
-[Needs translation] Cuando el agente recibe una Activity o genera una esta tiene asociado un Tie (relación que ha permitido que la acción le haya sido enviada desde otro Agent o que nos permite enviársela) a través de un TieActivity. El TieActivity guardará datos como: ¿ha "leído" el Agent receptor la Activity?, ¿ha borrado el Agent agent la Activity?, ¿es un borrador aún?. De esta manera, el TieActivity actúa como monitor del uso que hace el Agent de la Activity que ha recibido.
+[Needs translation] Cuando un Actor genera o recibe un Activity, ésta tiene asociado un Tie. La Relation de dicho Tie ha permitido que la Activity le haya sido enviada desde otro Actor o que nos permite enviársela. Esta asociación se guarda en un TieActivity. El TieActivity guardará datos como: ¿ha "leído" el Actor receptor la Activity?, ¿ha borrado el Actor la Activity?, ¿es un borrador aún (el borrador quizá debería ir en la activity, quizá sea parecido al TTL)?. De esta manera, el TieActivity actúa como monitor del uso que hace el Agent de la Activity que ha recibido.
+
 [IMAGE]
 
-Dos de los campos más importantes de la tabla TieActivity son *time_to_live* y *broadcast_mode*. Con ambos valores modelamos el alcance teórico de la actividad, es decir, el conjunto de usuarios que potencialmente recibirán la actividad. Ya veremos, en la fase dos, que es posible que estos Agents realmente no deseen recibirla, pero en la primera fase estarán marcados como hipotéticos receptores.
+Dos de los campos más importantes de la tabla TieActivity son *time_to_live* y *broadcast_mode*. Con ambos valores modelamos el alcance teórico de la actividad, es decir, el conjunto de Actores que potencialmente recibirán la actividad. Ya veremos, en la fase dos, que es posible que estos Actors realmente no deseen recibirla, pero en la primera fase estarán marcados como hipotéticos receptores.
 
-*TTL* o *time_to_live*  modela la profundidad que va a alcanzar nuestro mensaje en la red social. Es el máximo número de saltos que la Activity podrá dar de Agent a Agent. De esta manera definir un TTL = 1 implica que únicamente nuestro primer destinatario lo recibirá, pues únicamente permitimos un salto. Esto es equivalente en las redes sociales actuales a un nivel de privacidad "solo mis amigos". Un TTL = 2 permite que el Agent que reciba en primer lugar la reenvíe ...(aquí me he quedado)
+*TTL* o *time_to_live*  modela la profundidad que va a alcanzar nuestro mensaje en la red social. Es el máximo número de saltos que la Activity podrá dar de Agent a Agent. De esta manera definir un TTL = 1 implica que únicamente nuestro primer destinatario lo recibirá, pues únicamente permitimos un salto. Esto es equivalente en las redes sociales actuales a un nivel de privacidad "solo mis amigos". Un TTL = 2 permite que el Agent que reciba en primer lugar la reenvíe a sus contactos, que recibirán la actividad si están interesados en ella.
+
+*broadcast_mode* modela el tipo de difusión que va a tener la Activity. Si el Actor receptor debe guardársela para sí mismo, reenviarla a sus contactos o, a la vez, quedársela y reenviarla. *broadcas_mode* puede tener los siguientes valores:
+0 - nada ??
+1 - guardar
+2 - reenviar al grupo
+3 - guardar y reenviar al grupo
 
 ## Propagating the activities: Two phase mechanism
 
