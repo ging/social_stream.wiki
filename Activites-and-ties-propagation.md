@@ -55,15 +55,15 @@ A tie is represented with \( t_{abp} \), where:
 ### Case 1: An user sends a private message to another user
 #### [TTL=1, broadcast_mode=1]
 
-ActivityTies
+#### ActivityTies:
 
 <table>
 
-<th>
-<td>id<td>
-<td>original?</td>
-<td>tie</td>
-</th>
+<tr>
+<th>id</th>
+<th>original?</th>
+<th>tie</th>
+</tr>
 
 <tr>
 <td>1</td>
@@ -73,7 +73,7 @@ ActivityTies
 
 <tr>
 <td>2</td>
-<td>true</td>
+<td>false</td>
 <td> \( t_{abq} \) </td>
 </tr>
 
