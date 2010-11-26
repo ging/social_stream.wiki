@@ -1,4 +1,3 @@
-
 # Activities and Ties propagation
 [Needs translation] Lo pongo de momento en español porque ya me parece un tema suficientemente lioso como para andar cometiendo errores en la traducción y complicándolo aún más.
 
@@ -49,8 +48,6 @@ Dos de los campos más importantes de la tabla TieActivity son *time_to_live* y 
 
 A tie is represented with \( t_{abp} \), where:
 
-Consider \( x^2 + y^2 \).
-
 * *a* is an actor
 * *b* is another actor
 * *p* is a relation defined by *a* (there may be common typical relations defined in the system, but we will use particular ones)
@@ -60,6 +57,27 @@ Consider \( x^2 + y^2 \).
 
 ActivityTies
 
+<table>
+
+<th>
+<td>id<td>
+<td>original?</td>
+<td>tie</td>
+</th>
+
+<tr>
+<td>1</td>
+<td>true</td>
+<td> \( t_{abp} \) </td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>true</td>
+<td> \( t_{abq} \) </td>
+</tr>
+
+</table>
 
 [IMAGE]
 
