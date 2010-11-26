@@ -1,3 +1,4 @@
+
 # Activities and Ties propagation
 [Needs translation] Lo pongo de momento en español porque ya me parece un tema suficientemente lioso como para andar cometiendo errores en la traducción y complicándolo aún más.
 
@@ -46,8 +47,20 @@ Dos de los campos más importantes de la tabla TieActivity son *time_to_live* y 
 
 ## Use Cases
 
+A tie is represented with \( t_{abp} \), where:
+
+Consider \( x^2 + y^2 \).
+
+* *a* is an actor
+* *b* is another actor
+* *p* is a relation defined by *a* (there may be common typical relations defined in the system, but we will use particular ones)
+
 ### Case 1: An user sends a private message to another user
 #### [TTL=1, broadcast_mode=1]
+
+ActivityTies
+
+
 [IMAGE]
 
 ### Case 2: A group sends a private message to an user
@@ -57,12 +70,13 @@ Dos de los campos más importantes de la tabla TieActivity son *time_to_live* y 
 [IMAGE]
 
 ### Case X: A group sends a private message to another Group
+To a Group through another group maybe?
 [IMAGE]
 
-### Case X: An user send a 
+### Case X:User A makes a post to User B that can be accessed by some set of User B contacts
 [IMAGE]
 
-### Case X: 
+### Case X: User A makes a post to User B that can be accessed by everybody
 [IMAGE]
 
 ### Case X: 
