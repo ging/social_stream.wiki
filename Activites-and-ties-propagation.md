@@ -31,11 +31,13 @@ Dos de los campos más importantes de la tabla TieActivity son *time_to_live* y 
 2 - reenviar al grupo
 3 - guardar y reenviar al grupo
 
-## Propagating the activities: Two phase mechanism
+# Propagating the activities: Two phase mechanism
 
-### Phase 1: Reaching the potential targets
-#### Agent receives an activity
+An idea for propagating activities is composed by two phases
 
+## Phase 1: Reaching the potential targets
+
+### Agent receives an activity
 
 #### Agent generates a new activity
 
@@ -44,7 +46,7 @@ Dos de los campos más importantes de la tabla TieActivity son *time_to_live* y 
 [Needs translation] 
 
 
-## Use Cases
+# Use Cases
 
 A tie is represented with \( t_{abp} \), where:
 
@@ -52,14 +54,13 @@ A tie is represented with \( t_{abp} \), where:
 * *b* is another actor *B*
 * *p* is a relation defined by *A* (there may be common typical relations defined in the system, but we will use particular ones)
 
-### Prioritary cases
+## Prioritary cases
 
 This cases must be supported at November, 30
 
 ### Case 1: A sends a private message to B
-#### [TTL=1, broadcast_mode=1]
 
-#### ActivityTies:
+[TTL=1, broadcast_mode=1]
 
 <table>
 
@@ -83,10 +84,7 @@ This cases must be supported at November, 30
 
 </table>
 
-[IMAGE]
-
 ### Case 2: G sends a private message to A
-[IMAGE]
 
 <table>
 
@@ -112,7 +110,6 @@ This cases must be supported at November, 30
 
 
 ### Case X: A sends a private message to G
-[IMAGE]
 
 <table>
 
@@ -137,7 +134,6 @@ This cases must be supported at November, 30
 </table>
 
 ### Case X: A a posts a photo to friend B. All friends of A and B can see the photo. Others cannot.
-[IMAGE]
 
 A has [ B, C ] as friend
 
@@ -184,18 +180,104 @@ E cannot see the foto
 </table>
 
 
+## Other cases
+
+These cases are not currently implemented in any social network system.
+
+They are based on user-defined relations. Users and group define their own relations, with a custom name, 
+permissions and other characteristics. We must not rely on system-defined relations.
+
+### User cases
+
+#### Case X: Several types of user relations
+
+User A manages two groups of people, friends and work. She shares a photo with party buddies, but does not
+want her work collegues access it.
+
+A has B as friend
+
+A has C as work
+
+A posts a photo with friends
+
+B receives the photo
+
+C cannot see the foto
+
+<table>
+
+<tr>
+<th>id</th>
+<th>original?</th>
+<th>tie</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>true</td>
+<td> \( t_{aaf} \) </td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>false</td>
+<td> \( t_{abf} \) </td>
+</tr>
+
+<tr>
+<td>X</td>
+<td>X</td>
+<td> \( t_{acw} \) </td>
+</tr>
+
+</table>
+
+### Case X: posting on other's wall
+
+A has B as work colleague
+
+B has C as friki collegue
+
+B has D as relative
+
+A posts to B some interesting technical issue about their work
+
+A wants other work collegues has access to her post, the former case
+
+A does not care who more access it
+
+B would want other friki colleagues see this technical post
+
+Solutions:
+
+* B should moderate his wall, setting who can see it (read, activity), who can post to it (create, activity). He could also re-send (re-twit or re-share) some contents to other users or in his wall.
+
+
 ### Group cases
+
+#### Case X: A group sends a private message to another Group
+
+To a Group through another group maybe?
+
+#### Case X: A group publish in its wall for some audience
+
+G has [ A, B, C ] as members
+
+G published something on its wall, only for members.
+
+
+#### Case X: A member publishes a document on the group's wall, only for members
+
+G has [ A, B, C ] as member
+
+A has G as ??
+
+A publishes a document on group's wall, and she wants it to be accessed by G members only
 
 
 ### Other cases
 
-These cases are not currently implemented in any social network system.
-
-### Case X: A group sends a private message to another Group
-To a Group through another group maybe?
-[IMAGE]
-
-### Case X:A makes a post to B about a party that must not be seen by boss
+### Case X:A makes a post to B about a party that must not be seen by her boss
 
 A has B as party
 
@@ -239,7 +321,7 @@ C should not receive photo
 
 </table>
 
-### Case X:A makes a post to B about a party that must be seen by other party friends, but not be seen by boss
+### Case X:A makes a post to B about a party that must be seen by other party friends, but not be seen by her boss
 
 A has [ B, D ] as party
 
