@@ -1,4 +1,4 @@
-# Instalación Global3 & Social Stream 
+# Instalación Global3 y Social Stream 
 
 > Pasos para instalar global3 y Social Stream en una instalación limpia de Ubuntu. 
 
