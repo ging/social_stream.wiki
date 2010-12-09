@@ -54,7 +54,7 @@ Para descargar el codigo fuente del git nos colocamos en el directorio en el que
 
 Para instalar los paquetes necesarios podemos emplear el siguiente script de instalacion:
 <table cellspacing="10" frame="border"><tr><td><b>
-  https://github.com/ging/social_stream/blob/master/bin/social_stream
+  <a href="https://github.com/ging/social_stream/blob/master/bin/social_stream">https://github.com/ging/social_stream/blob/master/bin/social_stream</a>
 </b></td></tr></table>
 
 
