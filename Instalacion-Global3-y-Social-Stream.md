@@ -2,15 +2,15 @@
 
 > Pasos para instalar global3 y Social Stream en una instalación limpia de Ubuntu. 
 
- 1. Requisitos previos
- 2. Instalación para desarrollo
-     1. Base de datos con MySQL
-     2. Servidor de desarrollo
+ 1. <a href="#requisitos">Requisitos previos </a>
+ 2. <a href="#instalacion_desarrollo">Instalación para desarrollo</a>
+     1. <a href="#base_datos">Base de datos con MySQL</a>
+     2. <a href="#servidor_desarrollo">Servidor de desarrollo</a>
 
 **********************************************************************
 
 
-## Requisitos previos
+## <a name="requisitos">Requisitos previos</a>
 
 Máquina con Ubuntu instalado y conexión a internet.
 
@@ -22,7 +22,7 @@ Instalamos ruby y git:
 
 &nbsp;    
 
-## Instalación para desarrollo
+## <a name="instalacion_desarrollo">Instalación para desarrollo</a>
 
 En primer lugar bajamos el código del Global3 y Social stream.
 
@@ -36,12 +36,12 @@ y aceptamos el nombre por defecto que propone y no introducimos contraseña, pue
  En /home/USUARIO/.ssh se han creado un par de ficheros: id_rsa y id_rsa.pub. 
 Ahora tenemos que añadir la clave publica (contenida en id_rsa.pub) a nuestra cuenta de Github.  
 En nuestra cuenta: Configuración > Llaves publicas SSH > Agregar otra llave pública  
-Para mas info consultar: http://help.github.com/linux-key-setup/  
+Para más información podemos consultar la guía de github <a href="http://help.github.com/linux-key-setup/ "> Generating SSH keys (Linux) </a>.  
 Para comprobar que se ha agregado correctamente:  
 <table cellspacing="10" frame="border"><tr><td><b>
   ssh git@github.com
 </b></td></tr></table>
-Si se ha añadido correctamente, nos respondra con un mensaje "You've successfully authenticated".  
+Si se ha añadido correctamente, nos responderá con un mensaje "You've successfully authenticated".  
 
 &nbsp;    
 
@@ -72,7 +72,7 @@ Para tener permisos de lectura/escritura en el repositorio de Social Stream:
 
 &nbsp;    
 
-##Base de datos con MySQL
+##<a name="base_datos">Base de datos con MySQL</a>
 
 En primer lugar, instalamos mysql y la librería para Ruby.
 
@@ -112,7 +112,7 @@ database: global3_development y fijamos user al usuario que tengamos configurado
 
 &nbsp;  
 
-##Servidor de desarrollo
+##<a name="servidor_desarrollo">Servidor de desarrollo</a>
 
 Primero poblamos la base de datos, y aplicamos migraciones:
 <table cellspacing="5" frame="border"><tr><td><b>
