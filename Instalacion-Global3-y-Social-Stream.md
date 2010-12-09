@@ -129,7 +129,8 @@ Arrancamos el servidor ejecutando, por ejemplo:
 
 Probamos que funciona con un navegador (Firefox) abrimos <a href="http://localhost:3000">http://localhost:3000</a>.  
 
-Deberías echar un ojo a los Consejos de desarrollo del VCC.
+También puede resultar de utilidad consultar la siguiente pagina de <a href="http://wiki-isabel.dit.upm.es/wiki/Consejos_de_desarrollo_del_VCC">Consejos de desarrollo del VCC</a>, cuyos consejos son también recomendables
+para el desarrollo de Global3 y Social Stream.
 
 
 
