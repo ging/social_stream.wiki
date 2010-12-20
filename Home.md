@@ -1,6 +1,6 @@
 # Howto
 
-* [[Howto change controllers, models and views]]
+* [[How to change controllers, models and views]]
 
 # Other
 
