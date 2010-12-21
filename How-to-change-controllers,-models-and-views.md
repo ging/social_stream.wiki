@@ -1,3 +1,5 @@
 Social Stream is a [[Rails Engine|http://rails-engines.org/]]. This means that you can customize every single file in `app/`. All you have to do is copy the file from Social Stream to you application's `app/`. Your application's file will take precedence over the original file in Social Stream
 
-To find where Social Stream is installed, you can use `gem which social_stream`
+Social Stream is distributed as a gem. To find where Social Stream is installed, you can use `gem which social_stream`
+
+Note that files copied to your application will not be updated when Social Stream is updated. They will not get new features and bug fixes.
