@@ -32,3 +32,5 @@ Once you know your api key use:
 </tr>
 <table>
 
+![userxml](https://github.com/ging/social_stream/wiki/images/userxml.png)
+
