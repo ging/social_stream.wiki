@@ -5,6 +5,12 @@
 
 # Developer resources
 
+## Social Stream API
+
+* [[Social-Stream t API]]
+
+## Internal programming
+
 * [[Toolbar menu]]
 
 # Other
