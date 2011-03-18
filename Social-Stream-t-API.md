@@ -28,7 +28,7 @@ Once you know your api key use:
 </tr> 
 <tr>
   <td>api/user/user-slug</td>
-  <td>Return the xml for the current identified by user-slug</td>
+  <td>Return the xml for the current user identified by user-slug</td>
 </tr>
 <table>
 
