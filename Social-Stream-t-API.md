@@ -31,5 +31,8 @@ Once you know your api key use:
   <td>Return the xml for the current identified by user-slug</td>
 </tr>
 <table>
+
+Example:
+
 [[/images/userxml.png]]
 
