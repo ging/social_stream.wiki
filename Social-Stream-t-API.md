@@ -32,7 +32,5 @@ Once you know your api key use:
 </tr>
 <table>
 
-Example:
-
 [[/images/userxml.png]]
 
