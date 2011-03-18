@@ -31,5 +31,5 @@ Once you know your api key use:
   <td>Return the xml for the current identified by user-slug</td>
 </tr>
 <table>
-![userxml](https://github.com/ging/social_stream/wiki/images/userxml.png)
+[[/images/userxml.png]]
 
