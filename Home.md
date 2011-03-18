@@ -11,9 +11,14 @@
 
 ## Internal programming
 
+### Model
+
+* [[Database schema]]
+
+### Views
+
 * [[Toolbar menu]]
 
 # Other
 
-* [[Database schema]]
 * [[Future Features and Screenshots]]
