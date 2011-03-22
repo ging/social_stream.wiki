@@ -27,4 +27,5 @@
 
 # Other
 
-* [[Future Features and Screenshots]]
+* [[Screenshots | http://social-stream.dit.upm.es/screenshots]]
+* [[Future Features | Future Features]]
