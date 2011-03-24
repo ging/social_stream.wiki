@@ -19,7 +19,20 @@ Once you know your api key use:
 `http://myssnode.com/api/method/optiones?auth_token=yourtokengoeshere`
 
 ## 4. Current api methods
-### 4.1 Users
+### 4.1 Feeds
+
+<table>
+<tr>
+  <td>api/me/home</td>
+  <td>Return ostatus compliant atom feed for the current user home wall</td>
+</tr> 
+<tr>
+  <td>api/user-slug/home</td>
+  <td>Return ostatus compliant atom feed for the user-slug home wall</td>
+</tr>
+</table>
+
+### 4.2 Users
 
 <table>
 <tr>
@@ -30,9 +43,6 @@ Once you know your api key use:
   <td>api/user/user-slug</td>
   <td>Return the xml for the current user identified by user-slug</td>
 </tr>
-<table>
+</table>
 
 [[/images/userxml.png]]
-
-### 4.2 Feeds
-
