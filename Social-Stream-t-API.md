@@ -34,3 +34,5 @@ Once you know your api key use:
 
 [[/images/userxml.png]]
 
+### 4.2 Feeds
+
