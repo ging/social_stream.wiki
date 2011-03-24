@@ -2,6 +2,7 @@
 
 * [[How to change controllers, models and views]]
 * [[How to deploy social stream to heroku]]
+* [[How to configure oauth providers]]
 
 # Developer resources
 
