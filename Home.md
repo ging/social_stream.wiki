@@ -17,7 +17,7 @@
 
 ### Views
 
-* [[Toolbar menu]]
+* A toolbar method is available to include the toolbar menu in your views. Check the documentation at [[http://rdoc.info/gems/social_stream/SubjectsHelper#toolbar-instance_method]]
 
 ### Themes
 
