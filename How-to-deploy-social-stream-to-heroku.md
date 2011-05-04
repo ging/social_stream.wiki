@@ -20,7 +20,7 @@ Create a new rails application:
 
 Look for your Gemfile and add this line:
 
-`gem 'social-stream'`
+`gem 'social_stream'`
 
 Now run:
 
