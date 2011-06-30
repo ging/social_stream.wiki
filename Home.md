@@ -1,6 +1,6 @@
 # Howtos
 
-* [[How to change controllers, models and views]]
+* [[How to change controllers, models, views, assets, localizations...]]
 * [[How to deploy social stream to heroku]]
 * [[How to configure oauth providers]]
 
