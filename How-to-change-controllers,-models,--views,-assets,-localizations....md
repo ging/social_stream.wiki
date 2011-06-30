@@ -2,4 +2,6 @@ Social Stream is a [[Rails Engine|http://api.rubyonrails.org/classes/Rails/Engin
 
 Social Stream is distributed as a gem. To find where Social Stream is installed, you can use `bundle show social_stream-base`, `bundle show social_stream-documents`, etc.
 
+The same applies to localization messages. Entries in you application's `config/locales/*` take precedence over Social Stream's.
+
 Note that files copied to your application will not be updated when Social Stream is updated. They will not get new features and bug fixes.
