@@ -4,7 +4,7 @@ Social Stream t-API (transmitter API) is the easy to use data api for social str
 
 ## 2. Authentication
 
-Currently t-API is being authenticated trough devise authentication_token.
+Currently t-API is being authenticated through devise authentication_token.
 
 If you want to try the API, visit 
 
