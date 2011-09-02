@@ -18,8 +18,8 @@
 
 ### Views
 
-* A toolbar method is available to include the toolbar menu in your views. Check the documentation at [[http://rdoc.info/gems/social_stream/SubjectsHelper#toolbar-instance_method]]
-* A location method is available to include the location the view is and the levels over it (Base > Messages > New Message, Base > Inbox, etc.). Check the documentation at [[http://rdoc.info/gems/social_stream/LocationHelper#location-instance_method]] 
+* A toolbar method is available to include the toolbar menu in your views. Check the documentation at [[http://rdoc.info/gems/social_stream-base/ToolbarHelper#toolbar-instance_method]]
+* A location method is available to include the location the view is and the levels over it (Base > Messages > New Message, Base > Inbox, etc.). Check the documentation at [[http://rdoc.info/gems/social_stream-base/LocationHelper#location-instance_method]] 
 
 ### Themes
 
