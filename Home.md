@@ -1,37 +1,35 @@
-# Howtos
-
-## Deployment
+# Deployment
 
 * [[How to deploy social stream to heroku]]
 * [[How to configure oauth providers]]
 * [[How to setup the search engine]]
 
 
-## Development
+# Development
 
-### Internal programming
+## Internal programming
 
 * [[How to change controllers, models, views, assets, localizations...]]
 * [[How to add new activity types]]
 
-#### Model
+### Model
 
 * [[Database schema]]
 
-#### Views
+### Views
 
 * A toolbar method is available to include the toolbar menu in your views. Check the documentation at [[http://rdoc.info/gems/social_stream-base/ToolbarHelper#toolbar-instance_method]]
 * A location method is available to include the location the view is and the levels over it (Base > Messages > New Message, Base > Inbox, etc.). Check the documentation at [[http://rdoc.info/gems/social_stream-base/LocationHelper#location-instance_method]] 
 
-#### Themes
+### Themes
 
 * [[CSS Theme]]
 
-### Social Stream API
+## Social Stream API
 
 * [[Social-Stream t API]]
 
-## Other
+# Other
 
 * [[Screenshots | http://social-stream.dit.upm.es/screenshots]]
 * [[Future Features | Future Features]]
