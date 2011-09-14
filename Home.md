@@ -3,7 +3,8 @@
 * [[How to change controllers, models, views, assets, localizations...]]
 * [[How to deploy social stream to heroku]]
 * [[How to configure oauth providers]]
-* [[How to create new activity]]
+* [[How to setup the search engine]]
+
 
 # Developer resources
 
@@ -12,6 +13,8 @@
 * [[Social-Stream t API]]
 
 ## Internal programming
+
+* [[How to create a new activity type]]
 
 ### Model
 
