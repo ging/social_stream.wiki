@@ -14,7 +14,7 @@
 
 ## Internal programming
 
-* [[How to create a new activity type]]
+* [[How to add new activity types]]
 
 ### Model
 
