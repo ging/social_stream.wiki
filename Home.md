@@ -3,7 +3,7 @@
 * [[How to deploy social stream to heroku]]
 * [[How to configure oauth providers]]
 * [[How to setup the search engine]]
-
+* [[How to setup Resque/Redis for background processing]]
 
 # Development
 
