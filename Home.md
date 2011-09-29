@@ -36,5 +36,5 @@
 * [[Decentralized policy]]
 
 ### Future Features
-* [[Header | Future Features]]
+* [[Header | Header Reestructutre]]
 * [[Events | VideoConferences Events]]
