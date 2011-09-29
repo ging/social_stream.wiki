@@ -14,7 +14,8 @@
 
 ### Model
 
-* [[Database schema]]
+* [[Social Stream base Database schema]]
+* [[Social Stream include features (documents & events) Database schema]]
 
 ### Views
 
