@@ -37,4 +37,4 @@
 
 ### Future Features
 * [[Header | Future Features]]
-* [[Eventsr | VideoConferences Events]]
+* [[Events | VideoConferences Events]]
