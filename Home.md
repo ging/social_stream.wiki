@@ -32,6 +32,6 @@
 
 # Other
 
-* [[Screenshots | http://social-stream.dit.upm.es/screenshots]]
+* [[Screenshots | http://social-stream.dit.upm.es/?page_id=6]]
 * [[Future Features | Future Features]]
 * [[Decentralized policy]]
