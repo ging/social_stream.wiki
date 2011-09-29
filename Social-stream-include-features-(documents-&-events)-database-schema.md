@@ -1,0 +1,1 @@
+[[/mockups/database-socialstream-full.png]]

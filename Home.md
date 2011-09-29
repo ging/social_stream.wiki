@@ -14,7 +14,8 @@
 
 ### Model
 
-* [[Database schema]]
+* [[Social Stream base Database schema]]
+* [[Social Stream include features (documents & events) Database schema]]
 
 ### Views
 
@@ -31,6 +32,9 @@
 
 # Other
 
-* [[Screenshots | http://social-stream.dit.upm.es/screenshots]]
-* [[Future Features | Future Features]]
+* [[Screenshots | http://social-stream.dit.upm.es/?page_id=6]]
 * [[Decentralized policy]]
+
+### Future Features
+* [[Header | Header Reestructutre]]
+* [[Events | VideoConferences Events]]
