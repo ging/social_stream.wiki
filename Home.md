@@ -34,7 +34,6 @@
 
 * [[Screenshots | http://social-stream.dit.upm.es/?page_id=6]]
 * [[Decentralized policy]]
-* [[No-techie description]]
 
 #### Future Features
 * [[Header | Header Reestructutre]]
