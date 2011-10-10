@@ -12,12 +12,6 @@ In order to work without any problem make sure NOT to set `START=yes` in `/etc/d
 
 This gem is installed by default when doing `bundle update` as it's included in social_stream gemspec.
 
-IMPORTANT: Right now we are waiting for a new version of thinking-sphinx to be released. To make the engine work properly meanwhile you should add to your Gemfile (before any social_stream requirement is done):
-
-`gem 'thinking-sphinx', :git     => 'git://github.com/freelancing-god/thinking-sphinx.git', :branch  => 'rails3'`
-
-
-
 ## First time running Sphinx
 
 The first time you want to use Sphinx you should rebuild all the index for you models for Sphinx to use them. This is achieved by typing `rake ts:rebuild`. If the server doesn't init just type `rake ts:start`.
