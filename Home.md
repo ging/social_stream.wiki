@@ -19,6 +19,7 @@ sudo apt-get install libxml2-dev libxslt-dev libmagickcore-dev libmagickwand-dev
 
 * [[How to change controllers, models, views, assets, localizations...]]
 * [[How to add new activity types]]
+* [[Documents' paths]]
 
 #### Model
 
