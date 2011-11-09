@@ -6,10 +6,10 @@ You can consider daily updates on project.
 Project recommends gem 'social_stream'
 But you can start old versions and have negative experiences for project.  
 I recommend 
-# gem 'social_stream',  :git => 'git://github.com/ging/social_stream.git'
+### gem 'social_stream',  :git => 'git://github.com/ging/social_stream.git'
 and you can run 
-bundle update 
-rails generate social_stream:install
+### bundle update 
+### rails generate social_stream:install
 commands on project.
 Also you need image magick gem, you must download and install image magick library from 
 http://www.imagemagick.org/script/download.php
