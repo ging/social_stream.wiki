@@ -1,13 +1,13 @@
 Getting Started With Social Stream Presence  
   
 1. <a href="#xmpp_server">Setting up the XMPP Server</a>  
-2. Otro  
+2. <a href="#reverse_proxy">Setting up the Reverse Proxy</a>  
 3. Otro  
 4. Otro  
 
 
 ##
-# <a name="pookie">Setting up the XMPP Server</a>
+# <a name="xmpp_server">Setting up the XMPP Server</a>
 ##  
   
 
@@ -187,7 +187,17 @@ We need to add two new files in this folder: **auth.log** and **scripts.log** wh
 Don't forget to give permissions to ejabberd user to write in auth.log, and give permissions to write in scripts.log to anyone who can execute the scripts.  
   
 
-### &nbsp;&nbsp;6. Mas...   
-Ej
+##
+# <a name="reverse_proxy">Setting up the Reverse Proxy</a>  
+##  
 
-    
+ 
+## First step
+
+The first step introduction:  
+  
+`first step code`  
+  
+First step conclusion. 
+
+   
