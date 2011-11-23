@@ -1,7 +1,14 @@
-##
-## Setting up the XMPP Server 
-##
+Getting Started With Social Stream Presence  
+1. <a href="#xmpp_server">Setting up the XMPP Server</a>
+2. Otro  
+3. Otro  
+4. Otro  
 
+
+##
+# <a name="pookie">Setting up the XMPP Server</a>
+##  
+  
 
 ## Install Ejabberd in UNIX
 
@@ -11,7 +18,6 @@ You must install the ejabberd packet for UNIX:
 
 If you want to work with the Social Stream Presence Ejabberd module to add new features or modify existing, you must install Ejabberd and Erlang/OTP from source, in this case this guide will help you: [Social Stream Presence Development Guide](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide).  
 If you want to run ejabberd in lived mode you must install ejabberd from the sources too. 
-
 
 
 ## Install rest-client gem
