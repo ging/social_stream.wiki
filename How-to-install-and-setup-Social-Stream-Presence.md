@@ -27,6 +27,13 @@ You must install the ejabberd packet for UNIX:
 
 
 
+## Set up Ejabberd
+
+&nbsp;1. Copy **ssconfig_example.cfg** from `social_stream/presence/ejabberd/conf/` to the ejabberd configuration files path: `/etc/ejabberd` by default, and rename it as **ssconfig.cfg**  
+&nbsp;2. Cat  
+&nbsp;&nbsp;&nbsp;2.1. Siberian  
+&nbsp;&nbsp;&nbsp;2.2. Siamese
+
 
 
 
