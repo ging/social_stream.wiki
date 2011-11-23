@@ -63,7 +63,7 @@ And uncomment or add this line `{auth_method, external}.`
 We also need to specify the full path to the authentication script file, so, check that the authentication script located in `social_stream/presence/ejabberd/ejabberd_scripts/authentication_script` has been copied to the scripts path, and if not copy it.  
 Specify the path: `{extauth_program, "/scripts_path/authentication_script"}.`  
 Also we can specify the number of scripts that that will be operating simultaneously.  
-To allow 3: `{extauth_instances, 3}.`  
+For example to allow 3: `{extauth_instances, 3}.`  
 Finally, this section of ejabberd.cfg should look something like this:
 
 ```
@@ -125,6 +125,27 @@ We need to specify the full path to the SSL certificate file and uncomment this 
 ```
 &nbsp;  
 
-&nbsp;&nbsp;&nbsp;2.5. More...   
+&nbsp;&nbsp;3. Edit the file **ssconfig.cfg** that should be located in the ejabberd configuration files path.   
   
+&nbsp;&nbsp;&nbsp;3.1 Specify the domain served by ejabberd  
+`server_domain=social-stream-node.com`    
+
+&nbsp;&nbsp;&nbsp;3.2 Specify the scripts path   
+`scripts_path=/my_scripts_path`  
+
+&nbsp;&nbsp;&nbsp;3.3 API routes: Specify the routes for the API methods, we must replace the `localhost` value with our own domain, if the gem is going to work in local mode (with XMPP and Rails Server in the same machine) the localhost value it's ok.  
+Social Stream Presence allow two different user authentication methods: authentication by user and password (`auth_api=http://localhost/users/sign_in`), and authentication by encrypted cookie (`auth_by_cookie_api=http://localhost/api/me`), if we will use authentication by encrypted cookie we need also specify the cookie name used in the Social Stream rails application:  
+`cookie_name=_rails_server_cookie`  
+
+&nbsp;&nbsp;&nbsp;3.4 Xmpp Server password 
+In order to allow Ejabberd to call the API methods, we need to specify a password:    
+`ejabberd_password=password`  
+We can generate this password with the provided script `social_stream/presence/ejabberd/ejabberd_scripts/development_scripts/generate_random_password` passing the password's length as a parameter.
+
+
+ 
+
+
+
+&nbsp;&nbsp;4. Algo  
     
