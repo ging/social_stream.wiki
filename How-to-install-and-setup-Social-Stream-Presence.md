@@ -193,7 +193,7 @@ Don't forget to give permissions to ejabberd user to write in auth.log, and give
 
 We need to install (if we don't have one) and configure a reverse proxy, to redirect the [BOSH](http://xmpp.org/extensions/xep-0124.html) requests sended to the route /http-bind/ and port 80, to the appropriate ejabberd port.  
 First, we must ensure that http-bind is active on ejabberd and its working fine.  
-Check the ejabberd.cfg file and add the `http_bind` option if it isn't present.  
+Check the ejabberd.cfg file and add the `http_bind` option if it isn't present at the **port 5280**.  
   
 ```
 {listen,
@@ -208,6 +208,8 @@ Check the ejabberd.cfg file and add the `http_bind` option if it isn't present.
 
  ]}.
 ```
+  
+If everything works fine, when you visit  you should see a page like this:  
 
 
 
