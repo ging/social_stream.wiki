@@ -137,15 +137,18 @@ We need to specify the full path to the SSL certificate file and uncomment this 
 Social Stream Presence allow two different user authentication methods: authentication by user and password (`auth_api=http://localhost/users/sign_in`), and authentication by encrypted cookie (`auth_by_cookie_api=http://localhost/api/me`), if we will use authentication by encrypted cookie we need also specify the cookie name used in the Social Stream rails application:  
 `cookie_name=_rails_server_cookie`  
 
-&nbsp;&nbsp;&nbsp;3.4 Xmpp Server password 
+&nbsp;&nbsp;&nbsp;3.4 Xmpp Server password   
 In order to allow Ejabberd to call the API methods, we need to specify a password:    
 `ejabberd_password=password`  
 We can generate this password with the provided script `social_stream/presence/ejabberd/ejabberd_scripts/development_scripts/generate_random_password` passing the password's length as a parameter.
 
 
  
+&nbsp;&nbsp;4. Set Up File Permissions  
+The default installation of ejabberd via repository will create an user called `ejabberd`, and the ejabberd server always try to access and execute files with this user.  
+We need to give permissions to the ejabberd user to read all the configuration files (ssconfig.cfg,...) and execute all the scripts located in the scripts path.  
+If the gem is going to work in local mode, the rails application's user needs to get permission too. 
+Some of the scripts required executed commands as sudo, so, we need to do two more steps:
 
 
-
-&nbsp;&nbsp;4. Algo  
     
