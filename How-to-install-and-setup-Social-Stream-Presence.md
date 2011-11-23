@@ -169,6 +169,16 @@ If the gem is going to work in local mode we can replace `(ALL)` for `(ejabberd)
 #Emanagement configuration
 users_require_sudo=user1,user2,... 
 ```
+  
+ 
+### &nbsp;&nbsp;5. Logging  
+Ejabberd stores its log in `/var/log/ejabberd/ejabberd.log` by default.  
+We need to add two new logs in this folder: **auth.log** where the authentication log will be stored, and  **scripts.log** where the scripts log will be stored:  
+`touch /var/log/ejabberd/auth.log`  
+`touch /var/log/ejabberd/scripts.log`  
+  
 
+### &nbsp;&nbsp;6. Mas...   
+Ej
 
     
