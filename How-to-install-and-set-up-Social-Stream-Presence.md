@@ -215,15 +215,18 @@ If everything works fine, when you visit [http://social-stream-node.com:5280/htt
 If you get an error check if the ejabberd module http-bind (mod_http_bind) is included and enabled.  
 
 
-Finally, we have to configure the reverse proxy, there are several options of reverse proxies, in this guide we will explain how to running the reverse proxy with Apache and nginx, but if you choose another option, the config should be very similar.  
+Finally, we have to configure the reverse proxy, there are several options of reverse proxies, in this guide we will explain how to running the reverse proxy with Apache and Nginx, but if you choose another option, the config should be very similar.  
   
 1. Running the reverse proxy with Apache  
 Edit the file /etc/apache2/sites-available/mySocialStreamRailsApp and add the following lines:  
 
 ```
-ProxyRequests Off
-ProxyPass /http-bind/ http://127.0.0.1:5280/
-ProxyPassReverse /http-bind/ http://127.0.0.1:5280/
+<VirtualHost *:80>
+  [...]
+  ProxyRequests Off
+  ProxyPass /http-bind/ http://127.0.0.1:5280/
+  ProxyPassReverse /http-bind/ http://127.0.0.1:5280/
+</VirtualHost>
 ```
   
 &nbsp;&nbsp;&nbsp;&nbsp;2. Running the reverse proxy with Nginx  
@@ -247,6 +250,11 @@ http {
     }
 }
 ```
+
+If everything works fine, when you visit [http://social-stream-node.com/http-bind/](http://social-stream-node.com/http-bind/) you should see again this page:  
+  
+[[/images/sspresence/mod_http_bind_ok.png]]  
+If you get an error check the proxy reverse and your firewall configuration.  
 
 
 
