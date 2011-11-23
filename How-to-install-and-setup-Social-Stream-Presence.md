@@ -26,7 +26,7 @@ You must install the ejabberd packet for UNIX:
  Copy `social_stream/presence/ejabberd/mod_sspresence/mod_sspresence.beam` to ejabberds module path: `/lib/ejabberd/ebin/` by default.
 
 ## Include Scripts
-..... from `social_stream/presence/ejabberd/mod_sspresence/mod_sspresence.beam` to ejabberds module path: `/lib/ejabberd/ebin/` by default.
+We need to copy the scripts located in `social_stream/presence/ejabberd/ejabberd_scripts` to a folder of our choice (for example `/etc/ejabberd/ejabberd_scripts`), from now we will refer to this folder as **scripts_path**.  
 
 
 ## Set up Ejabberd
