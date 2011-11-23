@@ -191,7 +191,26 @@ Don't forget to give permissions to ejabberd user to write in auth.log, and give
 # <a name="reverse_proxy">Setting up the Reverse Proxy</a>  
 ##  
 
- 
+We need to install (if we don't have one) and configure a reverse proxy, to redirect the [BOSH](http://xmpp.org/extensions/xep-0124.html) requests sended to the route /http-bind/ and port 80, to the appropriate ejabberd port.  
+First, we must ensure that http-bind is active on ejabberd and its working fine.  
+Check the ejabberd.cfg file and add the `http_bind` option if it isn't present.  
+  
+```
+{listen,
+ [
+ [...]
+{5280, ejabberd_http, [
+			 captcha,
+			 http_bind,
+			 http_poll,
+			 web_admin
+			]}
+
+ ]}.
+```
+
+
+
 ## First step
 
 The first step introduction:  
