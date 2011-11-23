@@ -52,7 +52,12 @@ You must install the ejabberd packet for UNIX:
  ]}.
 ```  
 
-&nbsp;&nbsp;&nbsp;2.2. Otro
+&nbsp;&nbsp;&nbsp;2.2. Define the domain served by ejabberd
+```{hosts, ["social-stream-node.com"]}.```
+
+&nbsp;&nbsp;&nbsp;2.3. Otro
+
+&nbsp;&nbsp;&nbsp;2.4. Otro
 
 
 
