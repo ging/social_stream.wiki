@@ -56,7 +56,38 @@ You must install the ejabberd packet for UNIX:
 &nbsp;&nbsp;&nbsp;2.2. Define the domain served by ejabberd  
 `{hosts, ["social-stream-node.com"]}.`
 
-&nbsp;&nbsp;&nbsp;2.3. Authentication script...    
+&nbsp;&nbsp;&nbsp;2.3. Authentication method  
+We need to change the authentication method from internal (default option) to external, to allow ejabberd to authenticate using an external script. 
+Comment this line `%%{auth_method, internal}.`  
+And uncomment or add this line `{auth_method, external}.`  
+We also need to specify the full path to the authentication script file, so, check that the authentication script located in `social_stream/presence/ejabberd/ejabberd_scripts/authentication_script` has been copied to the scripts path, and if not copy it.  
+Specify the path: `{extauth_program, "/scripts_path/authentication_script"}.`  
+Also we can specify the number of scripts that that will be operating simultaneously.  
+To allow 3: `{extauth_instances, 3}.`  
+Finally, this section of ejabberd.cfg should look something like this:
+
+```
+%%%.   ==============
+%%%'   AUTHENTICATION
+
+%%
+%% auth_method: Method used to authenticate the users.
+%% The default method is the internal.
+%% If you want to use a different method,
+%% comment this line and enable the correct ones.
+%%
+%%{auth_method, internal}.
+
+%%
+%% Authentication using external script
+%% Make sure the script is executable by ejabberd.
+%% Exauth Response Timeout is a extauth module constant and its value is 60 seconds.
+%%
+{auth_method, external}.
+{extauth_program, "/scripts_path/authentication_script"}.
+{extauth_instances, 3}.
+```
+&nbsp;   
 
 &nbsp;&nbsp;&nbsp;2.4. Allow secure communication with [TLS](http://en.wikipedia.org/wiki/Transport_Layer_Security).  
 To allow this feature you need to generate a SSL certificate, if you want to generate a simple self-signed certificate for ejabberd the following instructions will help you:  
