@@ -7,7 +7,10 @@
 
 You must install the ejabberd packet for UNIX:
 
-`sudo apt-get install ejabberd`
+`sudo apt-get install ejabberd`  
+
+If you want to work with the Social Stream Presence Ejabberd module to add new features or modify existing, you must install Ejabberd and Erlang/OTP from source, in this case this guide will help you: Social Stream Presence Development Guide .  
+If you want to run ejabberd in lived mode you must install ejabberd from the sources too. 
 
 
 
