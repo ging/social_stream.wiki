@@ -44,14 +44,11 @@ You must install the ejabberd packet for UNIX:
 %%  
 {modules,  
  [  
-  {mod_adhoc,    []},  
-  {mod_announce, [{access, announce}]}, % recommends mod_adhoc  
-  {mod_blocking,[]}, % requires mod_privacy  
-  {mod_caps,     []},  
-  {mod_vcard,    []},  
+  {mod_...,    []}, 
+  {mod_http_bind, []},  
   {mod_sspresence, []},
   {mod_admin_extra, []},
-  {mod_version,  []}  
+  {mod_...,    []},    
  ]}.
 ```  
 
