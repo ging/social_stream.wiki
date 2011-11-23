@@ -2,14 +2,14 @@
 ## Setting up the XMPP Server
 ## 
 
-## Installing Ejabberd in UNIX
+## Install Ejabberd in UNIX
 
 You must install the ejabberd packet for UNIX:
 
 `sudo apt-get install ejabberd`
 
 
-## Installing rest-client gem
+## Install rest-client gem
 
 `gem install rest-client`
 
