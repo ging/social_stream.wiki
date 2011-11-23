@@ -1,5 +1,5 @@
 Getting Started With Social Stream Presence  
-1. <a href="#xmpp_server">Setting up the XMPP Server</a>
+1. <a href="#xmpp_server">Setting up the XMPP Server</a>  
 2. Otro  
 3. Otro  
 4. Otro  
