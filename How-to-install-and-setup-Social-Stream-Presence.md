@@ -52,12 +52,15 @@ You must install the ejabberd packet for UNIX:
  ]}.
 ```  
 
-&nbsp;&nbsp;&nbsp;2.2. Define the domain served by ejabberd
+&nbsp;&nbsp;&nbsp;2.2. Define the domain served by ejabberd  
 ```{hosts, ["social-stream-node.com"]}.```
 
-&nbsp;&nbsp;&nbsp;2.3. Otro
+&nbsp;&nbsp;&nbsp;2.3. Otro  
 
-&nbsp;&nbsp;&nbsp;2.4. Otro
+&nbsp;&nbsp;&nbsp;2.4. Otro  
+
+&nbsp;&nbsp;&nbsp;2.5. Set the log level. The listeners of SocialStream Ejabberd module notify events by level 4 (info type) traces.  
+```Mod {loglevel, 4}.```
 
 
 
