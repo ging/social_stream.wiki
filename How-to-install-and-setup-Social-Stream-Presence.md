@@ -176,6 +176,7 @@ Ejabberd stores its log in `/var/log/ejabberd/ejabberd.log` by default.
 We need to add two new files in this folder: **auth.log** and **scripts.log** where the authentication log and the scripts log will be stored respectively:    
 `touch /var/log/ejabberd/auth.log`  
 `touch /var/log/ejabberd/scripts.log`  
+    
 Don't forget to give permissions to ejabberd user to write in auth.log, and give permissions to write in scripts.log to anyone who can execute the scripts.  
   
 
