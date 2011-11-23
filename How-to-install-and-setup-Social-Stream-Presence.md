@@ -31,11 +31,12 @@ You must install the ejabberd packet for UNIX:
 
 ## Set up Ejabberd
 
-&nbsp;1. Copy **ssconfig_example.cfg** from `social_stream/presence/ejabberd/conf/` to the ejabberd configuration files path: `/etc/ejabberd` by default, and rename it as **ssconfig.cfg** 
-   
+&nbsp;1. Copy **ssconfig_example.cfg** from `social_stream/presence/ejabberd/conf/` to the ejabberd configuration files path: `/etc/ejabberd` by default, and rename it as **ssconfig.cfg** .  
+&nbsp;&nbsp;      
 &nbsp;2. Edit the file **ejabberd.cfg** located in the ejabberd configuration files path.  
+&nbsp;&nbsp;  
 &nbsp;&nbsp;&nbsp;2.1. Enable Ejabberd Modules   
-Add or uncomment the following lines in the module section:  
+&nbsp;&nbsp;&nbsp;Add or uncomment the following lines in the module section:  
 
 ```
 %%  
@@ -48,8 +49,8 @@ Add or uncomment the following lines in the module section:
   {mod_blocking,[]}, % requires mod_privacy  
   {mod_caps,     []},  
   {mod_vcard,    []},  
-  {mod_sspresence, []},  
-  {mod_admin_extra, []},  
+  {mod_sspresence, []},
+  {mod_admin_extra, []},
   {mod_version,  []}  
  ]}.
 ```  
