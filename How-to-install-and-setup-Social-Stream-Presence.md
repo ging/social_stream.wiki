@@ -90,6 +90,7 @@ We need to specify the full path to the SSL certificate file and uncomment this 
 			{shaper, c2s_shaper},
 			{max_stanza_size, 65536}
 		       ]},  
+[...]
 ```
 &nbsp;  
 
