@@ -31,9 +31,10 @@ You must install the ejabberd packet for UNIX:
 
 ## Set up Ejabberd
 
-&nbsp;1. Copy **ssconfig_example.cfg** from `social_stream/presence/ejabberd/conf/` to the ejabberd configuration files path: `/etc/ejabberd` by default, and rename it as **ssconfig.cfg** .  
-&nbsp;&nbsp;      
-&nbsp;2. Edit the file **ejabberd.cfg** located in the ejabberd configuration files path.  
+### &nbsp;1. Copy **ssconfig_example.cfg** from `social_stream/presence/ejabberd/conf/` to the ejabberd configuration files path: `/etc/ejabberd` by default, and rename it as **ssconfig.cfg** .  
+  
+    
+### &nbsp;2. Edit the file **ejabberd.cfg** located in the ejabberd configuration files path.  
 &nbsp;&nbsp;  
 &nbsp;&nbsp;&nbsp;2.1. Enable Ejabberd Modules   
 &nbsp;&nbsp;&nbsp;Add or uncomment the following lines in the module section:  
@@ -55,7 +56,7 @@ You must install the ejabberd packet for UNIX:
 
 &nbsp;&nbsp;&nbsp;2.2. Define the domain served by ejabberd  
 `{hosts, ["social-stream-node.com"]}.`
-
+  
 &nbsp;&nbsp;&nbsp;2.3. Authentication method  
 We need to change the authentication method from internal (default option) to external, to allow ejabberd to authenticate using an external script. 
 Comment this line `%%{auth_method, internal}.`  
@@ -125,7 +126,7 @@ We need to specify the full path to the SSL certificate file and uncomment this 
 ```
 &nbsp;  
 
-&nbsp;&nbsp;3. Edit the file **ssconfig.cfg** that should be located in the ejabberd configuration files path.   
+### &nbsp;&nbsp;3. Edit the file **ssconfig.cfg** that should be located in the ejabberd configuration files path.   
   
 &nbsp;&nbsp;&nbsp;3.1 Specify the domain served by ejabberd  
 `server_domain=social-stream-node.com`    
@@ -144,17 +145,28 @@ We can generate this password with the provided script `social_stream/presence/e
 
 
  
-&nbsp;&nbsp;4. Set Up File Permissions  
+### &nbsp;&nbsp;4. Set Up File Permissions  
 The default installation of ejabberd via repository will create an user called `ejabberd`, and the ejabberd server always try to access and execute files with this user.  
 We need to give permissions to the ejabberd user to read all the configuration files (ssconfig.cfg,...) and execute all the scripts located in the scripts path.  
-If the gem is going to work in **local mode**, the rails application's user needs to get permission too.
+If the gem is going to work in **local mode**, the rails application's user needs to get permission too.  
 If the gem is going to work in **remote mode** accesing xmpp server via SSH, the user used to login via SSH needs to get permission.  
-Some of the scripts required executed commands as sudo, so, we need to do two more steps (for all users 
+  
+Some of the scripts require to execute commands as sudo, so, we need to do two more steps (for all users 
 except ejabberd):  
-&nbsp;&nbsp;&nbsp;4.1 Allow an user to execute sudo without password 
+&nbsp;&nbsp;&nbsp;4.1 Allow an user to execute sudo without password   
 &nbsp;&nbsp;`sudo visudo`  
+&nbsp;&nbsp;Add this line at the end (change “user” to your username):   
 &nbsp;&nbsp;`user ALL = (ALL) NOPASSWD: ALL`  
-`user` is the user's name , if the gem is going to work in local mode we can replace `(ALL)` for `(ejabberd)` that ensures that the command will be execute as if he were the `ejabberd` user.  
-&nbsp;&nbsp;&nbsp;4.2 Config...  
+  
+If the gem is going to work in local mode we can replace `(ALL)` for `(ejabberd)` that ensures that the command will be execute as if he were the `ejabberd` user.  
+  
+&nbsp;&nbsp;&nbsp;4.2 Allow users to use sudo on Emanagement  
+&nbsp;&nbsp;Add the users allowed to execute emanegement commands as sudo in **ssconfig.cfg**:  
+
+```
+#Emanagement configuration
+users_require_sudo=user1,user2,... 
+```
+
 
     
