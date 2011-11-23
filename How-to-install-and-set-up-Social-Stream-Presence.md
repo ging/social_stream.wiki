@@ -2,8 +2,8 @@ Getting Started With Social Stream Presence
   
 1. <a href="#xmpp_server">Setting up the XMPP Server</a>  
 2. <a href="#reverse_proxy">Setting up the Reverse Proxy</a>  
-3. Otro  
-4. Otro  
+3. <a href="#sstream_presence">Setting up Social Stream Presence </a>  
+4. <a href="#other"> Other configuration features </a>  
 
 
 ##
@@ -255,6 +255,48 @@ If everything works fine, when you visit [http://social-stream-node.com/http-bin
   
 [[/images/sspresence/mod_http_bind_ok.png]]  
 If you get an error check the proxy reverse and your firewall configuration.  
+
+
+##
+# <a name="sstream_presence">Setting up Social Stream Presence</a>
+##
+
+## Initializer
+
+1. Common parameters  
+
+```
+Coming soon
+```
+
+2. Local mode
+
+```
+Coming soon
+```
+
+3. Remote mode
+
+```
+Coming soon
+```
+
+## SSH configuration
+
+```
+Coming soon
+```
+
+## Config Social Stream Presence XMPP Client using Xmpp4r
+
+```
+Coming soon
+```
+
+
+##
+# <a name="other">Other configuration features</a>
+##
 
 
 
