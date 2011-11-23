@@ -37,20 +37,22 @@ You must install the ejabberd packet for UNIX:
 &nbsp;&nbsp;&nbsp;2.1. Enable Ejabberd Modules   
 Add or uncomment the following lines in the module section:  
 
-`%%
-%% Modules enabled in all ejabberd virtual hosts.
-%%
-{modules,
- [
-  {mod_adhoc,    []},
-  {mod_announce, [{access, announce}]}, % recommends mod_adhoc
-  {mod_blocking,[]}, % requires mod_privacy
-  {mod_caps,     []},
-  {mod_vcard,    []},
-  {mod_sspresence, []},
-  {mod_admin_extra, []},
-  {mod_version,  []}
- ]}.`
+```
+%%  
+%% Modules enabled in all ejabberd virtual hosts.  
+%%  
+{modules,  
+ [  
+  {mod_adhoc,    []},  
+  {mod_announce, [{access, announce}]}, % recommends mod_adhoc  
+  {mod_blocking,[]}, % requires mod_privacy  
+  {mod_caps,     []},  
+  {mod_vcard,    []},  
+  {mod_sspresence, []},  
+  {mod_admin_extra, []},  
+  {mod_version,  []}  
+ ]}.
+```  
 
 &nbsp;&nbsp;&nbsp;2.2. Otro
 
