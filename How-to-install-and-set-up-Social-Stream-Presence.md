@@ -287,18 +287,15 @@ Coming soon
 Coming soon
 ```
 
-## Config Social Stream Presence XMPP Client using Xmpp4r
-
-```
-Coming soon
-```
-
 
 ##
 # <a name="other">Other configuration features</a>
 ##
 
-
+* [Social Stream Presence Development Guide](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide)
+* [Emanagement guide](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide)
+* [Connect to Social Stream Chat using an external Xmpp client like Pidgin](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide)
+* [Config a Social Stream Presence XMPP Client using Xmpp4r](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide) 
 
 
 
