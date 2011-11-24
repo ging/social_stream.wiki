@@ -1,6 +1,8 @@
 Social Stream Presence provide everything you need for provide presence and instant messaging services in your social network website, including a complete chat fully integrated with Social Stream.  
 The services architecture is as shown below:  
 
+[[/images/sspresence/main_scheme.jpg]]  
+
 
 Therefore we need, in addition to the web server, a **reverse proxy** and a **xmpp server**.  
 The web and xmpp server can be hosted in the same server, in this case, the gem needs to work in **local mode**, otherwise, the web and xmpp server will be hosted on different servers and the gem will work in **remote mode**.  
