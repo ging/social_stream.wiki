@@ -2,7 +2,7 @@ Getting Started With Social Stream Presence
   
 1. <a href="#xmpp_server">Setting up the XMPP Server</a>  
 2. <a href="#reverse_proxy">Setting up the Reverse Proxy</a>  
-3. <a href="#sstream_presence">Setting up Social Stream Presence </a>  
+3. <a href="#sstream_presence">Install and setting up Social Stream Presence</a>  
 4. <a href="#other"> Other configuration features </a>  
 
 
@@ -147,7 +147,7 @@ We need to specify the full path to the SSL certificate file and uncomment this 
 Social Stream Presence allow two different user authentication methods: authentication by user and password (`auth_api=http://localhost/users/sign_in`), and authentication by encrypted cookie (`auth_by_cookie_api=http://localhost/api/me`), if we will use authentication by encrypted cookie we need also specify the cookie name used in the Social Stream rails application:  
 `cookie_name=_rails_server_cookie`  
 
-&nbsp;&nbsp;&nbsp;3.4 Xmpp Server password   
+&nbsp;&nbsp;&nbsp;<a name="xmpp_password">3.4 Xmpp Server password</a>   
 In order to allow Ejabberd to call the API methods, we need to specify a password:    
 `ejabberd_password=password`  
 We can generate this password with the provided script `social_stream/presence/ejabberd/ejabberd_scripts/development_scripts/generate_random_password` passing the password's length as a parameter.
@@ -259,27 +259,63 @@ If you get an error check the proxy reverse and your firewall configuration.
 
 
 ##
-# <a name="sstream_presence">Setting up Social Stream Presence</a>
-##
+# <a name="sstream_presence">Install and setting up Social Stream Presence</a>
+##  
 
-## Initializer
+At this point we assume that [Social Stream Base](http://rubydoc.info/gems/social_stream-base/frames) is properly installed, otherwise, you must install it following this [instructions](http://rubydoc.info/gems/social_stream-base/frames).  
 
-1. Common parameters  
+
+## Installation
+
+Add to your Gemfile:  
+`gem 'social_stream-presence'`
+
+Then run:  
+`bundle update`
+
+And don’t forget to migrate you database:  
+`rake db:migrate`
+
+
+
+## Initializer  
+You can find the Social Stream Presence initializer at `yourApp/config/initializers/social_stream_presence.rb`  
+
+
+1. Main Parameters
 
 ```
-Coming soon
+#Configures XMPP Server Domain
+  config.domain = "localhost"
+  #Configures Bosh Service Path
+  #config.bosh_service = "http://xmpp-proxy/http-bind"
+  #Configures Authentication Method: "cookie" or "password"
+  config.auth_method = "cookie"
+  #Configures XMPP Server Password
+  config.xmpp_server_password = "password"
+  #Remote or local mode
+  config.remote_xmpp_server = false
+  #Scripts path to execute ejabberd scripts: local or remote
+  config.scripts_path = "/scripts_path"
+  #False to disable Social Stream Presence
+  #config.enable = false
 ```
+  
+In `config.domain` we must put our xmpp server domain (for example _social-stream-node.com_).  
+`config.bosh_service` default value is  `http://root_url/http-bind/` , which should be valid for local mode. For remote mode you must replace root_url by the correct xmpp server domain.  
+By default, the authentication method is by encrypted cookie, but we can change it to allow users login with its password (`config.auth_method = "password"`). This setting only affects the authentication done from the browser, access from external xmpp clients is always done using username and password.  
+In the `config.xmpp_server_password` we must put the same password as we generate in the <a href="#xmpp_password"> 3.4 step Xmpp Server password </a> .  
 
-2. Local mode
+
+&nbsp;&nbsp;2. Remote mode
 
 ```
-Coming soon
-```
-
-3. Remote mode
-
-```
-Coming soon
+  #Parameters for remote mode
+  #SSH Login
+  #config.ssh_domain = "domain"
+  #config.ssh_user = "login"
+  #Comment to allow SSH authentication with key instead of password
+  #config.ssh_password= "password"
 ```
 
 ## SSH configuration
