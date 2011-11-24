@@ -1,5 +1,10 @@
-Getting Started With Social Stream Presence  
-  
+Social Stream Presence provide all that you need to provide presence and instant messaging services in your social network website, including a complete chat fully integrated with Social Stream.  
+The services architecture is as shown below:  
+
+
+
+We are going to install and set up Social Stream Presence step by step:
+
 1. <a href="#xmpp_server">Setting up the XMPP Server</a>  
 2. <a href="#reverse_proxy">Setting up the Reverse Proxy</a>  
 3. <a href="#sstream_presence">Install and setting up Social Stream Presence</a> 
@@ -376,7 +381,7 @@ When another contact is logged in, you should see a box with his avatar in the c
   
 [[/images/sspresence/chatBox1.png]]  
 
-Now we are ready to enjoy with all the features of Social Stream Presence 
+Now we are ready to enjoy with all the features of Social Stream Presence!   
 
  [[/images/sspresence/chatBox4.png]]  
   
