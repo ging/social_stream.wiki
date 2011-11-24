@@ -305,9 +305,9 @@ In `config.domain` we must put our xmpp server domain (for example _social-strea
   
 `config.bosh_service` default value is  `http://root_url/http-bind/` , which should be valid for local mode. For remote mode you must replace root_url by the correct xmpp server domain.  
   
-By default, the authentication method is by encrypted cookie, but we can change it to allow users login with its password (`config.auth_method = "password"`). This setting only affects the authentication done from the browser, access from external xmpp clients is always done using username and password.  
+By default, the authentication method is by encrypted cookie, but we can change it to allow users login with its password (`config.auth_method = "password"`). This setting only affects the authentication performed from the browser, access from external xmpp clients is always perform using username and password.  
   
-In the `config.xmpp_server_password` we must put the same password as we generate in the 3.4 step <a href="#xmpp_password"> Xmpp Server password </a> .  
+In `config.xmpp_server_password` we must put the same password as we generate in the 3.4 step <a href="#xmpp_password"> Xmpp Server password </a> .  
   
 We also need to specify the full path to the script files: `config.scripts_path = "/scripts_path"` , for remote mode we specify the full path where are located the scripts in the xmpp server host.   
   
@@ -318,7 +318,11 @@ or if it will work in remote mode:
 In that case, we must specify the settings for the remote access too.  
 
 
-&nbsp;&nbsp;2. Remote mode
+&nbsp;&nbsp;2. Remote mode  
+  
+The remote access must be provided by SSH, with authentication by user and password or by user and key.    
+If we comment this line `config.ssh_password` , the authentication will performed by user and key automatically.  
+To allow SSH authentication with key instead of password you must include the user's public key into the ssh/authorized_keys list of the xmpp server. This [guide](http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/) could help you.  
 
 ```
   #Parameters for remote mode
