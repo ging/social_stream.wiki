@@ -154,7 +154,7 @@ We can generate this password with the provided script `social_stream/presence/e
 
 
  
-### &nbsp;&nbsp;4. Set Up File Permissions  
+### &nbsp;&nbsp;4. <a name="permissions">Set Up File Permissions</a>  
 The default installation of ejabberd via repository will create an user called `ejabberd`, and the ejabberd server always try to access and execute files with this user.  
 We need to give permissions to the ejabberd user to read all the configuration files (ssconfig.cfg,...) and execute all the scripts located in the scripts path.  
 If the gem is going to work in **local mode**, the rails application's user needs to get permissions too.  
@@ -256,6 +256,8 @@ If everything works fine, when you visit [http://social-stream-node.com/http-bin
 [[/images/sspresence/mod_http_bind_ok2.png]]  
   
 If you get an error check the proxy reverse and your firewall configuration.  
+&nbsp;   
+&nbsp;  
 
 
 ##
@@ -332,12 +334,10 @@ To allow SSH authentication with key instead of password you must include the us
   #Comment to allow SSH authentication with key instead of password
   #config.ssh_password= "password"
 ```
+  
+Remember that `config.ssh_user` is the user who will executed the scripts in the xmpp server host, so, check and verify that this user have permissions to execute the scripts and write in the corresponding logs.
+If you have any issues, read again the 4 step <a href="#permissions"> Set Up File Permissions </a> could help.  
 
-## SSH configuration
-
-```
-Coming soon
-```
 
 
 ##
