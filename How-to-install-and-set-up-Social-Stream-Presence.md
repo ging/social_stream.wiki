@@ -253,7 +253,7 @@ http {
 
 If everything works fine, when you visit [http://social-stream-node.com/http-bind/](http://social-stream-node.com/http-bind/) you should see again this page:  
   
-[[/images/sspresence/mod_http_bind_ok.png]]  
+[[/images/sspresence/mod_http_bind_ok2.png]]  
 If you get an error check the proxy reverse and your firewall configuration.  
 
 
