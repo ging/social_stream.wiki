@@ -2,8 +2,9 @@ Getting Started With Social Stream Presence
   
 1. <a href="#xmpp_server">Setting up the XMPP Server</a>  
 2. <a href="#reverse_proxy">Setting up the Reverse Proxy</a>  
-3. <a href="#sstream_presence">Install and setting up Social Stream Presence</a>  
-4. <a href="#other"> Other configuration features </a>  
+3. <a href="#sstream_presence">Install and setting up Social Stream Presence</a> 
+4. <a href="#working">Get It Working</a>  
+5. <a href="#other"> Other configuration features </a>  
 
 
 ##
@@ -338,8 +339,11 @@ To allow SSH authentication with key instead of password you must include the us
 Remember that `config.ssh_user` is the user who will executed the scripts in the xmpp server host, so, check and verify that this user have permissions to execute the scripts and write in the corresponding logs.
 If you have any issues, read again the 4 step <a href="#permissions"> Set Up File Permissions </a> could help.  
 
+  
+##
+# <a name="working">Get it working</a>
+##  
 
-## Get it working  
 
 Start the ejabberd server  
 `sudo /etc/init.d/ejabberd start`  
