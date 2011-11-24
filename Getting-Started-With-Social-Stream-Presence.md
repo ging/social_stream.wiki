@@ -4,10 +4,12 @@ The services architecture is as shown below:
 
 Therefore we need, in addition to the web server, a **reverse proxy** and a **xmpp server**.  
 The web and xmpp server can be hosted in the same server, in this case, the gem needs to work in **local mode**, otherwise, the web and xmpp server will be hosted on different servers and the gem will work in **remote mode**.  
-We will use [Ejabberd](http://www.ejabberd.im/) as XMPP server, and [Strophe](http://strophe.im/) as javascript xmpp client, Strophe uses [BOSH](http://xmpp.org/extensions/xep-0124.html), a binding of XMPP to HTTP using long polling.  
-Xmpp server communicates with the web server through a REST API, also, the web server can execute commands in the xmpp server remotely (which is not necessary in local mode).  
+We will use [Ejabberd](http://www.ejabberd.im/) as Jabber/XMPP server, and [Strophe](http://strophe.im/) as javascript xmpp client, Strophe uses [BOSH](http://xmpp.org/extensions/xep-0124.html), a binding of XMPP to HTTP using long polling.  
 It will not be necessary to use a specific reverse proxy, [Apache](http://www.apache.org/), [Nginx](http://wiki.nginx.org/Main) or any other will be good.  
+  
+Xmpp server communicates with the web server through a REST API, also, the web server can execute scripts in the xmpp server remotely (which is not necessary in local mode).  
 The scripts provided by Social Stream Presence are written in [ruby](http://www.ruby-lang.org), but any of them can be replaced for another written in the landguage you want.  
+One of this scripts: **emanagement**, provided important functions to manage ejabberd rosters and other features using ejabberdctl, a control interface of ejabberd server, designed to help the administrator control the functioning of the running ejabberd daemon .  
 
 
 
