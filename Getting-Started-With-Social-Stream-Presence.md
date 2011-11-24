@@ -239,7 +239,7 @@ Check the ejabberd.cfg file and add the `http_bind` option if it isn't present a
 If everything works fine, when you visit [http://social-stream-node.com:5280/http-bind/](http://social-stream-node.com:5280/http-bind/) you should see a page like this:  
   
 [[/images/sspresence/mod_http_bind_ok.png]]  
-If you get an error check if the ejabberd module http-bind (mod_http_bind) is included and enabled, and check if the ejabberd server is running, and execute `sudo /etc/init.d/ejabberd start` if isn't.     
+If you get an error check if the ejabberd module http-bind (mod_http_bind) is included and enabled, and check if the ejabberd server is running, if isn't you can start it executing `sudo /etc/init.d/ejabberd start`.     
 &nbsp;    
 
 Finally, we have to configure the reverse proxy, there are several options of reverse proxies, in this guide we will explain how to running the reverse proxy with Apache and Nginx, but if you choose another option, the config should be very similar.  
