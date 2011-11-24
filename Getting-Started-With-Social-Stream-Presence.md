@@ -20,6 +20,7 @@ We are going to install and set up Social Stream Presence step by step:
 5. <a href="#troubles">Troubleshooting</a>
 6. <a href="#other"> Other configuration features </a>  
 
+&nbsp;      
 
 ##
 # <a name="xmpp_server">Setting up the XMPP Server</a>
@@ -35,6 +36,13 @@ You must install the ejabberd packet for UNIX:
 If you want to work with the Social Stream Presence Ejabberd module to add new features or modify existing, you must install Ejabberd and Erlang/OTP from source, in this case this guide will help you: [Social Stream Presence Development Guide](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide).  
 If you want to run ejabberd in lived mode you must install ejabberd from the sources too. 
 
+
+## Install ruby and rubygems
+
+In order to execute the ruby scripts, we need to install ruby in the xmpp server, we also need install rubygems to install gems later.  
+`sudo apt-get install ruby-full`    
+To [install rubygems this guide](http://docs.rubygems.org/read/chapter/3) will help you.  
+  
 
 ## Install rest-client gem
 
