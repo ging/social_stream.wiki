@@ -1,4 +1,4 @@
-Social Stream Presence provide all that you need to provide presence and instant messaging services in your social network website, including a complete chat fully integrated with Social Stream.  
+Social Stream Presence provide everything you need for provide presence and instant messaging services in your social network website, including a complete chat fully integrated with Social Stream.  
 The services architecture is as shown below:  
 
 
