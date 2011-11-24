@@ -147,7 +147,7 @@ We need to specify the full path to the SSL certificate file and uncomment this 
 Social Stream Presence allow two different user authentication methods: authentication by user and password (`auth_api=http://localhost/users/sign_in`), and authentication by encrypted cookie (`auth_by_cookie_api=http://localhost/api/me`), if we will use authentication by encrypted cookie we need also specify the cookie name used in the Social Stream rails application:  
 `cookie_name=_rails_server_cookie`  
 
-&nbsp;&nbsp;&nbsp;<a name="xmpp_password">3.4 Xmpp Server password</a>   
+&nbsp;&nbsp;&nbsp;3.4 <a name="xmpp_password"> Xmpp Server password</a>   
 In order to allow Ejabberd to call the API methods, we need to specify a password:    
 `ejabberd_password=password`  
 We can generate this password with the provided script `social_stream/presence/ejabberd/ejabberd_scripts/development_scripts/generate_random_password` passing the password's length as a parameter.
