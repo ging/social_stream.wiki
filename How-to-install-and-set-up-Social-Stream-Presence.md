@@ -354,7 +354,7 @@ To keep the presence synchronize we need to add this lines to the **deploy.rb** 
 before 'deploy:restart', 'deploy:synchronize_presence'
 
 namespace(:deploy) do
-    task :synchronize_presence do
+  task :synchronize_presence do
     run "cd #{current_path} && bundle exec \"rake presence:synchronize:connections RAILS_ENV=production\""
   end
 end
