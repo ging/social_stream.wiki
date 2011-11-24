@@ -368,9 +368,17 @@ end
 
 If everything works fine, after log in, you should see a chat widget in the home's page toolbar:  
   
-When another contact is logged in, you should see a box with his avatar in the chat widget:
+[[/images/sspresence/chat1.png]]  
+  
+When another contact is logged in, you should see a box with his avatar in the chat widget:  
+  
+[[/images/sspresence/chatBox1.png]]  
 
- 
+Now we are ready to enjoy with all the features of Social Stream Presence 
+
+ [[/images/sspresence/chatBox4.png]]  
+  
+  
 
 
 ##
