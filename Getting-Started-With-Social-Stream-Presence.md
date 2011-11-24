@@ -4,6 +4,11 @@ The services architecture is as shown below:
 
 Therefore we need, in addition to the web server, a **reverse proxy** and a **xmpp server**.  
 The web and xmpp server can be hosted in the same server, in this case, the gem needs to work in **local mode**, otherwise, the web and xmpp server will be hosted on different servers and the gem will work in **remote mode**.  
+We will use [Ejabberd](http://www.ejabberd.im/) as XMPP server, and [Strophe](http://strophe.im/) as javascript xmpp client, Strophe uses [BOSH](http://xmpp.org/extensions/xep-0124.html), a binding of XMPP to HTTP using long polling.  
+Xmpp server communicates with the web server through a REST API, also, the web server can execute commands in the xmpp server remotely (which is not necessary in local mode). 
+
+
+Strophe.js is a JavaScript implementation targeting browser-based clients. It uses BOSH, a binding of XMPP to HTTP using long polling. Strophe.js makes creating real-time web applications easy.
   
 
 We are going to install and set up Social Stream Presence step by step:
