@@ -410,9 +410,9 @@ Now we are ready to enjoy with all the features of Social Stream Presence!
 ##
 # <a name="troubles">Troubleshooting</a>
 ##
-
-Coming soon  
   
+If you contact us [here](https://github.com/ging/social_stream/issues) we will be pleased to help you and answer your questions.  
+
 
 ##
 # <a name="other">Other configuration features</a>
