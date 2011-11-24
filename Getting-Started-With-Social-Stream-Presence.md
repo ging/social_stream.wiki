@@ -192,7 +192,7 @@ except ejabberd):
 &nbsp;&nbsp;Add this line at the end (change “user” to your username):   
 &nbsp;&nbsp;`user ALL = (ALL) NOPASSWD: ALL`  
   
-If the gem is going to work in local mode we can replace `(ALL)` for `(ejabberd)` that ensures that the command will be execute as if he were the `ejabberd` user.  
+For more control, we can replace `(ALL)` for `(ejabberd)` that ensures that the command will be execute as if the user has the `ejabberd` user's permissions.  
   
 &nbsp;&nbsp;&nbsp;4.2 Allow users to use sudo on Emanagement  
 &nbsp;&nbsp;Add the users (remember that it is not necessary to add the ejabberd user) allowed to execute emanegement commands as sudo in **ssconfig.cfg**:  
