@@ -420,11 +420,13 @@ To test the Ejabberd Xmpp Server individually, without the web application, we r
 When you integrate the web application, set the permissions carefully and verify that the users can run the scripts and they can write in the appropriate logs before continue.  
   
 Read log files always help:  
+Ejabberd crash? Read /var/log/ejabberd/ejabberd.log .    
 Authentication issues? Read /var/log/ejabberd/auth.log .  
 What scripts were executed? Read /var/log/ejabberd/scripts.log .  
 If the logs are empty, scripts are not running or the user who execute them dont have permissions to write in the logs.  
   
- 
+If ejabberd crash on start, review ejabberd.cfg file and check if there isn't another ejabberd instance running.  
+  
 
 ##
 # <a name="other">Other configuration features</a>
