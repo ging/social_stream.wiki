@@ -348,7 +348,7 @@ Synchronize rosters (xmpp server buddy lists).
 We need to synchronize the Social Stream Rails Aplication database with Ejabberd database.  
 `bundle exec rake presence:synchronize:rosters`
 
-To keep the presence synchronize we need to add this lines to the **deploy.rb** file:
+To keep the presence synchronize we need to run the **presence:synchronize:connections** rake task before each deployment, for example, if you use capistrano add the next lines to the deploy.rb file could help:
 
 ```
 before 'deploy:restart', 'deploy:synchronize_presence'
