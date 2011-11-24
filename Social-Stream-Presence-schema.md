@@ -1,1 +1,1 @@
-[[/images/sspresence/main_scheme.png]]  
+[[/images/sspresence/main_scheme.jpg]]  
