@@ -16,7 +16,7 @@ We are going to install and set up Social Stream Presence step by step:
 1. <a href="#xmpp_server">Setting up the XMPP Server</a>  
 2. <a href="#reverse_proxy">Setting up the Reverse Proxy</a>  
 3. <a href="#sstream_presence">Install and setting up Social Stream Presence</a> 
-4. <a href="#working">Get It Working</a>  
+4. <a href="#working">Get it Up and Running</a>  
 5. <a href="#troubles">Troubleshooting</a>
 6. <a href="#other"> Other configuration features </a>  
 
@@ -366,7 +366,7 @@ If you have any issues, read again the 4 step <a href="#permissions"> Set Up Fil
 
   
 ##
-# <a name="working">Get it working</a>
+# <a name="working">Get it Up and Running</a>
 ##  
 
 Start the Social Stream Rails Application if you haven't started yet:  
@@ -412,6 +412,8 @@ Now we are ready to enjoy with all the features of Social Stream Presence!
 ##
   
 If you contact us [here](https://github.com/ging/social_stream/issues) we will be pleased to help you and answer your questions.  
+  
+We recommend this guide order to get Social Stream Presence working
 
 
 ##
