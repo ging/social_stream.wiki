@@ -366,6 +366,7 @@ namespace(:deploy) do
 end
 ```
   
+&nbsp;&nbsp;  
 
 If everything works fine, after log in, you should see a chat widget in the home's page toolbar:  
   
