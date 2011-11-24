@@ -39,8 +39,10 @@ If you want to run ejabberd in lived mode you must install ejabberd from the sou
 
 ## Install ruby and rubygems
 
-In order to execute the ruby scripts, we need to install ruby in the xmpp server, we also need install rubygems to install gems later.  
+In order to execute the ruby scripts, we need to install ruby in the xmpp server, we also need install rubygems to install gems later. If you are going to work in local mode you can probably skip this step.  
+  
 `sudo apt-get install ruby-full`    
+  
 To [install rubygems this guide](http://docs.rubygems.org/read/chapter/3) will help you.  
   
 
