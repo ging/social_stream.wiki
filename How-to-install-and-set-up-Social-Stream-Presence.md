@@ -350,12 +350,12 @@ We need to synchronize the Social Stream Rails Aplication database with Ejabberd
 
 To keep the presence synchronize we need to run the **presence:synchronize:connections** rake task before each deployment, for example, if you use capistrano add the next lines to the deploy.rb file could help:
 
-```
+```ruby
 before 'deploy:restart', 'deploy:synchronize_presence'
 
 namespace(:deploy) do
   task :synchronize_presence do
-    run "cd #{current_path} && bundle exec \"rake presence:synchronize:connections RAILS_ENV=production\""
+    run "cd #{current_path} && bundle exec "rake presence:synchronize:connections RAILS_ENV=production""
   end
 end
 ```
