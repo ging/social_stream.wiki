@@ -339,6 +339,28 @@ Remember that `config.ssh_user` is the user who will executed the scripts in the
 If you have any issues, read again the 4 step <a href="#permissions"> Set Up File Permissions </a> could help.  
 
 
+## Get it working  
+
+Start the ejabberd server  
+`sudo /etc/init.d/ejabberd start`  
+  
+Synchronize rosters (xmpp server buddy lists).  
+We need to synchronize the Social Stream Rails Aplication database with Ejabberd database.  
+`bundle exec rake presence:synchronize:rosters`
+
+To keep the presence synchronize we need to add this lines to the **deploy.rb** file:
+
+```
+before 'deploy:restart', 'deploy:synchronize_presence'
+
+namespace(:deploy) do
+    task :synchronize_presence do
+    run "cd #{current_path} && bundle exec \"rake presence:synchronize:connections RAILS_ENV=production\""
+  end
+end
+```
+
+
 
 ##
 # <a name="other">Other configuration features</a>
