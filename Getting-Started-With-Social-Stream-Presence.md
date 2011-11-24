@@ -417,7 +417,7 @@ If you contact us [here](https://github.com/ging/social_stream/issues) we will b
   
 We recommend this order to get Social Stream Presence up and running.  
   
-To test the Ejabberd Xmpp Server individually, without the web application, we recommend connect with a external Xmpp client like Pidgin, this guide explain how to do it: [How to enable Social Stream Chat in external XMPP clients like Pidgin](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide).   
+To test the Ejabberd Xmpp Server individually, without the web application, we recommend connect with a external Xmpp client like Pidgin, this guide explain how to do it: [How to enable Social Stream Chat in external XMPP clients like Pidgin](https://github.com/ging/social_stream/wiki/How-to-enable-Social-Stream-Chat-in-external-XMPP-clients-like-Pidgin).   
   
 When you integrate the web application, set the permissions carefully and verify that the users can run the scripts and they can write in the appropriate logs before continue.  
   
@@ -436,8 +436,8 @@ If ejabberd crash on start, review ejabberd.cfg file and check if there isn't an
 
 * [Social Stream Presence Development Guide](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide)
 * [Emanagement guide](https://github.com/ging/social_stream/wiki/Emanagement-guide)
-* [How to enable Social Stream Chat in external XMPP clients like Pidgin](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide)
-* [Config a Social Stream Presence XMPP Client using Xmpp4r](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide) 
+* [How to enable Social Stream Chat in external XMPP clients like Pidgin](https://github.com/ging/social_stream/wiki/How-to-enable-Social-Stream-Chat-in-external-XMPP-clients-like-Pidgin)
+* [Config a Social Stream Presence XMPP Client using Xmpp4r](https://github.com/ging/social_stream/wiki/Config-a-Social-Stream-Presence-XMPP-Client-using-Xmpp4r) 
 
 
 
