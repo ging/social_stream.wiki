@@ -17,7 +17,8 @@ We are going to install and set up Social Stream Presence step by step:
 2. <a href="#reverse_proxy">Setting up the Reverse Proxy</a>  
 3. <a href="#sstream_presence">Install and setting up Social Stream Presence</a> 
 4. <a href="#working">Get It Working</a>  
-5. <a href="#other"> Other configuration features </a>  
+5. <a href="#troubles">Troubleshooting</a>
+6. <a href="#other"> Other configuration features </a>  
 
 
 ##
@@ -395,6 +396,12 @@ Now we are ready to enjoy with all the features of Social Stream Presence!
   
   
 
+##
+# <a name="troubles">Troubleshooting</a>
+##
+
+Coming soon  
+  
 
 ##
 # <a name="other">Other configuration features</a>
