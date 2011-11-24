@@ -10,7 +10,7 @@ We will use [Ejabberd](http://www.ejabberd.im/) as Jabber/XMPP server, and [Stro
 It will not be necessary to use a specific reverse proxy, [Apache](http://www.apache.org/), [Nginx](http://wiki.nginx.org/Main) or any other will be good.  
   
 Xmpp server communicates with the web server through a REST API, also, the web server can execute scripts in the xmpp server remotely (which is not necessary in local mode). The scripts provided by Social Stream Presence are written in [ruby](http://www.ruby-lang.org), but any of them can be replaced for another written in the landguage you want.  
-One of this scripts: **emanagement**, provided important functions to manage ejabberd rosters and other features using ejabberdctl, a control interface of ejabberd server, designed to help the administrator control the functioning of the running ejabberd daemon. For more information read the [Emanagement guide](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide).  
+One of this scripts: **emanagement**, provided important functions to manage ejabberd rosters and other features using ejabberdctl, a control interface of ejabberd server, designed to help the administrator control the functioning of the running ejabberd daemon. For more information read the [Emanagement guide](https://github.com/ging/social_stream/wiki/Emanagement-guide).  
 
 Shoulders to the wheel!  
 We are going to install and set up Social Stream Presence step by step:
@@ -435,7 +435,7 @@ If ejabberd crash on start, review ejabberd.cfg file and check if there isn't an
 ##
 
 * [Social Stream Presence Development Guide](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide)
-* [Emanagement guide](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide)
+* [Emanagement guide](https://github.com/ging/social_stream/wiki/Emanagement-guide)
 * [How to enable Social Stream Chat in external XMPP clients like Pidgin](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide)
 * [Config a Social Stream Presence XMPP Client using Xmpp4r](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-Development-Guide) 
 
