@@ -168,7 +168,7 @@ We need to specify the full path to the SSL certificate file and uncomment this 
 &nbsp;&nbsp;&nbsp;3.2 Specify the scripts path   
 `scripts_path=/my_scripts_path`  
 
-&nbsp;&nbsp;&nbsp;3.3 API routes: Specify the routes for the API methods, we must replace the `localhost` value with our own domain, if the gem is going to work in local mode (with XMPP and Rails Server in the same machine) the localhost value it's ok.  
+&nbsp;&nbsp;&nbsp;3.3 API routes: Specify the routes for the API methods, we must replace the `localhost` value with our own domain, if the gem is going to work in local mode (with XMPP and Rails Server hosted in the same server) the localhost value it's ok.  
 Social Stream Presence allow two different user authentication methods: authentication by user and password (`auth_api=http://localhost/users/sign_in`), and authentication by encrypted cookie (`auth_by_cookie_api=http://localhost/api/me`), if we will use authentication by encrypted cookie we need also specify the cookie name used in the Social Stream rails application:  
 `cookie_name=_rails_server_cookie`  
 
@@ -238,7 +238,7 @@ If everything works fine, when you visit [http://social-stream-node.com:5280/htt
   
 [[/images/sspresence/mod_http_bind_ok.png]]  
 If you get an error check if the ejabberd module http-bind (mod_http_bind) is included and enabled, and check if the ejabberd server is running, and execute `sudo /etc/init.d/ejabberd start` if isn't.     
-
+&nbsp;    
 
 Finally, we have to configure the reverse proxy, there are several options of reverse proxies, in this guide we will explain how to running the reverse proxy with Apache and Nginx, but if you choose another option, the config should be very similar.  
   
@@ -254,6 +254,7 @@ Edit the file /etc/apache2/sites-available/mySocialStreamRailsApp and add the fo
 </VirtualHost>
 ```
   
+&nbsp;   
 &nbsp;&nbsp;&nbsp;&nbsp;2. Running the reverse proxy with Nginx  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Edit the file /etc/nginx/nginx.conf and add the following lines:  
   
@@ -338,7 +339,7 @@ In `config.xmpp_server_password` we must put the same password as we generate in
   
 We also need to specify the full path to the script files: `config.scripts_path = "/scripts_path"` , for remote mode we specify the full path where are located the scripts in the xmpp server host.   
   
-As mentioned above, we must specify if the Social Stream Presence gem is going to work in local mode (with XMPP and Rails Server in the same machine):  
+As mentioned above, we must specify if the Social Stream Presence gem is going to work in local mode (with XMPP and Rails Server hosted in the same server):  
 `config.remote_xmpp_server = false`  
 or if it will work in remote mode:  
 `config.remote_xmpp_server = true`  
