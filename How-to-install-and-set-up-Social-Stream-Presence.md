@@ -359,7 +359,7 @@ before 'deploy:restart', 'deploy:synchronize_presence'
 
 namespace(:deploy) do
   task :synchronize_presence do
-    run "cd #{current_path} && bundle exec \"rake presence:synchronize:connections RAILS_ENV=production\""
+    run "cd #{current_path} && bundle exec \\"rake presence:synchronize:connections RAILS_ENV=production\\""
   end
 end
 ```
