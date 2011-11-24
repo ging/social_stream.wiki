@@ -344,15 +344,17 @@ If you have any issues, read again the 4 step <a href="#permissions"> Set Up Fil
 # <a name="working">Get it working</a>
 ##  
 
-
+Start the Social Stream Rails Application if you haven't started yet:  
+`rails server`  
+  
 Start the ejabberd server  
 `sudo /etc/init.d/ejabberd start`  
   
 Synchronize rosters (xmpp server buddy lists).  
-We need to synchronize the Social Stream Rails Aplication database with Ejabberd database.  
+We need to synchronize the Social Stream Rails Application database with Ejabberd database.  
 `bundle exec rake presence:synchronize:rosters`
 
-To keep the presence synchronize we need to run the **presence:synchronize:connections** rake task before each deployment, for example, if you use capistrano add the next lines to the deploy.rb file could help:
+To keep the presence synchronize we need to run the **presence:synchronize:connections** rake task before each deployment, for example, if you use capistrano, add the following lines to deploy.rb file could help:
 
 ```ruby
 before 'deploy:restart', 'deploy:synchronize_presence'
@@ -364,6 +366,11 @@ namespace(:deploy) do
 end
 ```
 
+If everything works fine, after log in, you should see a chat widget in the home's page toolbar:  
+  
+When another contact is logged in, you should see a box with his avatar in the chat widget:
+
+ 
 
 
 ##
