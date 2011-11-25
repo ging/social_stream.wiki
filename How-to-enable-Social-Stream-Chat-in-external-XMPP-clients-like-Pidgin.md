@@ -45,9 +45,9 @@ The first time you connect to the server you must accept the SSL certificate:
 [[/images/sspresence/Pidgin3.png]]  
   
   
-That's it! Pick save and you will be logged into Social Stream chat.  
-  
 &nbsp;  
+  
+That's it! Pick save and you will be logged into Social Stream chat.  
   
 [[/images/sspresence/Pidgin6.png]]  
   
