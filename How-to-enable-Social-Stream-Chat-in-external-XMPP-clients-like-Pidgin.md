@@ -37,7 +37,9 @@ Now, **pick the advanced tab**:
 * You can check require SSL for a secure login if you want.  
   
 * Set connect port to **5222**.  
-
+  
+&nbsp;  
+  
 The first time you connect to the server you must accept the certificate:    
   
 [[/images/sspresence/Pidgin3.png]]  
