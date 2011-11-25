@@ -12,7 +12,11 @@ Shoulders to the wheel!
 
 ## Setting up
 
-To start, go to the add accounts menu. When adding an account, you should select the following values:  
+To start, go to the add accounts menu (Accounts -> Manage accounts -> Add).  
+  
+
+
+When adding an account, you should select the following values:  
 
 * For the protocol type, select **XMPP**.  
   
