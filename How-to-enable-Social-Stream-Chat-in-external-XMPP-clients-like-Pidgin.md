@@ -40,7 +40,7 @@ Now, **pick the advanced tab**:
   
 &nbsp;  
   
-The first time you connect to the server you must accept the certificate:    
+The first time you connect to the server you must accept the SSL certificate:    
   
 [[/images/sspresence/Pidgin3.png]]  
   
