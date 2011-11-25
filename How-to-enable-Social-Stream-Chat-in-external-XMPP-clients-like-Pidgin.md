@@ -14,7 +14,7 @@ Shoulders to the wheel!
 
 To start, go to the add accounts menu (Accounts -> Manage accounts -> Add).  
   
-
+[[/images/sspresence/Pidgin1.jpg]]    
 
 When adding an account, you should select the following values:  
 
@@ -31,10 +31,17 @@ For example, if the user is "Jonh Doe", the slug will be "jonh-doe".
 &nbsp;   
     
 Now, **pick the advanced tab**:  
+
+[[/images/sspresence/Pidgin2.jpg]]  
   
 * You can check require SSL for a secure login if you want.  
   
 * Set connect port to **5222**.  
+
+The first time you connect to the server you must accept the certificate:    
+  
+[[/images/sspresence/Pidgin3.jpg]]  
+  
   
 &nbsp;    
   
