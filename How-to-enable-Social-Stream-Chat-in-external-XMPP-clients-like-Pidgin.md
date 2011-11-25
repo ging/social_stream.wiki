@@ -24,7 +24,7 @@ When adding an account, you should select the following values:
 Take a look at [http://demo-social-stream.dit.upm.es/api/me](http://demo-social-stream.dit.upm.es/api/me) , in the slug's tag `<slug>copy me!</slug>` you will find your slug.    
 For example, if the user name is "Jonh Doe", the slug will be "jonh-doe".    
   
-* For the domain, use **"demo-social-stream.dit.upm.es"**  
+* For the domain, use **"demo-social-stream.dit.upm.es"** . 
   
 * For the password, use your Social Stream password.    
   
