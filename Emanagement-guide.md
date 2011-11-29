@@ -11,7 +11,7 @@ We assume that the reader has some knowledge in XMPP protocol, otherwise, take a
 As we can see in the [Social Stream Presence architecture scheme](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-schema), our Xmpp Server only stores users's roster, it don't stores usernames and passwords, the authentication service is provided by the Social Stream Rails Application.  
 In Social Stream, the user's JID has the following structure: `slug@domain` .   
 Social Stream user's slug is building from the name, converting it to lowercase and replacing spaces with underscores. For example, if the user name is "Jonh Doe", the slug will be "jonh-doe".  
-If a user wants to know his slug, he must visit `http://domain/api/me` after log in, and get it from the slug's tag `<slug>user's slug</slug>`.  
+If a user wants to know his slug, he can visit `http://domain/api/me` after log in, and get it from the slug's tag `<slug>user's slug</slug>`.  
 
 
 
