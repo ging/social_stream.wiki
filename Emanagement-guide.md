@@ -3,7 +3,9 @@
 We assume that the reader has some knowledge in XMPP protocol, otherwise, take a look at the [XMPP RFC](http://xmpp.org/rfcs/rfc3921.html).  
 In XMPP, one's contact list is called a **roster**, which consists of any number of specific roster items, each roster item being identified by a unique JID (usually of the form <contact@domain>). A user's roster is stored by the user's server on the user's behalf so that the user may access roster information from any resource.  
   
-A
+As we can see in the [Social Stream Presence architecture scheme](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-schema), our Xmpp Server only stores users's roster, it don't stores usernames and passwords, the authentication service is provided by the Social Stream Rails Application.  
+
+
 
 
 
