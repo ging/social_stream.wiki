@@ -12,21 +12,47 @@ As we can see in the [Social Stream Presence architecture scheme](https://github
 In Social Stream, the user's JID has the following structure: `slug@domain` .   
 Social Stream user's slug is building from the name, converting it to lowercase and replacing spaces with underscores. For example, if the user name is "Jonh Doe", the slug will be "jonh-doe".  
 If a user wants to know his slug, he can visit `http://domain/api/me` after log in, and get it from the slug's tag `<slug>user's slug</slug>`.  
+  
+Shoulders to the wheel!  
 
 
 
-
-
-
-
-
-
-1. <a href="#o1">Option 1</a>  
-2. <a href="#o2">Option 2</a>  
+1. <a href="#reflect">Reflect Social Stream's contacts to rosters.</a>  
+2. <a href="#managerosters">Managing rosters with Emanagement</a>  
 3. <a href="#o3">Option 3</a>  
 4. <a href="#o4">Option 4</a>  
 5. <a href="#o5">Option 5</a>   
 
-&nbsp;     
+&nbsp;   
+
+
+##
+# <a name="reflect">Reflect Social Stream's contacts to rosters</a>
+##  
+We assume that the reader is already familiar with [Social Stream Base](http://rubydoc.info/gems/social_stream-base/frames).  
+
+* A [Contact](http://rubydoc.info/gems/social_stream-base/0.10.1/Contact) is a link between two [actors](http://rubydoc.info/gems/social_stream-base/0.10.1/Actor).  
+* Each Contact has many [ties](http://rubydoc.info/gems/social_stream-base/0.10.1/Tie), which determine the kind of the link through [relations](http://rubydoc.info/gems/social_stream-base/0.10.1/Relation).  
+* Each [Activity](http://rubydoc.info/gems/social_stream-base/0.10.1/Activity) is attached to a Contact. The sender of the Contact is the author of the Activity and the receiver Actor of the Contact is the receiver of the Activity.  
+
+In this guide, in a simple way, we will only differentiate between two types of contacts:  
+
+* Unidirectional: When the Contact in the other way isn't established (or negative replied).  
+* Bidirectional: When the Contact in the other way is established and positive replied.  
+
+
+  
+
+
+
+  
+  
+
+##
+# <a name="managerosters">Managing rosters with Emanagement</a>
+##  
+
+  
+ 
 
 Coming soon...
