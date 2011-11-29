@@ -1,6 +1,9 @@
 **Emanagement** it's a **ruby** script that provides important functions to manage ejabberd rosters and other features using ejabberdctl, a control interface of [Ejabberd](http://www.ejabberd.im/) server, designed to help the administrator control the functioning of the running ejabberd daemon.  
+  
 We assume that the reader has some knowledge in XMPP protocol, otherwise, take a look at the [XMPP RFC](http://xmpp.org/rfcs/rfc3921.html).  
 In XMPP, one's contact list is called a **roster**, which consists of any number of specific roster items, each roster item being identified by a unique JID (usually of the form <contact@domain>). A user's roster is stored by the user's server on the user's behalf so that the user may access roster information from any resource.  
+  
+A
 
 
 
