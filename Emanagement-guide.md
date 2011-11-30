@@ -54,8 +54,8 @@ In this guide, in a simple way, we will only differentiate between two types of 
   
 [[/images/sspresence/mappingcontacts.jpg]]  
   
-When the unidirectional contact is established the sender (_User A_) adds the receiver (_User B_) to his roster. 
-When the unidirectional contact is established and positive replied in the other way, the bidirectional contact is established.  In this case sender (_User A_) adds the receiver (_User B_) to his roster with subscription type 
+When the unidirectional contact is established the sender ( _User A_ ) adds the receiver ( _User B_ ) to his roster with [subscription type](http://xmpp.org/rfcs/rfc3921.html#int) **from**.  
+When the unidirectional contact is established and positive replied in the other way, the bidirectional contact is established.  In this case sender ( _User A_ ) adds the receiver ( _User B_ ) to his roster with [subscription type](http://xmpp.org/rfcs/rfc3921.html#int) **both**.  
  
   
 
