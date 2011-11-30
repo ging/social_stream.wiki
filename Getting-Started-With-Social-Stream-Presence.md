@@ -251,8 +251,8 @@ Edit the file /etc/apache2/sites-available/mySocialStreamRailsApp and add the fo
 <VirtualHost *:80>
   [...]
   ProxyRequests Off
-  ProxyPass /http-bind/ http://127.0.0.1:5280/
-  ProxyPassReverse /http-bind/ http://127.0.0.1:5280/
+  ProxyPass /http-bind/ http://127.0.0.1:5280/http-bind
+  ProxyPassReverse /http-bind/ http://127.0.0.1:5280/http-bind
 </VirtualHost>
 ```
   
