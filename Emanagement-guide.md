@@ -76,7 +76,7 @@ A **buddy** it's just a roster item, a contact added to a roster.
 # <a name="managerosters">Managing rosters with Emanagement</a>
 ##  
 When a Social Stream contact is created or updated, the corresponding emanagement function will be called automatically, and the changes will be reflected in the ejabberd database.  
-However, emanagement provides more functions to manage rosters, that can help us in testing and maintenance tasks.  
+However, emanagement provides more functions to manage rosters, that can help us in testing and maintenance tasks:    
 
 ```
 addBuddyToRoster userSid buddySid buddyNick buddyGroup subscription_type
@@ -91,7 +91,7 @@ printAllRosters
 printAllBidirecctionalBuddys
 ```
   
-For example, to get the roster of a user with slug `demo`:  
+For example, to get the roster of a user with slug _demo_:  
 
 ```
 admin@localhost:~/ejabberd_scripts$ ./emanagement getRoster demo
@@ -103,5 +103,28 @@ terry-alvarez@localhost	Terry	both	none	SocialStream
 lois-johnson@localhost	Lois	both	none	SocialStream
 ``` 
  
+If we want to get all rosters (for example, to check if the database is synchronized correctly) :  
+
+```
+admin@localhost:~/ejabberd_scripts$ ./emanagement printAllRosters
+------------------------
+Init Ejabberd Maintenance script
+------------------------
+
+-------------------------------------
+jacqueline-moore Roster
+-------------------------------------
+pamela-hall@localhost	Pamela	both	none	SocialStream
+-------------------------------------
+
+-------------------------------------
+pamela-hall Roster
+-------------------------------------
+jacqueline-moore@localhost	Jacqueline	both	none	SocialStream
+demo@localhost	Demo	both	none	SocialStream
+-------------------------------------
+``` 
+
+
 
 Coming soon...
