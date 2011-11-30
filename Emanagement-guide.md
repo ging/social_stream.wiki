@@ -8,6 +8,7 @@ We assume that the reader has some knowledge in XMPP protocol, otherwise, take a
 * In XMPP, one's contact list is called a **roster**, which consists of any number of specific roster items, each roster item being identified by a unique JID (usually of the form <contact@domain>). A user's roster is stored by the user's server on the user's behalf so that the user may access roster information from any resource.  
 
 * In order to protect the privacy of instant messaging users and any other entities, presence and availability information is disclosed only to other entities that the user has approved. When a user has agreed that another entity may view its presence, the entity is said to have a subscription to the user's presence information.  
+&nbsp;   
 [Subscription types:](http://xmpp.org/rfcs/rfc3921.html#int):  
 -> **none**: The user does not have a subscription to the contact's presence information, and the contact does not have a subscription to the user's presence information.  
 -> **to**: The user has a subscription to the contact's presence information, but the contact does not have a subscription to the user's presence information.  
