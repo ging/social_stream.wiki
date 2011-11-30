@@ -6,6 +6,15 @@ We assume that the reader has some knowledge in XMPP protocol, otherwise, take a
 * Jabber Identifiers (JIDs) uniquely identify individual entities in the Jabber network. [Read more](http://xmpp.org/extensions/xep-0029.html).   
    
 * In XMPP, one's contact list is called a **roster**, which consists of any number of specific roster items, each roster item being identified by a unique JID (usually of the form <contact@domain>). A user's roster is stored by the user's server on the user's behalf so that the user may access roster information from any resource.  
+
+* In order to protect the privacy of instant messaging users and any other entities, presence and availability information is disclosed only to other entities that the user has approved. When a user has agreed that another entity may view its presence, the entity is said to have a subscription to the user's presence information.  
+Subscription types:  
+* both: Both the user and the contact have subscriptions to each other's presence information.  
+* from: The contact has a subscription to the user's presence information, but the user does not have a subscription to the contact's presence information.  
+* none: The user does not have a subscription to the contact's presence information, and the contact does not have a subscription to the user's presence information.  
+remove: The user is removing a contact from his or her roster.
+to: The user has a subscription to the contact's presence information, but the contact does not have a subscription to the user's presence information.  
+  
 &nbsp;    
   
 As we can see in the [Social Stream Presence architecture scheme](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-schema), our Xmpp Server only stores users's roster, it don't stores usernames and passwords, the authentication service is provided by the Social Stream Rails Application, therefore we will not have registered users in our xmpp server.    
@@ -44,6 +53,10 @@ In this guide, in a simple way, we will only differentiate between two types of 
 &nbsp;   
   
 [[/images/sspresence/mappingcontacts.jpg]]  
+  
+When the unidirectional contact is established the sender (_User A_) adds the receiver (_User B_) to his roster. 
+When the unidirectional contact is established and positive replied in the other way, the bidirectional contact is established.  In this case sender (_User A_) adds the receiver (_User B_) to his roster with subscription type 
+ 
   
 
 
