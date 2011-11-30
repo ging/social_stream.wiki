@@ -9,11 +9,11 @@ We assume that the reader has some knowledge in XMPP protocol, otherwise, take a
 
 * In order to protect the privacy of instant messaging users and any other entities, presence and availability information is disclosed only to other entities that the user has approved. When a user has agreed that another entity may view its presence, the entity is said to have a subscription to the user's presence information.  
 Subscription types:  
--> **both**: Both the user and the contact have subscriptions to each other's presence information.
--> **from**: The contact has a subscription to the user's presence information, but the user does not have a subscription to the contact's presence information.
--> none: The user does not have a subscription to the contact's presence information, and the contact does not have a subscription to the user's presence information.
--> **remove**: The user is removing a contact from his or her roster.
--> **to**: The user has a subscription to the contact's presence information, but the contact does not have a subscription to the user's presence information.
+-> **both**: Both the user and the contact have subscriptions to each other's presence information.  
+-> **from**: The contact has a subscription to the user's presence information, but the user does not have a subscription to the contact's presence information.  
+-> **to**: The user has a subscription to the contact's presence information, but the contact does not have a subscription to the user's presence information.  
+-> **none**: The user does not have a subscription to the contact's presence information, and the contact does not have a subscription to the user's presence information.  
+-> **remove**: The user is removing a contact from his or her roster.  
   
 &nbsp;    
   
