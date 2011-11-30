@@ -31,15 +31,18 @@ Shoulders to the wheel!
 ##  
 We assume that the reader is already familiar with [Social Stream Base](http://rubydoc.info/gems/social_stream-base/frames).  
 
-* A [Contact](http://rubydoc.info/gems/social_stream-base/0.10.1/Contact) is a link between two [actors](http://rubydoc.info/gems/social_stream-base/0.10.1/Actor).  
+* A [contact](http://rubydoc.info/gems/social_stream-base/0.10.1/Contact) is a link between two [actors](http://rubydoc.info/gems/social_stream-base/0.10.1/Actor).  
 * Each contact has many [ties](http://rubydoc.info/gems/social_stream-base/0.10.1/Tie), which determine the kind of the link through [relations](http://rubydoc.info/gems/social_stream-base/0.10.1/Relation).  
-* Each [Activity](http://rubydoc.info/gems/social_stream-base/0.10.1/Activity) is attached to a contact. The sender of the contact is the author of the activity and the receiver actor of the contact is the receiver of the activity.  
-
+* Each [activity](http://rubydoc.info/gems/social_stream-base/0.10.1/Activity) is attached to a contact. The sender of the contact is the author of the activity and the receiver actor of the contact is the receiver of the activity.  
+  
+&nbsp;   
+  
 In this guide, in a simple way, we will only differentiate between two types of contacts:  
 
-* Unidirectional: When the Contact in the other way isn't established (or negative replied).  
-* Bidirectional: When the Contact in the other way is established and positive replied.  
-
+* **Unidirectional**: When the contact in the other way isn't established (or negative replied).  
+* **Bidirectional**: When the contact in the other way is established and positive replied.  
+&nbsp;   
+  
 [[/images/sspresence/mappingcontacts.jpg]]  
   
 
