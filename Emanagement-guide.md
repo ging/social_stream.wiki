@@ -192,7 +192,7 @@ mod_sspresence: set_presence_script call with  user ("demo") and status ("away")
 
 ```
 //Send presence stanza with status
-admin@localhost:~/ejabberd_scripts$ ./emanagement sendMessageToUser "SocialStream" demo "Hello World"
+admin@localhost:~/ejabberd_scripts$ ./emanagement sendMessageToUser SocialStream demo "Hello World"
 ------------------------
 Init Ejabberd Maintenance script
 ------------------------
