@@ -25,12 +25,10 @@ If a user wants to know his slug, he can visit `http://domain/api/me` after log 
 Shoulders to the wheel!  
 
 
-
 1. <a href="#reflect">Reflect Social Stream's contacts to rosters.</a>  
 2. <a href="#managerosters">Managing rosters with Emanagement</a>  
-3. <a href="#o3">Option 3</a>  
-4. <a href="#o4">Option 4</a>  
-5. <a href="#o5">Option 5</a>   
+3. <a href="#managestanzas">Managing stanzas with Emanagement</a>  
+4. <a href="#o4">Read more</a>    
 
 &nbsp;   
 
@@ -138,6 +136,7 @@ Init Ejabberd Maintenance script
 true
 ```
 
+  
 
 ##
 # <a name="managestanzas">Managing stanzas with Emanagement </a>
