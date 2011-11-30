@@ -72,17 +72,11 @@ A **buddy** it's just a roster item, a contact added to a roster.
 
  
   
-
-
-
-  
-  
-
 ##
 # <a name="managerosters">Managing rosters with Emanagement</a>
 ##  
-
-  
+When a Social Stream contact is created or updated, the corresponding emanagement function will be called automatically, and the changes will be reflected in the ejabberd database.  
+However, emanagement provides more functions to  ...
  
 
 Coming soon...
