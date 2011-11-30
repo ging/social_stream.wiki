@@ -101,8 +101,9 @@ Init Ejabberd Maintenance script
 pamela-hall@localhost	Pamela	both	none	SocialStream
 terry-alvarez@localhost	Terry	both	none	SocialStream
 lois-johnson@localhost	Lois	both	none	SocialStream
-``` 
- 
+```
+  
+
 If we want to get all rosters (for example, to check if the database is synchronized correctly) :  
 
 ```
@@ -123,8 +124,79 @@ pamela-hall Roster
 jacqueline-moore@localhost	Jacqueline	both	none	SocialStream
 demo@localhost	Demo	both	none	SocialStream
 -------------------------------------
-``` 
+
+[...]
+```
+
+We can also check if a bidirecctional contact is reflected in the ejabberd database:  
+
+```
+admin@localhost:~/ejabberd_scripts$ ./emanagement checkBidirecctionalBuddys demo@localhost pamela-hall@localhost
+------------------------
+Init Ejabberd Maintenance script
+------------------------
+true
+```
+
+
+##
+# <a name="managestanzas">Managing stanzas with Emanagement </a>
+## 
+  
+Ejabberdctl provides commands to send xmpp stanzas, but command syntax, _magic_ quotes and scaping special characters probably will be a headache.  
+Emanagement provides an interfaz to send stanzas in a very simple way, let's go with the examples:  
+
+Remember that to send a stanza as a user, the user needs to have an active session in the xmpp server.  
+  
+```
+//Send available presence stanza
+admin@localhost:~/ejabberd_scripts$ ./emanagement setPresence demo
+------------------------
+Init Ejabberd Maintenance script
+------------------------
+Done
+```
+  
+And the xmpp server info report:  
+
+```
+=INFO REPORT==== 30-Nov-2011::17:43:09 ===
+I(<0.665.0>:mod_sspresence:50) : mod_sspresence: on_presence ("demo")
+=INFO REPORT==== 30-Nov-2011::17:43:09 ===
+I(<0.665.0>:mod_sspresence:56) : 
+mod_sspresence: set_presence_script call with  user ("demo") and status ("chat")
+```
+  
+&nbsp;   
+
+```
+//Send presence stanza with status
+admin@localhost:~/ejabberd_scripts$ ./emanagement sendPresence demo away
+------------------------
+Init Ejabberd Maintenance script
+------------------------
+demo
+40461314681322670986499400
+Done
+```
+  
+And the xmpp server info report:  
+
+```
+=INFO REPORT==== 30-Nov-2011::17:36:56 ===
+I(<0.665.0>:mod_sspresence:56) : 
+mod_sspresence: set_presence_script call with  user ("demo") and status ("away")
+```
+  
+&nbsp;   
 
 
 
+
+
+
+  
+
+
+ 
 Coming soon...
