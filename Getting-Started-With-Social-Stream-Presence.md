@@ -183,9 +183,10 @@ We can generate this password with the provided script `social_stream/presence/e
  
 ### &nbsp;&nbsp;4. <a name="permissions">Set Up File Permissions</a>  
 The default installation of ejabberd via repository will create an user called `ejabberd`, and the ejabberd server always try to access and execute files with this user.  
-We need to give permissions to the ejabberd user to read all the configuration files (ssconfig.cfg,...) and execute all the scripts located in the scripts path.  
+We need to give permissions to the ejabberd user to read all the configuration files (ssconfig.cfg,...), to write in all logs (auth.log, scripts.log) and execute all the scripts located in the scripts path.  
 If the gem is going to work in **local mode**, the rails application's user needs to get permissions too.  
 If the gem is going to work in **remote mode** accesing xmpp server via SSH, the user used to login via SSH needs to get permissions.  
+  
 Before starting take a look at this scheme:  
   
 [[/images/sspresence/permissions_scheme.jpg]]  
@@ -200,7 +201,7 @@ Emanagement script require to execute ejabberdctl commands with `sudo -u ejabber
 For more control, we can replace `(ALL)` for `(ejabberd)` that ensures that the command only will be execute without password for _sudo -u ejabberd_.   
   
 &nbsp;&nbsp;&nbsp;4.2 Allow users to use _sudo -u ejabberd_ on Emanagement  
-&nbsp;&nbsp;Add the users (remember that it is not necessary to add the ejabberd user) allowed to execute emanegement commands as sudo in **ssconfig.cfg**:  
+Add the users (remember that it is not necessary to add the ejabberd user) allowed to execute emanegement commands as sudo in **ssconfig.cfg**:  
 
 ```
 #Emanagement configuration
