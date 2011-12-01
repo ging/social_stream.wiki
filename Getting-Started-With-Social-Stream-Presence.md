@@ -186,17 +186,20 @@ The default installation of ejabberd via repository will create an user called `
 We need to give permissions to the ejabberd user to read all the configuration files (ssconfig.cfg,...) and execute all the scripts located in the scripts path.  
 If the gem is going to work in **local mode**, the rails application's user needs to get permissions too.  
 If the gem is going to work in **remote mode** accesing xmpp server via SSH, the user used to login via SSH needs to get permissions.  
+Before starting take a look at this scheme:  
   
-Some of the scripts require to execute commands as sudo, so, we need to do two more steps (for all users 
-except ejabberd):  
+[[/images/sspresence/permissions_scheme.jpg]]  
+  
+Emanagement script require to execute ejabberdctl commands with `sudo -u ejabberd` (where ejabberd is the xmpp server user), so, we need to do two more steps (for all users except ejabberd):  
+  
 &nbsp;&nbsp;&nbsp;4.1 Allow an user to execute sudo without password   
 &nbsp;&nbsp;`sudo visudo`  
 &nbsp;&nbsp;Add this line at the end (change “user” to your username):   
 &nbsp;&nbsp;`user ALL = (ALL) NOPASSWD: ALL`  
   
-For more control, we can replace `(ALL)` for `(ejabberd)` that ensures that the command will be execute as if the user has the `ejabberd` user's permissions.  
+For more control, we can replace `(ALL)` for `(ejabberd)` that ensures that the command only will be execute without password for _sudo -u ejabberd_.   
   
-&nbsp;&nbsp;&nbsp;4.2 Allow users to use sudo on Emanagement  
+&nbsp;&nbsp;&nbsp;4.2 Allow users to use _sudo -u ejabberd_ on Emanagement  
 &nbsp;&nbsp;Add the users (remember that it is not necessary to add the ejabberd user) allowed to execute emanegement commands as sudo in **ssconfig.cfg**:  
 
 ```
