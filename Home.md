@@ -11,8 +11,11 @@
 You will need to install the following packages to build the gems on Linux
 
 ```bash
-sudo apt-get install libxml2-dev libxslt-dev libmagickcore-dev libmagickwand-dev libmysqlclient-dev libssl-dev
+sudo apt-get install libxml2-dev libxslt-dev libmagickcore-dev libmagickwand-dev libmysqlclient-dev 
 ```
+
+NOTE: If you have linecache19 errors, you must to install libssl-dev package and reinstall or recompile ruby-X.X, after you try bundle.
+
 
 ## Development
 
