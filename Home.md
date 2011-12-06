@@ -15,6 +15,7 @@ sudo apt-get install libxml2-dev libxslt-dev libmagickcore-dev libmagickwand-dev
 ```
 
 NOTE: 
+
 * If you have linecache19 errors, you must to install libssl-dev package and reinstall or recompile ruby-X.X, after you try bundle.
 
 * If you have zlib erros when try to install rails on rvm, you must to install zlib1g-dev package
