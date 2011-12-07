@@ -68,7 +68,7 @@ We are almost there, install the heroku gem:
 
 Inside your app folder execute:
 
-`heroku create`
+`heroku create --stack cedar`
 
 The first time you create an app you will be asked your heroku username & password.
 
@@ -84,14 +84,6 @@ If everything went as expected you can now login to your heroku account -> My ap
 
 ![heroku final step](https://github.com/ging/social_stream/wiki/images/heroku/heroku_fina_step.png)
 ***
-
-
-
-
-
-
-
-
 
 
  
