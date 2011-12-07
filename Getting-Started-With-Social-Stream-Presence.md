@@ -24,6 +24,88 @@ We are going to install and set up Social Stream Presence step by step:
 
 &nbsp;      
 
+
+##
+# <a name="sstream_presence">Install and setting up Social Stream Presence</a>
+##  
+
+At this point we assume that [Social Stream Base](http://rubydoc.info/gems/social_stream-base/frames) is properly installed, otherwise, you must install it following this [instructions](http://rubydoc.info/gems/social_stream-base/frames).  
+
+
+## Installation
+
+Add to your Gemfile:  
+`gem 'social_stream-presence'`
+
+Then run:  
+`bundle update`
+
+And don’t forget to migrate you database:  
+`rake db:migrate`
+
+
+
+## Initializer  
+You can find the Social Stream Presence initializer at `yourApp/config/initializers/social_stream_presence.rb`  
+
+
+1. Main Parameters
+
+```
+#Configures XMPP Server Domain
+  config.domain = "localhost"
+  #Configures Bosh Service Path
+  #config.bosh_service = "http://xmpp-proxy/http-bind"
+  #Configures Authentication Method: "cookie" or "password"
+  config.auth_method = "cookie"
+  #Configures XMPP Server Password
+  config.xmpp_server_password = "password"
+  #Remote or local mode
+  config.remote_xmpp_server = false
+  #Scripts path to execute ejabberd scripts: local or remote
+  config.scripts_path = "/scripts_path"
+  #False to disable Social Stream Presence
+  #config.enable = false
+```
+  
+In `config.domain` we must put our xmpp server domain (for example _social-stream-node.com_).  
+  
+`config.bosh_service` default value is  `http://root_url/http-bind/` , which should be valid for local mode. For remote mode you must replace root_url by the correct xmpp server domain.  
+  
+By default, the authentication method is by encrypted cookie, but we can change it to allow users login with its password (`config.auth_method = "password"`). This setting only affects the authentication performed from the browser, access from external xmpp clients is always perform using username and password.  
+  
+In `config.xmpp_server_password` we must put the same password as we generate in the 3.4 step <a href="#xmpp_password"> Xmpp Server password </a> .  
+  
+We also need to specify the full path to the script files: `config.scripts_path = "/scripts_path"` , for remote mode we specify the full path where are located the scripts in the xmpp server host.   
+  
+As mentioned above, we must specify if the Social Stream Presence gem is going to work in local mode (with XMPP and Rails Server hosted in the same server):  
+`config.remote_xmpp_server = false`  
+or if it will work in remote mode:  
+`config.remote_xmpp_server = true`  
+In that case, we must specify the settings for the remote access too.  
+
+
+&nbsp;&nbsp;2. Remote mode  
+  
+The remote access must be provided by SSH, with authentication by user and password or by user and key.    
+If we comment this line `config.ssh_password` , the authentication will performed by user and key automatically.  
+To allow SSH authentication with key instead of password you must include the user's public key into the ssh/authorized_keys list of the xmpp server. This [guide](http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/) could help you.  
+
+```
+  #Parameters for remote mode
+  #SSH Login
+  #config.ssh_domain = "domain"
+  #config.ssh_user = "login"
+  #Comment to allow SSH authentication with key instead of password
+  #config.ssh_password= "password"
+```
+  
+Remember that `config.ssh_user` is the user who will executed the scripts in the xmpp server host, so, check and verify that this user have permissions to execute the scripts and write in the corresponding logs.
+If you have any issues, read again the 4 step <a href="#permissions"> Set Up File Permissions </a> could help.  
+
+&nbsp;    
+  
+
 ##
 # <a name="xmpp_server">Setting up the XMPP Server</a>
 ##  
@@ -290,85 +372,6 @@ If everything works fine, when you visit [http://social-stream-node.com/http-bin
 If you get an error check the proxy reverse and your firewall configuration.  
 &nbsp;   
 &nbsp;  
-
-
-##
-# <a name="sstream_presence">Install and setting up Social Stream Presence</a>
-##  
-
-At this point we assume that [Social Stream Base](http://rubydoc.info/gems/social_stream-base/frames) is properly installed, otherwise, you must install it following this [instructions](http://rubydoc.info/gems/social_stream-base/frames).  
-
-
-## Installation
-
-Add to your Gemfile:  
-`gem 'social_stream-presence'`
-
-Then run:  
-`bundle update`
-
-And don’t forget to migrate you database:  
-`rake db:migrate`
-
-
-
-## Initializer  
-You can find the Social Stream Presence initializer at `yourApp/config/initializers/social_stream_presence.rb`  
-
-
-1. Main Parameters
-
-```
-#Configures XMPP Server Domain
-  config.domain = "localhost"
-  #Configures Bosh Service Path
-  #config.bosh_service = "http://xmpp-proxy/http-bind"
-  #Configures Authentication Method: "cookie" or "password"
-  config.auth_method = "cookie"
-  #Configures XMPP Server Password
-  config.xmpp_server_password = "password"
-  #Remote or local mode
-  config.remote_xmpp_server = false
-  #Scripts path to execute ejabberd scripts: local or remote
-  config.scripts_path = "/scripts_path"
-  #False to disable Social Stream Presence
-  #config.enable = false
-```
-  
-In `config.domain` we must put our xmpp server domain (for example _social-stream-node.com_).  
-  
-`config.bosh_service` default value is  `http://root_url/http-bind/` , which should be valid for local mode. For remote mode you must replace root_url by the correct xmpp server domain.  
-  
-By default, the authentication method is by encrypted cookie, but we can change it to allow users login with its password (`config.auth_method = "password"`). This setting only affects the authentication performed from the browser, access from external xmpp clients is always perform using username and password.  
-  
-In `config.xmpp_server_password` we must put the same password as we generate in the 3.4 step <a href="#xmpp_password"> Xmpp Server password </a> .  
-  
-We also need to specify the full path to the script files: `config.scripts_path = "/scripts_path"` , for remote mode we specify the full path where are located the scripts in the xmpp server host.   
-  
-As mentioned above, we must specify if the Social Stream Presence gem is going to work in local mode (with XMPP and Rails Server hosted in the same server):  
-`config.remote_xmpp_server = false`  
-or if it will work in remote mode:  
-`config.remote_xmpp_server = true`  
-In that case, we must specify the settings for the remote access too.  
-
-
-&nbsp;&nbsp;2. Remote mode  
-  
-The remote access must be provided by SSH, with authentication by user and password or by user and key.    
-If we comment this line `config.ssh_password` , the authentication will performed by user and key automatically.  
-To allow SSH authentication with key instead of password you must include the user's public key into the ssh/authorized_keys list of the xmpp server. This [guide](http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/) could help you.  
-
-```
-  #Parameters for remote mode
-  #SSH Login
-  #config.ssh_domain = "domain"
-  #config.ssh_user = "login"
-  #Comment to allow SSH authentication with key instead of password
-  #config.ssh_password= "password"
-```
-  
-Remember that `config.ssh_user` is the user who will executed the scripts in the xmpp server host, so, check and verify that this user have permissions to execute the scripts and write in the corresponding logs.
-If you have any issues, read again the 4 step <a href="#permissions"> Set Up File Permissions </a> could help.  
 
   
 ##
