@@ -333,7 +333,8 @@ Emanagement script require to execute ejabberdctl commands with `sudo -u ejabber
   
 For more control, we can replace `(ALL)` for `(ejabberd)` that ensures that the command only will be execute without password for _sudo -u ejabberd_.   
   
-&nbsp;&nbsp;&nbsp;4.2 [Optional] <a href="#reverse_proxy">[ SKIP ]</a>  Filter users allowed to use _sudo -u ejabberd_ on Emanagement
+&nbsp;&nbsp;&nbsp;4.2 [Optional] Filter users allowed to use _sudo -u ejabberd_ on Emanagement  
+&nbsp;&nbsp;&nbsp;<a href="#reverse_proxy">[ SKIP ]</a>  
 
 By default:  
 ```
@@ -474,6 +475,8 @@ If you contact us [here](https://github.com/ging/social_stream/issues) we will b
 We recommend this order to get Social Stream Presence up and running.  
   
 To test the Ejabberd Xmpp Server individually, without the web application, we recommend connect with a external Xmpp client like Pidgin, this guide explain how to do it: [How to enable Social Stream Chat in external XMPP clients like Pidgin](https://github.com/ging/social_stream/wiki/How-to-enable-Social-Stream-Chat-in-external-XMPP-clients-like-Pidgin).   
+
+To check if the Ejabberd database is correctly synchronized, you can use [Emanagement](https://github.com/ging/social_stream/wiki/Emanagement-guide), a ruby script that provides important functions to manage ejabberd rosters and other features using ejabberdctl, this guide explain how to use it: [Emanagement guide](https://github.com/ging/social_stream/wiki/Emanagement-guide) .    
   
 When you integrate the web application, set the permissions carefully and verify that the users can run the scripts and they can write in the appropriate logs before continue.  
   
