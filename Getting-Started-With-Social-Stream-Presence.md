@@ -283,13 +283,15 @@ If you execute the automatic installation, many parameters (like _cookie_name_ o
 
 &nbsp;&nbsp;&nbsp;2.1 Specify the Web Domain (Rails Social Stream App Domain) for REST API:  
 `web_domain=social-stream-node.com`  
+If the gem is working in local mode (with XMPP and Rails Server hosted in the same server) the localhost value it's ok.  
 
 &nbsp;&nbsp;&nbsp;2.2 Specify the Ejabberd user.  
 By default if you install ejabberd with `sudo apt-get install ejabberd` the user name will be `'ejabberd'`, therefore you don't need to modify anything.  
 `ejabberd_server_user=ejabberd`   
 
 
-If you execute the automatic installation, you can <a href="#permissions"> [ SKIP ] </a> the following steps:   
+&nbsp;  
+If you execute the automatic installation, you can <a href="#permissions"> [ SKIP ] </a> the following steps :   
 
 &nbsp;&nbsp;&nbsp;2.3 Specify the domain served by ejabberd  
 `server_domain=social-stream-node.com`    
@@ -297,17 +299,18 @@ If you execute the automatic installation, you can <a href="#permissions"> [ SKI
 &nbsp;&nbsp;&nbsp;2.4 Specify the scripts path   
 `scripts_path=/my_scripts_path`  
 
-&nbsp;&nbsp;&nbsp;2.5 API routes: Specify the routes for the API methods, we must replace the `localhost` value with our own domain, if the gem is going to work in local mode (with XMPP and Rails Server hosted in the same server) the localhost value it's ok.  
-Social Stream Presence allow two different user authentication methods: authentication by user and password (`auth_api=http://localhost/users/sign_in`), and authentication by encrypted cookie (`auth_by_cookie_api=http://localhost/api/me`), if we will use authentication by encrypted cookie we need also specify the cookie name used in the Social Stream rails application.  
-Check this line in your `app/config/initializers/session_store.rb`:  
+&nbsp;&nbsp;&nbsp;2.5 Cookie name    
+Social Stream Presence allow two different user authentication methods: authentication by user and password (`http://localhost/users/sign_in`), and authentication by encrypted cookie (`http://localhost/api/me`), if we will use authentication by encrypted cookie we need also specify the cookie name used in the Social Stream rails application.    
+So check this line in your `app/config/initializers/session_store.rb`:  
 `Global::Application.config.session_store :cookie_store, :key => '_rails_server_cookie'`  
-and write the cookie in this ssconfig.cfg line:  
+and write the __rails_server_cookie_ value in this ssconfig.cfg line:  
 `cookie_name=_rails_server_cookie`  
 
-&nbsp;&nbsp;&nbsp;2.6 <a name="xmpp_password"> Xmpp Server password</a>   
+&nbsp;&nbsp;&nbsp;2.6 Xmpp Server password  
 In order to allow Ejabberd to call the API methods, we need to specify a password:    
 `ejabberd_password=password`  
-We can generate this password with the provided script `social_stream/presence/ejabberd/ejabberd_scripts/development_scripts/generate_random_password` passing the password's length as a parameter.
+We must put the same password as we write in the Social Stream initializer: `yourApp/config/initializers/social_stream_presence.rb` .  
+When the initializer is generated, a random password is generated too, but if we want we can generate a new password with the provided script `social_stream/presence/ejabberd/ejabberd_scripts/development_scripts/generate_random_password` passing the password's length as a parameter.  
 
 
  
@@ -321,7 +324,7 @@ Before starting take a look at this scheme:
   
 [[/images/sspresence/permissions_scheme.jpg]]  
   
-Emanagement script require to execute ejabberdctl commands with `sudo -u ejabberd` (where ejabberd is the xmpp server user), so, we need to do two more steps (for all users except ejabberd):  
+Emanagement script require to execute ejabberdctl commands with `sudo -u ejabberd` (where ejabberd is the xmpp server user), so, we need to do one more step (for all users except ejabberd):  
   
 &nbsp;&nbsp;&nbsp;4.1 Allow an user to execute sudo without password   
 &nbsp;&nbsp;`sudo visudo`  
@@ -330,8 +333,15 @@ Emanagement script require to execute ejabberdctl commands with `sudo -u ejabber
   
 For more control, we can replace `(ALL)` for `(ejabberd)` that ensures that the command only will be execute without password for _sudo -u ejabberd_.   
   
-&nbsp;&nbsp;&nbsp;4.2 Allow users to use _sudo -u ejabberd_ on Emanagement  
-Add the users (remember that it is not necessary to add the ejabberd user) allowed to execute emanegement commands as sudo in **ssconfig.cfg**:  
+&nbsp;&nbsp;&nbsp;4.2 [Optional] <a href="#reverse_proxy">[ SKIP ]</a>  Filter users allowed to use _sudo -u ejabberd_ on Emanagement
+
+By default:  
+```
+#Emanagement configuration
+users_require_sudo=all
+```
+  
+Instead of all, we can select the users allowed to execute emanegement commands as _sudo -u ejabberd_  in **ssconfig.cfg** (remember that it is not necessary to add the ejabberd user) in this way:  
 
 ```
 #Emanagement configuration
