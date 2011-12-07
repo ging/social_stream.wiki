@@ -15,9 +15,9 @@ One of this scripts: **emanagement**, provided important functions to manage eja
 Shoulders to the wheel!  
 We are going to install and set up Social Stream Presence step by step:
 
-1. <a href="#xmpp_server">Setting up the XMPP Server</a>  
-2. <a href="#reverse_proxy">Setting up the Reverse Proxy</a>  
-3. <a href="#sstream_presence">Install and setting up Social Stream Presence</a> 
+1. <a href="#sstream_presence">Install and setting up Social Stream Presence</a> 
+2. <a href="#xmpp_server">Setting up the XMPP Server</a>  
+3. <a href="#reverse_proxy">Setting up the Reverse Proxy</a>  
 4. <a href="#working">Get it Up and Running</a>  
 5. <a href="#troubles">Troubleshooting</a>
 6. <a href="#other"> Other configuration features </a>  
@@ -40,7 +40,10 @@ Add to your Gemfile:
 Then run:  
 `bundle update`
 
-And don’t forget to migrate you database:  
+Run the following command that will copy migrations and initializer files:     
+`rails g social_stream:presence:install`  
+
+And don’t forget to migrate your database:  
 `rake db:migrate`
 
 
