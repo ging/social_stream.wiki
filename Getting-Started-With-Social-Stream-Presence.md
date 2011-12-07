@@ -85,7 +85,8 @@ We also need to specify the full path to the script files: `config.scripts_path 
 
 To allow the automatic installation of the Xmpp Server we need to specify the _ejabberd module path_ in the **Xmpp Server** host:  
 `config.ejabberd_module_path = "/usr/lib/ejabberd/ebin"`  
-Default it will be `/usr/lib/ejabberd/ebin` or `/lib/ejabberd/ebin`.  
+  
+Default value will be `/usr/lib/ejabberd/ebin` or `/lib/ejabberd/ebin` .  
   
 
 As mentioned above, we must specify if the Social Stream Presence gem is going to work in local mode (with XMPP and Rails Server hosted in the same server):  
@@ -110,8 +111,7 @@ To allow SSH authentication with key instead of password you must include the us
   #config.ssh_password= "password"
 ```
   
-Remember that `config.ssh_user` is the user who will executed the scripts in the xmpp server host, so, check and verify that this user have permissions to execute the scripts and write in the corresponding logs.
-If you have any issues, read again the 4 step <a href="#permissions"> Set Up File Permissions </a> could help.  
+Remember that `config.ssh_user` is the user who will executed the scripts in the xmpp server host, you must account for this when you <a href="#permissions"> set up file permissions </a> .  
 
 &nbsp;    
   
@@ -157,6 +157,14 @@ To [install rubygems this guide](http://docs.rubygems.org/read/chapter/3) will h
 ## Include Scripts
 We need to copy the scripts located in `social_stream/presence/ejabberd/ejabberd_scripts` to a folder of our choice (for example `/etc/ejabberd/ejabberd_scripts`), from now we will refer to this folder as **scripts_path**.  
 
+  
+ 
+### &nbsp;&nbsp; Include Loggers   
+Ejabberd stores its log in `/var/log/ejabberd/ejabberd.log` by default.  
+We need to add two new files in this folder: **auth.log** and **scripts.log** where the authentication log and the scripts log will be stored respectively:    
+`touch /var/log/ejabberd/auth.log`  
+`touch /var/log/ejabberd/scripts.log`  
+    
 
 ## Set up Ejabberd
 
@@ -299,15 +307,6 @@ Add the users (remember that it is not necessary to add the ejabberd user) allow
 #Emanagement configuration
 users_require_sudo=user1,user2,... 
 ```
-  
- 
-### &nbsp;&nbsp;5. Logging  
-Ejabberd stores its log in `/var/log/ejabberd/ejabberd.log` by default.  
-We need to add two new files in this folder: **auth.log** and **scripts.log** where the authentication log and the scripts log will be stored respectively:    
-`touch /var/log/ejabberd/auth.log`  
-`touch /var/log/ejabberd/scripts.log`  
-    
-Don't forget to give permissions to ejabberd user to write in auth.log, and give permissions to write in scripts.log to anyone who can execute the scripts.  
   
 
 ##
