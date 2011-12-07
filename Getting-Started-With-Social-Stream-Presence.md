@@ -146,18 +146,20 @@ To [install rubygems this guide](http://docs.rubygems.org/read/chapter/3) will h
 
 
 ## Install Social Stream Presence Ejabberd files
-Social Stream Presence provides a rake task that automatically copy the files to the xmpp server and install and performs an automatic installation:    
+Social Stream Presence provides a rake task that automatically copy the files to the xmpp server and performs an automatic installation:    
 
 `rake presence:install:install_xmpp_server`  
 
 If the gem is working in remote mode, SSH access must be configured properly before execute the rake task.  
 
 If you only want to download the files (without installation), you can execute the following task: `presence:install:copy_xmpp_server_files` or download the latest version from [https://github.com/ging/social_stream/blob/master/presence/ejabberd/ejabberd_files.zip](https://github.com/ging/social_stream/blob/master/presence/ejabberd/ejabberd_files.zip) .     
+  
+&nbsp;    
+  
+If you execute the automatic installation, you can <a href="#set_up_ejabberd"> [ SKIP ] </a> the following steps:   
 
-If you execute the automatic installation, you can <a href="#set_uo_ejabberd">skip</a> the following steps:   
 
-
-## Include Ejabberd modules
+## - Include Ejabberd modules
 
 * 
 **mod-admin-extra** for implement many additional administrative commands using ejabberdctl:   
@@ -166,25 +168,26 @@ If you execute the automatic installation, you can <a href="#set_uo_ejabberd">sk
 **mod-sspresence** to comunicate Ejabberd Server with our Social Stream Rails Application:   
  Copy `social_stream/presence/ejabberd/mod_sspresence/mod_sspresence.beam` to ejabberds module path: `/lib/ejabberd/ebin/` by default.
 
-## Include Scripts
-We need to copy the scripts located in `social_stream/presence/ejabberd/ejabberd_scripts` to a folder of our choice (for example `/etc/ejabberd/ejabberd_scripts`), from now we will refer to this folder as **scripts_path**.  
-
+## - Include Scripts
+We need to copy the scripts located in `social_stream/presence/ejabberd/ejabberd_scripts/` to a folder of our choice (for example `/etc/ejabberd/ejabberd_scripts/`), from now we will refer to this folder as **scripts_path**.  
   
- 
-## Include Loggers   
-Ejabberd stores its log in `/var/log/ejabberd/ejabberd.log` by default.  
+
+## - Include Config Files
+Copy **ssconfig_example.cfg** from `social_stream/presence/ejabberd/conf/` to the ejabberd configuration files path: `/etc/ejabberd/`, and rename it as **ssconfig.cfg** .     
+  
+
+## - Include Loggers   
+Ejabberd stores its log in `/var/log/ejabberd/ejabberd.log` .  
 We need to add two new files in this folder: **auth.log** and **scripts.log** where the authentication log and the scripts log will be stored respectively:    
 `touch /var/log/ejabberd/auth.log`  
 `touch /var/log/ejabberd/scripts.log`  
     
-
-## <a name="set_up_ejabberd">Set up Ejabberd</a>
-
-### &nbsp;1. Copy **ssconfig_example.cfg** from `social_stream/presence/ejabberd/conf/` to the ejabberd configuration files path: `/etc/ejabberd` by default, and rename it as **ssconfig.cfg** .  
+&nbsp;    
   
-    
-### &nbsp;2. Edit the file **ejabberd.cfg** located in the ejabberd configuration files path.  
-&nbsp;&nbsp;&nbsp;2.1. Enable Ejabberd Modules   
+## <a name="set_up_ejabberd">Set up Ejabberd</a>
+  
+### &nbsp;1. Edit the file **ejabberd.cfg** located in the ejabberd configuration files path: `/etc/ejabberd/`.  
+&nbsp;&nbsp;&nbsp;1.1. Enable Ejabberd Modules   
 &nbsp;&nbsp;&nbsp;Add or uncomment the following lines in the module section:  
 
 ```
@@ -202,10 +205,10 @@ We need to add two new files in this folder: **auth.log** and **scripts.log** wh
 ```
 &nbsp;  
 
-&nbsp;&nbsp;&nbsp;2.2. Define the domain served by ejabberd  
+&nbsp;&nbsp;&nbsp;1.2. Define the domain served by ejabberd  
 `{hosts, ["social-stream-node.com"]}.`
   
-&nbsp;&nbsp;&nbsp;2.3. Authentication method  
+&nbsp;&nbsp;&nbsp;1.3. Authentication method  
 We need to change the authentication method from internal (default option) to external, to allow ejabberd to authenticate using an external script. 
 Comment this line `%%{auth_method, internal}.`  
 And uncomment or add this line `{auth_method, external}.`  
@@ -238,17 +241,17 @@ Finally, this section of ejabberd.cfg should look something like this:
 ```
 &nbsp;   
 
-&nbsp;&nbsp;&nbsp;2.4. Allow secure communication with [TLS](http://en.wikipedia.org/wiki/Transport_Layer_Security).  
+&nbsp;&nbsp;&nbsp;1.4. Allow secure communication with [TLS](http://en.wikipedia.org/wiki/Transport_Layer_Security).  
 To allow this feature you need to generate a SSL certificate, if you want to generate a simple self-signed certificate for ejabberd the following instructions will help you:  
 
-&nbsp;&nbsp;&nbsp;2.4.1 Generate a simple self-signed certificate for ejabberd   
+&nbsp;&nbsp;&nbsp;1.4.1 Generate a simple self-signed certificate for ejabberd   
 We will use **make-ssl-cert** :  
 `apt-get install ssl-cert`  
 The template is located in `/usr/share/ssl-cert/ssleay.cnf`, we modify it to add this line `days = 7000`, to generate a 20 years duration certificate.    
 Finally we generate the certificate:  
 `make-ssl-cert /usr/share/ssl-cert/ssleay.cnf /etc/ejabberd/ejabberdCertificate.pem`  
 
-&nbsp;&nbsp;&nbsp;2.4.2 Enable TLS  
+&nbsp;&nbsp;&nbsp;1.4.2 Enable TLS  
 We need to specify the full path to the SSL certificate file and uncomment this line:  
 
 
@@ -274,19 +277,34 @@ We need to specify the full path to the SSL certificate file and uncomment this 
 ```
 &nbsp;  
 
-### &nbsp;&nbsp;3. Edit the file **ssconfig.cfg** that should be located in the ejabberd configuration files path.   
-  
-&nbsp;&nbsp;&nbsp;3.1 Specify the domain served by ejabberd  
+### &nbsp;&nbsp;2. Edit the file **ssconfig.cfg** that should be located in the ejabberd configuration files path: `/etc/ejabberd/` .   
+
+If you execute the automatic installation, many parameters (like _cookie_name_ or _ejabberd_password_) will be already configured correctly , you just need to configure the following parameters:  
+
+&nbsp;&nbsp;&nbsp;2.1 Specify the Web Domain (Rails Social Stream App Domain) for REST API:  
+`web_domain=social-stream-node.com`  
+
+&nbsp;&nbsp;&nbsp;2.2 Specify the Ejabberd user.  
+By default if you install ejabberd with `sudo apt-get install ejabberd` the user name will be `'ejabberd'`, therefore you don't need to modify anything.  
+`ejabberd_server_user=ejabberd`   
+
+
+If you execute the automatic installation, you can <a href="#permissions"> [ SKIP ] </a> the following steps:   
+
+&nbsp;&nbsp;&nbsp;2.3 Specify the domain served by ejabberd  
 `server_domain=social-stream-node.com`    
 
-&nbsp;&nbsp;&nbsp;3.2 Specify the scripts path   
+&nbsp;&nbsp;&nbsp;2.4 Specify the scripts path   
 `scripts_path=/my_scripts_path`  
 
-&nbsp;&nbsp;&nbsp;3.3 API routes: Specify the routes for the API methods, we must replace the `localhost` value with our own domain, if the gem is going to work in local mode (with XMPP and Rails Server hosted in the same server) the localhost value it's ok.  
-Social Stream Presence allow two different user authentication methods: authentication by user and password (`auth_api=http://localhost/users/sign_in`), and authentication by encrypted cookie (`auth_by_cookie_api=http://localhost/api/me`), if we will use authentication by encrypted cookie we need also specify the cookie name used in the Social Stream rails application:  
+&nbsp;&nbsp;&nbsp;2.5 API routes: Specify the routes for the API methods, we must replace the `localhost` value with our own domain, if the gem is going to work in local mode (with XMPP and Rails Server hosted in the same server) the localhost value it's ok.  
+Social Stream Presence allow two different user authentication methods: authentication by user and password (`auth_api=http://localhost/users/sign_in`), and authentication by encrypted cookie (`auth_by_cookie_api=http://localhost/api/me`), if we will use authentication by encrypted cookie we need also specify the cookie name used in the Social Stream rails application.  
+Check this line in your `app/config/initializers/session_store.rb`:  
+`Global::Application.config.session_store :cookie_store, :key => '_rails_server_cookie'`  
+and write the cookie in this ssconfig.cfg line:  
 `cookie_name=_rails_server_cookie`  
 
-&nbsp;&nbsp;&nbsp;3.4 <a name="xmpp_password"> Xmpp Server password</a>   
+&nbsp;&nbsp;&nbsp;2.6 <a name="xmpp_password"> Xmpp Server password</a>   
 In order to allow Ejabberd to call the API methods, we need to specify a password:    
 `ejabberd_password=password`  
 We can generate this password with the provided script `social_stream/presence/ejabberd/ejabberd_scripts/development_scripts/generate_random_password` passing the password's length as a parameter.
