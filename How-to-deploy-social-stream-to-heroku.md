@@ -85,5 +85,7 @@ If everything went as expected you can now login to your heroku account -> My ap
 ![heroku final step](https://github.com/ging/social_stream/wiki/images/heroku/heroku_fina_step.png)
 ***
 
+Check out the result at: http://demo-social-stream.herokuapp.com/
+
 
  
