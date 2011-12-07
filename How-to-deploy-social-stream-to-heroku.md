@@ -76,7 +76,7 @@ Finally execute:
 
 `git push heroku master`
 
-`heroku rake db:migrate`
+`heroku run rake db:migrate`
 
 And you're done!!
 
