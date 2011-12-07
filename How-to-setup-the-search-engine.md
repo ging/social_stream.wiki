@@ -14,7 +14,8 @@ This gem is installed by default when doing `bundle update` as it's included in 
 
 ## First time running Sphinx
 
-The first time you want to use Sphinx you should rebuild all the index for you models for Sphinx to use them. This is achieved by typing `rake ts:rebuild`. 
+The first time you want to use Sphinx you should rebuild all the index for you models for Sphinx to use them.
+This is achieved by typing `rake ts:rebuild`. 
 
 If the server doesn't init just type `rake ts:start`.
 
