@@ -145,6 +145,18 @@ To [install rubygems this guide](http://docs.rubygems.org/read/chapter/3) will h
 `gem install rest-client`
 
 
+## Install Social Stream Presence Ejabberd files
+Social Stream Presence provides a rake task that automatically copy the files to the xmpp server and install and performs an automatic installation:    
+
+`rake presence:install:install_xmpp_server`  
+
+If the gem is working in remote mode, SSH access must be configured properly before execute the rake task.  
+
+If you only want to download the files (without installation), you can execute the following task: `presence:install:copy_xmpp_server_files` or download the latest version from [https://github.com/ging/social_stream/blob/master/presence/ejabberd/ejabberd_files.zip](https://github.com/ging/social_stream/blob/master/presence/ejabberd/ejabberd_files.zip) .     
+
+If you execute the automatic installation, you can <a href="#set_uo_ejabberd">skip</a> the following steps:   
+
+
 ## Include Ejabberd modules
 
 * 
@@ -159,14 +171,14 @@ We need to copy the scripts located in `social_stream/presence/ejabberd/ejabberd
 
   
  
-### &nbsp;&nbsp; Include Loggers   
+## Include Loggers   
 Ejabberd stores its log in `/var/log/ejabberd/ejabberd.log` by default.  
 We need to add two new files in this folder: **auth.log** and **scripts.log** where the authentication log and the scripts log will be stored respectively:    
 `touch /var/log/ejabberd/auth.log`  
 `touch /var/log/ejabberd/scripts.log`  
     
 
-## Set up Ejabberd
+## <a name="set_up_ejabberd">Set up Ejabberd</a>
 
 ### &nbsp;1. Copy **ssconfig_example.cfg** from `social_stream/presence/ejabberd/conf/` to the ejabberd configuration files path: `/etc/ejabberd` by default, and rename it as **ssconfig.cfg** .  
   
