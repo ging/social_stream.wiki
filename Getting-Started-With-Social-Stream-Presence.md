@@ -516,7 +516,7 @@ Be careful modifying script headers, because, as shown in the <a href="#permissi
   
 ### <a name="issue_widget_refresh">Chat Widget not refresh automatically</a>  
    
-Sometimes...  
+It's probably a database synchronization problem, to check if the Ejabberd database is correctly synchronized, you can use [Emanagement](https://github.com/ging/social_stream/wiki/Emanagement-guide), a ruby script that provides important functions to manage ejabberd rosters and other features using ejabberdctl, this guide explain how to use it: [Emanagement guide](https://github.com/ging/social_stream/wiki/Emanagement-guide) .   
   
   
 ##
