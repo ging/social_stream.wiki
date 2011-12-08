@@ -73,9 +73,9 @@ You can find the Social Stream Presence initializer at `yourApp/config/initializ
   #config.enable = true
 ```
   
-In `config.domain` we must put our **Xmpp Server** domain (for example _social-stream-node.com_).  
+In `config.domain` we must put our **Xmpp Server** domain (for example _social-stream-xmpp-node.com_).  
   
-`config.bosh_service` default value is  `http://root_url/http-bind/` , which should be valid for local mode. For remote mode you must replace root_url by the correct xmpp server domain (for example `http://social-stream-node.com/http-bind/`).  
+`config.bosh_service` default value is  `http://root_url/http-bind/` , which should be valid for local mode. For remote mode you must replace root_url by the correct xmpp server domain (for example `http://social-stream-xmpp-node.com/http-bind/`).  
   
 By default, the authentication method is by encrypted session cookie (recommended option), but we can change it to allow users login with its password (`config.auth_method = "password"`). This setting only affects the authentication performed from the browser, access from external xmpp clients is always perform using username and password.  
   
@@ -89,7 +89,7 @@ To allow the automatic installation of the Xmpp Server we need to specify the _e
 `config.ejabberd_module_path = "/usr/lib/ejabberd/ebin"`  
 Default value will be `/usr/lib/ejabberd/ebin` or `/lib/ejabberd/ebin` .  
   
-We must enable the gem (by default it's disable):
+We must enable the gem (by default it's disable):  
 `config.enable = true`  
   
 
@@ -97,10 +97,10 @@ As mentioned above, we must specify if the Social Stream Presence gem is going t
 `config.remote_xmpp_server = false`  
 or if it will work in remote mode:  
 `config.remote_xmpp_server = true`  
-In that case, we must specify the settings for the remote access too.  
+In that case, we must specify the settings for the **remote access** too.  
 
 
-&nbsp;&nbsp;2. Remote mode  
+&nbsp;&nbsp;2. Remote access  
   
 The remote access must be provided by SSH, with authentication by user and password or by user and key.    
 If we comment this line `config.ssh_password` , the authentication will performed by user and key automatically.  
@@ -167,13 +167,13 @@ If you execute the automatic installation, you can <a href="#set_up_ejabberd"> [
 
 * 
 **mod-admin-extra** for implement many additional administrative commands using ejabberdctl:   
- Copy `social_stream/presence/ejabberd/mod_admin_extra/mod_admin_extra.beam` to ejabberds module path: `/lib/ejabberd/ebin/` by default.
+ Copy `social_stream/presence/ejabberd/mod_admin_extra/mod_admin_extra.beam` to ejabberds module path: `/lib/ejabberd/ebin/` or `/usr/lib/ejabberd/ebin/` by default.
 * 
 **mod-sspresence** to comunicate Ejabberd Server with our Social Stream Rails Application:   
- Copy `social_stream/presence/ejabberd/mod_sspresence/mod_sspresence.beam` to ejabberds module path: `/lib/ejabberd/ebin/` by default.
+ Copy `social_stream/presence/ejabberd/mod_sspresence/mod_sspresence.beam` to ejabberds module path: `/lib/ejabberd/ebin/` or `/usr/lib/ejabberd/ebin/` by default.
 
 ## - Include Scripts
-We need to copy the scripts located in `social_stream/presence/ejabberd/ejabberd_scripts/` to a folder of our choice (for example `/etc/ejabberd/ejabberd_scripts/`), from now we will refer to this folder as **scripts_path**.  
+We need to copy the scripts located in `social_stream/presence/ejabberd/ejabberd_scripts/` to the **scripts_path** folder previously determined (`/etc/ejabberd/ejabberd_scripts/` if you follow the example).  
   
 
 ## - Include Config Files
@@ -210,7 +210,7 @@ We need to add two new files in this folder: **auth.log** and **scripts.log** wh
 &nbsp;  
 
 &nbsp;&nbsp;&nbsp;1.2. Define the domain served by ejabberd  
-`{hosts, ["social-stream-node.com"]}.`
+`{hosts, ["social-stream-xmpp-node.com"]}.`
   
 &nbsp;&nbsp;&nbsp;1.3. Authentication method  
 We need to change the authentication method from internal (default option) to external, to allow ejabberd to authenticate using an external script. 
@@ -287,7 +287,7 @@ If you execute the automatic installation, many parameters (like _cookie_name_ o
 
 &nbsp;&nbsp;&nbsp;2.1 Specify the Web Domain (Rails Social Stream App Domain) for REST API:  
 `web_domain=social-stream-node.com`  
-If the gem is working in local mode (with XMPP and Rails Server hosted in the same server) the localhost value it's ok.  
+If the gem is working in local mode (with XMPP and Rails Server hosted in the same server) the _localhost_ value it's ok.  
 
 &nbsp;&nbsp;&nbsp;2.2 Specify the Ejabberd user.  
 By default if you install ejabberd with `sudo apt-get install ejabberd` the user name will be `'ejabberd'`, therefore you don't need to modify anything.  
@@ -298,7 +298,7 @@ By default if you install ejabberd with `sudo apt-get install ejabberd` the user
 If you execute the automatic installation, you can <a href="#permissions"> [ SKIP ] </a> the following steps :   
 
 &nbsp;&nbsp;&nbsp;2.3 Specify the domain served by ejabberd  
-`server_domain=social-stream-node.com`    
+`server_domain=social-stream-xmpp-node.com`    
 
 &nbsp;&nbsp;&nbsp;2.4 Specify the scripts path   
 `scripts_path=/my_scripts_path`  
@@ -376,7 +376,7 @@ Check the ejabberd.cfg file and add the `http_bind` option if it isn't present a
  ]}.
 ```
   
-If everything works fine, when you visit [http://social-stream-node.com:5280/http-bind/](http://social-stream-node.com:5280/http-bind/) you should see a page like this:  
+If everything works fine, when you visit [http://social-stream-xmpp-node.com:5280/http-bind/](http://social-stream-xmpp-node.com:5280/http-bind/) you should see a page like this:  
   
 [[/images/sspresence/mod_http_bind_ok.png]]  
 If you get an error check if the ejabberd module http-bind (mod_http_bind) is included and enabled, and check if the ejabberd server is running, if isn't you can start it executing `sudo /etc/init.d/ejabberd start`.     
@@ -419,7 +419,7 @@ http {
 }
 ```
 
-If everything works fine, when you visit [http://social-stream-node.com/http-bind/](http://social-stream-node.com/http-bind/) you should see again this page:  
+If everything works fine, when you visit [http://social-stream-xmpp-node.com/http-bind/](http://social-stream-xmpp-node.com/http-bind/) you should see again this page:  
   
 [[/images/sspresence/mod_http_bind_ok2.png]]  
   
