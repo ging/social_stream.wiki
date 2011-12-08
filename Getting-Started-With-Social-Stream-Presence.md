@@ -304,7 +304,7 @@ If you execute the automatic installation, you can <a href="#permissions"> [ SKI
 `scripts_path=/my_scripts_path`  
 
 &nbsp;&nbsp;&nbsp;2.5 Cookie name    
-Social Stream Presence allow two different user authentication methods: authentication by user and password (`http://localhost/users/sign_in`), and authentication by encrypted cookie (`http://localhost/api/me`), if we will use authentication by encrypted cookie we need also specify the cookie name used in the Social Stream rails application.    
+Social Stream Presence allow two different user authentication methods: authentication by user and password (`http://social-stream-node.com/users/sign_in`), and authentication by encrypted session cookie (`http://social-stream-node.com/api/me`), if we will use authentication by encrypted cookie we need also specify the cookie name used in the Social Stream rails application.    
 So check this line in your `app/config/initializers/session_store.rb`:  
 `Global::Application.config.session_store :cookie_store, :key => '_rails_server_cookie'`  
 and write the __rails_server_cookie_ value in this ssconfig.cfg line:  
@@ -328,7 +328,7 @@ Before starting take a look at this scheme:
   
 [[/images/sspresence/permissions_scheme.jpg]]  
   
-Emanagement script require to execute ejabberdctl commands with `sudo -u ejabberd` (where ejabberd is the xmpp server user), so, we need to do one more step (for all users except ejabberd):  
+Emanagement script require to execute ejabberdctl commands with `sudo -u ejabberd` (where _ejabberd_ is the xmpp server user), so, we need to do one more step (for all users except ejabberd):  
   
 &nbsp;&nbsp;&nbsp;3.1 Allow an user to execute sudo without password   
 &nbsp;&nbsp;`sudo visudo`  
@@ -379,7 +379,7 @@ Check the ejabberd.cfg file and add the `http_bind` option if it isn't present a
 If everything works fine, when you visit [http://social-stream-xmpp-node.com:5280/http-bind/](http://social-stream-xmpp-node.com:5280/http-bind/) you should see a page like this:  
   
 [[/images/sspresence/mod_http_bind_ok.png]]  
-If you get an error check if the ejabberd module http-bind (mod_http_bind) is included and enabled, and check if the ejabberd server is running, if isn't you can start it executing `sudo /etc/init.d/ejabberd start`.     
+If you get an error check if the _http-bind_ ejabberd module (mod_http_bind) is included and <a href="#set_up_ejabberd">enabled</a>, and check if the ejabberd server is running, if isn't you can start it executing `sudo /etc/init.d/ejabberd start`.     
 &nbsp;    
 
 Finally, we have to configure the reverse proxy, there are several options of reverse proxies, in this guide we will explain how to running the reverse proxy with [Apache](http://www.apache.org/) and [Nginx](http://wiki.nginx.org/Main), but if you choose another option, the config should be very similar.  
@@ -453,6 +453,8 @@ namespace(:deploy) do
   end
 end
 ```
+  
+Also you can synchronize presence from the Xmpp Server side executing the _synchronize_presence_script_ .  
   
 &nbsp;&nbsp;  
 
