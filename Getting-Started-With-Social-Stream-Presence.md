@@ -478,23 +478,47 @@ Now we are ready to enjoy with all the features of Social Stream Presence!
   
 If you contact us [here](https://github.com/ging/social_stream/issues) we will be pleased to help you and answer your questions.  
   
-We recommend this order to get Social Stream Presence up and running.  
-  
-To test the Ejabberd Xmpp Server individually, without the web application, we recommend connect with a external Xmpp client like Pidgin, this guide explain how to do it: [How to enable Social Stream Chat in external XMPP clients like Pidgin](https://github.com/ging/social_stream/wiki/How-to-enable-Social-Stream-Chat-in-external-XMPP-clients-like-Pidgin).   
 
-To check if the Ejabberd database is correctly synchronized, you can use [Emanagement](https://github.com/ging/social_stream/wiki/Emanagement-guide), a ruby script that provides important functions to manage ejabberd rosters and other features using ejabberdctl, this guide explain how to use it: [Emanagement guide](https://github.com/ging/social_stream/wiki/Emanagement-guide) .    
+## General advices  
   
-When you integrate the web application, set the permissions carefully and verify that the users can run the scripts and they can write in the appropriate logs before continue.  
+- We recommend this order to get Social Stream Presence up and running.  
   
-Read log files always help:  
-Ejabberd crash? Read /var/log/ejabberd/ejabberd.log .    
-Authentication issues? Read /var/log/ejabberd/auth.log .  
-What scripts were executed? Read /var/log/ejabberd/scripts.log .  
-If the logs are empty, scripts are not running or the user who execute them dont have permissions to write in the logs.  
+- To test the Ejabberd Xmpp Server individually, without the web application, we recommend connect with a external Xmpp client like Pidgin, this guide explain how to do it: [How to enable Social Stream Chat in external XMPP clients like Pidgin](https://github.com/ging/social_stream/wiki/How-to-enable-Social-Stream-Chat-in-external-XMPP-clients-like-Pidgin).   
   
-If ejabberd crash on start, review ejabberd.cfg file and check if there isn't another ejabberd instance running.  
+- To check if the Ejabberd database is correctly synchronized, you can use [Emanagement](https://github.com/ging/social_stream/wiki/Emanagement-guide), a ruby script that provides important functions to manage ejabberd rosters and other features using ejabberdctl, this guide explain how to use it: [Emanagement guide](https://github.com/ging/social_stream/wiki/Emanagement-guide) .   
   
+- When you integrate the web application, set the permissions carefully and verify that the users can run the scripts and they can write in the appropriate logs before continue.  
+  
+- **Read log files** always help:  
+Ejabberd crash? Read _/var/log/ejabberd/ejabberd.log_ .    
+Authentication issues? Read _/var/log/ejabberd/auth.log_ .  
+What scripts were executed? Read _/var/log/ejabberd/scripts.log_ .  
+If the logs are empty, scripts are not running (look at script header issue) or the user who execute them dont have permissions to write in the logs.  
+  
+- If ejabberd crash on start, review ejabberd.cfg file and check if there isn't another ejabberd instance running.  
+  
+## Frequent issues  
 
+* <a href="#issue_script_header">Script headers</a> 
+* <a href="#issue_widget_refresh">Chat Widget not refresh automatically</a>  
+
+### <a name="issue_script_header">Script headers</a>  
+  
+By default the ruby scripts header is:  
+`#!/usr/bin/env ruby`  
+  
+Maybe you dont have _ruby_ in your path (or you are using [RVM](http://beginrescueend.com/)) and you need to change the scripts header, no problem:  
+`set_script_header.sh`  
+This bash script will write the full ruby path (getting by _which ruby_) to the scripts header. Also you can specify the path you want as a parameter:  
+`set_script_header.sh /usr/bin/ruby`  
+  
+Be careful modifying script headers, because, as shown in the <a name="permissions">file permissions scheme</a>,  different users can require different headers.   
+  
+### <a name="issue_widget_refresh">Chat Widget not refresh automatically</a>  
+   
+Sometimes...  
+  
+  
 ##
 # <a name="other">Other configuration features</a>
 ##
