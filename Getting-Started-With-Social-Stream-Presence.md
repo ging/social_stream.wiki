@@ -376,6 +376,7 @@ Check the ejabberd.cfg file and add the `http_bind` option if it isn't present a
  ]}.
 ```
   
+&nbsp;    
 If everything works fine, when you visit [http://social-stream-xmpp-node.com:5280/http-bind/](http://social-stream-xmpp-node.com:5280/http-bind/) you should see a page like this:  
   
 [[/images/sspresence/mod_http_bind_ok.png]]  
