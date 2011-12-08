@@ -512,7 +512,7 @@ Maybe you dont have _ruby_ in your path (or you are using [RVM](http://beginresc
 This bash script will write the full ruby path (getting by _which ruby_) to the scripts header. Also you can specify the path you want as a parameter:  
 `set_script_header.sh /usr/bin/ruby`  
   
-Be careful modifying script headers, because, as shown in the <a name="permissions">file permissions scheme</a>,  different users can require different headers.   
+Be careful modifying script headers, because, as shown in the <a href="#permissions"> file permissions scheme </a>,  different users can require different headers.   
   
 ### <a name="issue_widget_refresh">Chat Widget not refresh automatically</a>  
    
