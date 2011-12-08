@@ -28,7 +28,7 @@ Shoulders to the wheel!
 1. <a href="#reflect">Reflect Social Stream's contacts to rosters.</a>  
 2. <a href="#managerosters">Managing rosters with Emanagement</a>  
 3. <a href="#managestanzas">Managing stanzas with Emanagement</a>  
-4. <a href="#o4">Read more</a>    
+4. <a href="#addFeatures">Adding new features to Emanagement</a>    
 
 &nbsp;   
 
@@ -203,16 +203,12 @@ Done
 [[/images/sspresence/advertisement1.png]] 
 
 
-That's all!
-
-
-
-
-
-
-
+That's all!  
   
-
-
- 
+  
+  
+##
+# <a name="addFeatures">Adding new features to Emanagement</a> 
+##  
+   
 Coming soon...
