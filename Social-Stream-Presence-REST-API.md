@@ -12,14 +12,22 @@
 ## Generating RSA Keys
 
 If you execute the automatic installation with _secure access_ enabled, the RSA Keys have already been generated.  
-
-Web Server Keys Path: `social_stream/presence/rsa_keys/`  
-Xmpp Server Keys Path: `scripts_path/rsa_keys`  
-
-
+  
 Otherwise, you can generate it automatically executing the following rake task in the Web Server:  
  `rake presence:install:generate_RSA_keys`    
 
+Web Server Keys Path: `social_stream/presence/rsa_keys/`  
+Xmpp Server Keys Path: `scripts_path/rsa_keys/` 
+
+```
+WebServerKeysPath/web_rsa_key_public.pem
+WebServerKeysPath/web_rsa_key_private.pem
+WebServerKeysPath/xmpp_rsa_key_public.pem
+
+XmppServerKeysPath/xmpp_rsa_key_public.pem 
+XmppServerKeysPath/xmpp_rsa_key_private.pem 
+XmppServerKeysPath/web_rsa_key_public.pem 
+```
 
 
 ##
