@@ -69,6 +69,7 @@ Depending if the secure access is enabled or not, we have two different types of
 
 * In non secure mode we only can include non-encrypted parameters in the request. The password is sent in clear too.     
 * In secure mode we can include in the request clear parameters, encrypted parameters, or a combination of both.  
+* The stamp split is `#####`.  
 * The timestamp format is [UTC](http://en.wikipedia.org/wiki/Coordinated_Universal_Time).  
 * The hash function is non-standard, the implementation is as follows:  
 
