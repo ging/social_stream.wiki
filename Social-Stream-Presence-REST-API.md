@@ -85,6 +85,9 @@ Secure mode is transparent to the API methods, their implementation not be affec
 The parameters received by  the API method are as if they had sent in clear.  
   
 [[/images/sspresence/api_rest_security_2.jpg]]  
+
+API methods return a string that contains "Ok" when the request has been processed properly.  
   
+
   
 
