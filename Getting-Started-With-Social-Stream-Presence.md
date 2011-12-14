@@ -323,7 +323,7 @@ When the initializer is generated, a random password is generated too, but if we
 
 &nbsp;&nbsp;&nbsp;2.7 Enable Secure Access to Social Stream Presence REST API  
 By default the access will be performed with _basic access_, that it's perfectly valid (and recommended) to work in local mode or to work in remote mode when traffic between Web and Xmpp server is exchanged by trust networks.  
-Anyway, if you want to allow _secure access_ to [Social Stream Presence REST API](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-REST-API), we need to change or add this line in the ssconfig.cfg file:      
+Anyway, if you want to allow _secure access_ to [Social Stream Presence REST API](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-REST-API), you need to change or add this line in the ssconfig.cfg file:      
   
 ```
 #True to enable REST API Security
