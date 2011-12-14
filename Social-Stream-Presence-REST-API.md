@@ -66,16 +66,22 @@ secure_rest_api=true
 Depending if the secure access is enabled or not, we have two different types of requests:  
    
 [[/images/sspresence/api_rest_security_1.jpg]]
-  
+
+* In non secure mode we only can include non-encrypted parameters in the request. The password is sent in clear too.     
 * In secure mode we can include in the request clear parameters, encrypted parameters, or a combination of both.  
-* The timestamp format is [http://en.wikipedia.org/wiki/Coordinated_Universal_Time](UTC).  
+* The timestamp format is [UTC](http://en.wikipedia.org/wiki/Coordinated_Universal_Time).  
 * The hash function is non-standard, the implementation is as follows:  
 
-&nbsp;&nbsp;&nbsp;`Params Hash function implementation`   
-&nbsp;&nbsp;&nbsp[[/images/sspresence/hashFunction2.png]]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Params Hash function implementation`   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[/images/sspresence/hashFunction2.png]]  
  
+* Secure mode protects data exchanged between Xmpp and Web server.   
+* Secure mode protects against [Man-In-The-Middle attack](http://en.wikipedia.org/wiki/Man-in-the-middle_attack).  
 
-
+&nbsp;   
+  
+Secure mode is transparent to the API methods, their implementation not be affected.  
+The parameters received by  the API method are as if they had sent in clear.  
   
 [[/images/sspresence/api_rest_security_2.jpg]]  
   
