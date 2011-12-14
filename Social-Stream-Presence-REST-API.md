@@ -31,6 +31,20 @@ XmppServerKeysPath/xmpp_rsa_key_private.pem
 XmppServerKeysPath/web_rsa_key_public.pem 
 ```
 
+## In the Web Server: Change Social Stream Presence initializer:  
+
+```
+  #Uncomment to enable REST API Security
+  config.secure_rest_api = true
+```
+
+## In the Xmpp Server: Change ssconfig.cfg  
+```
+#True to enable REST API Security
+secure_rest_api=true
+```
+&nbsp;  
+
 
 ##
 # <a name="rest_api_install">Social Stream Presence Rest Api Scheme</a>
