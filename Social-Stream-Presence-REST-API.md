@@ -42,7 +42,7 @@ XmppServerKeysPath/xmpp_rsa_key_public.pem
 XmppServerKeysPath/xmpp_rsa_key_private.pem 
 XmppServerKeysPath/web_rsa_key_public.pem 
 ```
-[[/images/sspresence/api_rest_security.jpg]]  
+ 
 ## In the Web Server: Change Social Stream Presence initializer:  
 
 ```
@@ -65,7 +65,7 @@ secure_rest_api=true
 &nbsp;  
 Depending if the secure access is enabled or not, we have two different types of requests:  
    
-[[/images/sspresence/api_rest_security_1.jpg]]
+
 
 * In non secure mode we only can include non-encrypted parameters in the request. The password is sent in clear too.     
 * In secure mode we can include in the request clear parameters, encrypted parameters, or a combination of both.  
