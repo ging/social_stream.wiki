@@ -4,7 +4,7 @@ If you want to open your REST API to thirds or if traffic between your own Web a
 
 1. <a href="#rest_api_install">Enabling Secure Access to Social Stream Presence Rest Api</a> 
 2. <a href="#rest_api_scheme">Social Stream Presence Rest Api Scheme</a>  
-3. <a href="#rest_api_requests">Writing client Requests to Social Stream Presence Rest Api</a>   
+3. <a href="#rest_api_requests">Writing Requests to Social Stream Presence Rest Api</a>   
 
 &nbsp;      
 
@@ -90,7 +90,7 @@ API methods return a string that contains "Ok" when the request has been process
   
 
 ##
-# <a name="rest_api_requests">Client Requests to Social Stream Presence Rest Api</a>
+# <a name="rest_api_requests">Writing Requests to Social Stream Presence Rest Api</a>
 ## 
 
 Social Stream presence provides an script located in `scripts_path/rest_api_client_script` to make HTTP requests to the Social Stream Presence API.  
