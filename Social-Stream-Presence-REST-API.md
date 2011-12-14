@@ -4,7 +4,7 @@ If you want to open your REST API to thirds or if traffic between your own Web a
 
 1. <a href="#rest_api_install">Enabling Secure Access to Social Stream Presence Rest Api</a> 
 2. <a href="#rest_api_scheme">Social Stream Presence Rest Api Scheme</a>  
-3. <a href="#rest_api_requests">Client Requests to Social Stream Presence Rest Api</a>   
+3. <a href="#rest_api_requests">Writing client Requests to Social Stream Presence Rest Api</a>   
 
 &nbsp;      
 
@@ -99,19 +99,21 @@ We can write our own api calls in a easy way using rest_api_client_script:
 
 
 ```
-#def myHook(param1,param2)
-#    log(getMethodName,"(My message: #{param1},#{param2})")
-#    url = "http://" + getOption("web_domain=") + "/xmpp/hookRoute"
+def myHook(param1,param2)
+    log(getMethodName,"(My message: #{param1},#{param2})")
+    url = "http://" + getOption("web_domain=") + "/xmpp/hookRoute"
 
-#    params = {}
-#    encrypted_params = {}
-#    #Add params to sent in clear
-#    params[:param1_in_server]=param1
-#    #Add params to sent cipher
-#    encrypted_params[:param2_in_server]=param2
+    params = {}
+    encrypted_params = {}
+    #Add params to sent in clear
+    params[:param1_in_server]=param1
+    #Add params to sent cipher
+    encrypted_params[:param2_in_server]=param2
 
-#    return [getMethodName,generic_api_call(url,params,encrypted_params)]
-#end
+    return [getMethodName,generic_api_call(url,params,encrypted_params)]
+end
 ```
+
+In encrypted_params you must include the params wanted to be cipher, anyway, if secure access is disable, encrypted_params will be send in clear.  
    
 
