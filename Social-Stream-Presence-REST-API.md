@@ -4,7 +4,7 @@
 
 ## Install OpenSSL Libraries  
 
-In order to allow encryption and decryption features we need to install the following libraries in **the Web Server and the Xmpp Server**:  
+In order to allow encryption and decryption features we need to install the following libraries in **the Web Server and the Xmpp Server** :  
 
 `sudo apt-get install openssl`  
   
