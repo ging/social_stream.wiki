@@ -61,15 +61,23 @@ secure_rest_api=true
 
 ##
 # <a name="rest_api_scheme">Social Stream Presence Rest Api Scheme</a>
-##
+## 
+&nbsp;  
+Depending if the secure access is enabled or not, we have two different types of requests:  
+   
+[[/images/sspresence/api_rest_security_1.jpg]]
   
-  
-&nbsp;     
-[[/images/sspresence/api_rest_security_1.jpg]]  
+* In secure mode we can include in the request clear parameters, encrypted parameters, or a combination of both.  
+* The timestamp format is [http://en.wikipedia.org/wiki/Coordinated_Universal_Time](UTC).  
+* The hash function is non-standard, the implementation is as follows:  
+
+&nbsp;&nbsp;&nbsp;`Params Hash function implementation`   
+&nbsp;&nbsp;&nbsp[[/images/sspresence/hashFunction2.png]]  
+ 
+
+
   
 [[/images/sspresence/api_rest_security_2.jpg]]  
   
   
-Hash function implementation:  
 
-[[/images/sspresence/hashFunction2.png]] 
