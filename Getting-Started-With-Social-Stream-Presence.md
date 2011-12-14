@@ -157,7 +157,7 @@ To [install rubygems this guide](http://docs.rubygems.org/read/chapter/3) will h
 ## Install Social Stream Presence Ejabberd files
 Social Stream Presence provides a rake task that automatically copy the files to the xmpp server and performs an automatic installation:    
 
-`rake presence:install:install_xmpp_server`  
+`rake presence:install:xmpp_server`  
 
 If the gem is working in remote mode, SSH access must be configured properly before execute the rake task.  
 
