@@ -74,7 +74,7 @@ Depending if the secure access is enabled or not, we have two different types of
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Params Hash function implementation`   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[/images/sspresence/hashFunction2.png]]  
- request_params = `{:key1=>value1,:key2=>value2,...,:encrypted_params=>encryptedValue}`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Where request_params = `{:key1=>value1,:key2=>value2,...,:encrypted_params=>encryptedValue}`  
   
 * Secure mode protects data exchanged between Xmpp and Web server.   
 * Secure mode protects against [Man-In-The-Middle attack](http://en.wikipedia.org/wiki/Man-in-the-middle_attack).  
