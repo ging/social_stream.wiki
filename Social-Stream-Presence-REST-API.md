@@ -42,7 +42,7 @@ XmppServerKeysPath/xmpp_rsa_key_public.pem
 XmppServerKeysPath/xmpp_rsa_key_private.pem 
 XmppServerKeysPath/web_rsa_key_public.pem 
 ```
-
+[[/images/sspresence/api_rest_security.jpg]]  
 ## In the Web Server: Change Social Stream Presence initializer:  
 
 ```
@@ -55,19 +55,20 @@ XmppServerKeysPath/web_rsa_key_public.pem
 #True to enable REST API Security
 secure_rest_api=true
 ```
+
 &nbsp;  
 
 
 ##
 # <a name="rest_api_scheme">Social Stream Presence Rest Api Scheme</a>
-##  
-
-[[/images/sspresence/api_rest_security.jpg]]  
+##
+  
   
 &nbsp;     
+[[/images/sspresence/api_rest_security.jpg]]  
   
-[[/images/sspresence/api_rest_security_2.jpg]] 
-
+[[/images/sspresence/api_rest_security_2.jpg]]  
+  
   
 Hash function implementation:  
 
