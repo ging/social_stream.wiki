@@ -2,9 +2,9 @@ Social Stream Presence provides a secure mechanism to access to his REST API ove
 By default the access to the Social Stream Presence REST API will be performed with _basic access_, that it's perfectly valid (and recommended) to work in local mode or to work in remote mode when traffic between Web and Xmpp server is exchanged by trust networks.  
 If you want to open your REST API to thirds or if traffic between your own Web and Xmpp server isn't exchanged by trust networks, you probably want, and in this case it's highly recommended, to enable _secure access_ to Social Stream Presence REST API.  
 
-1. <a href="#rest_api_install">Enabling Secure Access to the Social Stream Presence Rest Api</a> 
+1. <a href="#rest_api_install">Enabling Secure Access to Social Stream Presence Rest Api</a> 
 2. <a href="#rest_api_scheme">Social Stream Presence Rest Api Scheme</a>  
-3. <a href="#rest_api_more">More...</a>   
+3. <a href="#rest_api_requests">Client Requests to Social Stream Presence Rest Api</a>   
 
 &nbsp;      
 
@@ -89,5 +89,29 @@ The parameters received by  the API method are as if they had sent in clear.
 API methods return a string that contains "Ok" when the request has been processed properly.  
   
 
-  
+##
+# <a name="rest_api_requests">Client Requests to Social Stream Presence Rest Api</a>
+## 
+
+Social Stream presence provides an script located in `scripts_path/rest_api_client_script` to make HTTP requests to the Social Stream Presence API.  
+The script will performs the _basic access_ or _secure access_ type requests depending on the configuration established.   
+We can write our own api calls in a easy way using rest_api_client_script:  
+
+
+```
+#def myHook(param1,param2)
+#    log(getMethodName,"(My message: #{param1},#{param2})")
+#    url = "http://" + getOption("web_domain=") + "/xmpp/hookRoute"
+
+#    params = {}
+#    encrypted_params = {}
+#    #Add params to sent in clear
+#    params[:param1_in_server]=param1
+#    #Add params to sent cipher
+#    encrypted_params[:param2_in_server]=param2
+
+#    return [getMethodName,generic_api_call(url,params,encrypted_params)]
+#end
+```
+   
 
