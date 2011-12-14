@@ -114,7 +114,8 @@ def myHook(param1,param2)
 end
 ```
 
-In encrypted_params you must include the params wanted to be cipher, anyway, if secure access is disable, encrypted_params will be send in clear.  
+In encrypted_params we must include the params wanted to be cipher, anyway, if secure access is disable, encrypted_params will be send in clear.  
+Also, we must replace `"/xmpp/hookRoute"` by the route mapped to our desired API method.  
 
 To execute the call we must execute:  
 `./rest_api_client_script myHook param1 param2`  
