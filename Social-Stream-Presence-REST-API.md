@@ -117,6 +117,6 @@ end
 In encrypted_params you must include the params wanted to be cipher, anyway, if secure access is disable, encrypted_params will be send in clear.  
 
 To execute the call we must execute:  
-`ruby rest_api_client_script myHook param1 param2`  
+`./rest_api_client_script myHook param1 param2`  
    
 
