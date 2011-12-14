@@ -2,7 +2,9 @@
 ## <a name="rest_api_install">Enabling Secure Access to the Social Stream Presence Rest Api</a>
 ##  
 
-## Install OpenSSL Libraries
+## Install OpenSSL Libraries  
+
+In order to allow encryption and decryption features we need to install the following libraries in the Web Server and the Xmpp Server:  
 
 `sudo apt-get install openssl`  
   
