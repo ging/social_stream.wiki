@@ -1,3 +1,13 @@
+Social Stream Presence provides a secure mechanism to access to his REST API over HTTP.  
+By default the access to the Social Stream Presence REST API will be performed with basic access, that it's perfectly valid (and recommended) to work in local mode or to work in remote mode when traffic between Web and Xmpp server is exchanged by trust networks.  
+If you want to open your REST API to thirds or if traffic between your own Web and Xmpp server isn't exchanged by trust networks, you probably want, and in this case it's highly recommended, to enable secure access to Social Stream Presence REST API.  
+
+1. <a href="#rest_api_install">Enabling Secure Access to the Social Stream Presence Rest Api</a> 
+2. <a href="#rest_api_scheme">Social Stream Presence Rest Api Scheme</a>  
+3. <a href="#rest_api_more">More...</a>   
+
+&nbsp;      
+
 ##
 ## <a name="rest_api_install">Enabling Secure Access to the Social Stream Presence Rest Api</a>
 ##  
@@ -49,7 +59,7 @@ secure_rest_api=true
 
 
 ##
-# <a name="rest_api_install">Social Stream Presence Rest Api Scheme</a>
+# <a name="rest_api_scheme">Social Stream Presence Rest Api Scheme</a>
 ##  
 
 [[/images/sspresence/api_rest_security.jpg]]  
