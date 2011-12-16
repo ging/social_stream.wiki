@@ -11,7 +11,7 @@
 You will need to install the following packages to build the gems on Linux
 
 ```bash
-sudo apt-get install libxml2-dev libxslt-dev libmagickcore-dev libmagickwand-dev libmysqlclient-dev libsqlite3-dev 
+sudo apt-get install libxml2-dev libxslt-dev libmagickcore-dev libmagickwand-dev libmysqlclient-dev libsqlite3-dev imagemagick 
 ```
 
 **NOTE:** 
