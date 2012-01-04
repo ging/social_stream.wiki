@@ -4,6 +4,7 @@
 * [[How to configure oauth providers]]
 * [[How to setup the search engine]]
 * [[How to setup Resque/Redis for background processing]]
+* [[How to configure email notifications]]
 * [[Getting Started With Social Stream Presence]]
 
 ### Build gems on Linux
