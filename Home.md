@@ -22,6 +22,9 @@ sudo apt-get install libxml2-dev libxslt-dev libmagickcore-dev libmagickwand-dev
 
 * If you have zlib erros when try to install rails on rvm, you must to install zlib1g-dev package
 
+## Upgrade
+
+[[About upgrading Social Stream]]
 
 ## Development
 
