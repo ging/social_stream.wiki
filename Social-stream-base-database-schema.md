@@ -1,1 +1,1 @@
-[[https://github.com/ging/global3/raw/master/db/modelo_socialstream-2.2.2012.png]]
+[[https://github.com/ging/global3/raw/master/db/modelo_socialstream.png]]
