@@ -30,6 +30,7 @@ We are going to install and set up Social Stream Presence step by step:
 ##  
 
 At this point we assume that [Social Stream Base](http://rubydoc.info/gems/social_stream-base/frames) is properly installed, otherwise, you must install it following this [instructions](http://rubydoc.info/gems/social_stream-base/frames).  
+Note that if you have already installed  [Social Stream](http://rubydoc.info/gems/social_stream/frames), you already have, in addition to the Social Stream base module, the Social Stream Presence module, so, you don't need to add it to your gemfile.  
 
 
 ## Installation
