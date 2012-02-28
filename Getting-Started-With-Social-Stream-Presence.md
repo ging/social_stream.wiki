@@ -7,8 +7,8 @@ Social Stream Presence provides everything you need for including presence, inst
 * Transparent Presence Service.   
 * Secure authentication.  
 * Chat based on Xmpp.  
-* Video chat service.  
-* Remote or local mode.  
+* Video chat service.   
+* Remote presence server support.  
 * Multidomain support.  
 * Automatic installation and configuration.  
   
