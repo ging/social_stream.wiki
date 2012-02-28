@@ -56,9 +56,9 @@ When the unidirectional contact is established the sender ( _User A_ ) adds the 
 When the unidirectional contact is established and positive replied in the other way, the bidirectional contact is established.  In this case the sender adds the receiver to his roster with [subscription type](http://xmpp.org/rfcs/rfc3921.html#int) **both** and the receiver adds the sender to his roster with [subscription type](http://xmpp.org/rfcs/rfc3921.html#int) **both** too.  
   
 Unidirectional Social Stream contacts are reflected to xmpp rosters using this emagement function:   
-`addBuddyToRoster userSid buddySid buddyNick buddyGroup subscription_type`  
+`addBuddyToRoster userJid buddyJid buddyNick buddyGroup subscription_type`  
 that can be executed by this ruby function:  
-`SocialStream::Presence::XmppServerOrder::addBuddyToRoster(userSid,buddySid,buddyNick,buddyGroup,subscription_type)`  
+`SocialStream::Presence::XmppServerOrder::addBuddyToRoster(userJid,buddyJid,buddyNick,buddyGroup,subscription_type)`  
   
 Bidirectional Social Stream contacts are reflected to xmpp rosters using this emagement function:  
 `setBidireccionalBuddys userAJid userBJid userANick userBNick groupForA groupForB`  
@@ -77,16 +77,19 @@ When a Social Stream contact is created or updated, the corresponding emanagemen
 However, emanagement provides more functions to manage rosters, that can help us in testing and maintenance tasks:    
 
 ```
-addBuddyToRoster userSid buddySid buddyNick buddyGroup subscription_type
-removeBuddyFromRoster userSid buddySid
-setBidireccionalBuddys userASid userBSid userANick userBNick groupForA groupForB
-unsetBidireccionalBuddys userSid oldFriendSid oldFriendNick groupForOldFriend
-getRoster username
-removeRoster username
+addBuddyToRoster userJid buddyJid buddyNick buddyGroup subscription_type
+removeBuddyFromRoster userJid buddyJid
+setBidireccionalBuddys userAJid userBJid userANick userBNick groupForA groupForB
+unsetBidireccionalBuddys userJid oldFriendJid oldFriendNick groupForOldFriend
+getRoster userJid
+removeRoster userJid
+removeAllRostersByDomain domain
 removeAllRosters
-getAllUsersWithRoster
-printAllRosters
-printAllBidirecctionalBuddys
+getAllUserJidsWithRosterByDomain domain
+printAllRostersByDomain domain
+printAllBidirecctionalBuddysByDomain domain
+checkUserJid userJid
+checkBidirecctionalBuddys userAJid userBJid
 ```
   
 For example, to get the roster of a user with slug _demo_:  
