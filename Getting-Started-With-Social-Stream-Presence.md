@@ -3,10 +3,12 @@ Social Stream Presence provides everything you need for including presence, inst
 ##
 # Features
 ##  
-
-* Uno.   
-   
-* Dos.  
+  
+* Transparent Presence Service.   
+* Secure authentication.  
+* Chat based on Xmpp.  
+* Video chat service.  
+* Automatic installation  
   
   
 &nbsp;    
