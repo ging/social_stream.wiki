@@ -336,9 +336,11 @@ We need to give permissions to the ejabberd user to read all the configuration f
 If the gem is going to work in **local mode**, the rails application's user needs to get permissions too.  
 If the gem is going to work in **remote mode** accesing xmpp server via SSH, the user used to login via SSH needs to get permissions.  
   
+ 
+  
 Before starting take a look at this scheme:   
    
-[[/images/sspresence/permissions_scheme.jpg]]   
+
    
 Emanagement script require to execute ejabberdctl commands with `sudo -u ejabberd` (where _ejabberd_ is the xmpp server user), so, we need to do one more step (for all users except ejabberd):  
   
