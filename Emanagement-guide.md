@@ -95,7 +95,7 @@ checkBidirecctionalBuddys userAJid userBJid
 For example, to get the roster of a user with slug _demo_:  
 
 ```
-admin@localhost:~/ejabberd_scripts$ ./emanagement getRoster demo
+admin@localhost:~/ejabberd_scripts$ ./emanagement getRoster demo@localhost
 ------------------------
 Init Ejabberd Maintenance script
 ------------------------
@@ -108,7 +108,7 @@ lois-johnson@localhost	Lois	both	none	SocialStream
 If we want to get all rosters (for example, to check if the database is synchronized correctly) :  
 
 ```
-admin@localhost:~/ejabberd_scripts$ ./emanagement printAllRosters
+admin@localhost:~/ejabberd_scripts$ ./emanagement printAllRostersByDomain localhost
 ------------------------
 Init Ejabberd Maintenance script
 ------------------------
@@ -152,7 +152,7 @@ Remember that to send a stanza as a user, the user needs to have an active sessi
   
 ```
 //Send available presence stanza
-admin@localhost:~/ejabberd_scripts$ ./emanagement setPresence demo
+admin@localhost:~/ejabberd_scripts$ ./emanagement setPresence demo@localhost
 ------------------------
 Init Ejabberd Maintenance script
 ------------------------
@@ -163,22 +163,20 @@ And the xmpp server info report:
 
 ```
 =INFO REPORT==== 30-Nov-2011::17:43:09 ===
-I(<0.665.0>:mod_sspresence:50) : mod_sspresence: on_presence ("demo")
+I(<0.665.0>:mod_sspresence:50) : mod_sspresence: on_presence ("demo@localhost")
 =INFO REPORT==== 30-Nov-2011::17:43:09 ===
 I(<0.665.0>:mod_sspresence:56) : 
-mod_sspresence: set_presence_script call with  user ("demo") and status ("chat")
+mod_sspresence: set_presence_script call with  userJid ("demo@localhost") and status ("chat")
 ```
   
 &nbsp;   
 
 ```
 //Send presence stanza with status
-admin@localhost:~/ejabberd_scripts$ ./emanagement sendPresence demo away
+admin@localhost:~/ejabberd_scripts$ ./emanagement sendPresence demo@localhost away
 ------------------------
 Init Ejabberd Maintenance script
 ------------------------
-demo
-40461314681322670986499400
 Done
 ```
   
@@ -187,7 +185,7 @@ And the xmpp server info report:
 ```
 =INFO REPORT==== 30-Nov-2011::17:36:56 ===
 I(<0.665.0>:mod_sspresence:56) : 
-mod_sspresence: set_presence_script call with  user ("demo") and status ("away")
+mod_sspresence: set_presence_script call with  userJid ("demo@localhost") and status ("away")
 ```
   
 &nbsp;   
@@ -195,7 +193,7 @@ mod_sspresence: set_presence_script call with  user ("demo") and status ("away")
 
 ```
 //Send presence stanza with status
-admin@localhost:~/ejabberd_scripts$ ./emanagement sendMessageToUser SocialStream demo "Hello World"
+admin@localhost:~/ejabberd_scripts$ ./emanagement sendMessageToUser SocialStream demo@localhost "Hello World"
 ------------------------
 Init Ejabberd Maintenance script
 ------------------------
