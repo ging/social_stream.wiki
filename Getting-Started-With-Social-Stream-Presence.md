@@ -293,7 +293,7 @@ If you execute the automatic installation, many parameters (like _cookie_name_ o
 &nbsp;&nbsp;&nbsp;2.1 Specify the Web Domain (Social Stream Rails App Domain) for REST API:  
 `web_domains=[social-stream-node.com]`  
 If the gem is working in local mode (with XMPP and Rails Server hosted in the same server) the _localhost_ value it's ok.  
-If the web domain name and its url do not match,you need also to specify the web domain url:  
+If the web domain name and its url do not match, you need also to specify the web domain url:  
 `social-stream-node.com=social-stream-node:3000.com`  
   
 &nbsp;&nbsp;&nbsp;2.2 Specify the Ejabberd user.  
