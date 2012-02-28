@@ -214,8 +214,8 @@ We need to add two new files in this folder: **auth.log** and **scripts.log** wh
 ```
 &nbsp;  
 
-&nbsp;&nbsp;&nbsp;1.2. Define the domain served by ejabberd  
-`{hosts, ["social-stream-xmpp-node.com"]}.`
+&nbsp;&nbsp;&nbsp;1.2. Define the web domains served by ejabberd  
+`{hosts, ["social-stream-node.com"]}.`
   
 &nbsp;&nbsp;&nbsp;1.3. Authentication method  
 We need to change the authentication method from internal (default option) to external, to allow ejabberd to authenticate using an external script. 
