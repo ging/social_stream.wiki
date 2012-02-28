@@ -1,0 +1,1 @@
+Setting up video chat service in Social Stream Presence
