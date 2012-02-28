@@ -290,8 +290,8 @@ We need to specify the full path to the SSL certificate file and uncomment this 
 
 If you execute the automatic installation, many parameters (like _cookie_name_ or _ejabberd_password_) will be already configured correctly , you just need to configure the following parameters:  
 
-&nbsp;&nbsp;&nbsp;2.1 Specify the Web Domain (Rails Social Stream App Domain) for REST API:  
-`web_domain=social-stream-node.com`  
+&nbsp;&nbsp;&nbsp;2.1 Specify the Web Domain (Social Stream Rails App Domain) for REST API:  
+`web_domains=[social-stream-node.com]`  
 If the gem is working in local mode (with XMPP and Rails Server hosted in the same server) the _localhost_ value it's ok.  
 
 &nbsp;&nbsp;&nbsp;2.2 Specify the Ejabberd user.  
