@@ -4,7 +4,7 @@ Social Stream Presence provides everything you need for including presence, inst
 # Features
 ##  
   
-* Transparent Presence Service.   
+* Transparent presence service.   
 * Secure authentication.  
 * Chat based on Xmpp.  
 * Video chat service.   
