@@ -96,9 +96,6 @@ For example, to get the roster of a user with slug _demo_ and domain _localhost_
 
 ```
 admin@localhost:~/ejabberd_scripts$ ./emanagement getRoster demo@localhost
-------------------------
-Init Ejabberd Maintenance script
-------------------------
 pamela-hall@localhost	Pamela	both	none	SocialStream
 terry-alvarez@localhost	Terry	both	none	SocialStream
 lois-johnson@localhost	Lois	both	none	SocialStream
@@ -146,9 +143,6 @@ Remember that to send a stanza as a user, the user needs to have an active sessi
 ```
 //Send available presence stanza
 admin@localhost:~/ejabberd_scripts$ ./emanagement setPresence demo@localhost
-------------------------
-Init Ejabberd Maintenance script
-------------------------
 Done
 ```
   
@@ -167,9 +161,6 @@ mod_sspresence: set_presence_script call with  userJid ("demo@localhost") and st
 ```
 //Send presence stanza with status
 admin@localhost:~/ejabberd_scripts$ ./emanagement sendPresence demo@localhost away
-------------------------
-Init Ejabberd Maintenance script
-------------------------
 Done
 ```
   
@@ -187,9 +178,6 @@ mod_sspresence: set_presence_script call with  userJid ("demo@localhost") and st
 ```
 //Send message to user
 admin@localhost:~/ejabberd_scripts$ ./emanagement sendMessageToUser SocialStream demo@localhost "Hello World"
-------------------------
-Init Ejabberd Maintenance script
-------------------------
 Done
 ```
   
