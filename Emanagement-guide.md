@@ -105,14 +105,10 @@ lois-johnson@localhost	Lois	both	none	SocialStream
 ```
   
 
-If we want to get all rosters (for example, to check if the database is synchronized correctly) :  
+If we want to get all rosters of the _localhost_ domain (for example, to check if the database is synchronized correctly) :  
 
 ```
 admin@localhost:~/ejabberd_scripts$ ./emanagement printAllRostersByDomain localhost
-------------------------
-Init Ejabberd Maintenance script
-------------------------
-
 -------------------------------------
 jacqueline-moore Roster
 -------------------------------------
@@ -133,9 +129,6 @@ We can also check if a bidirecctional contact is reflected in the ejabberd datab
 
 ```
 admin@localhost:~/ejabberd_scripts$ ./emanagement checkBidirecctionalBuddys demo@localhost pamela-hall@localhost
-------------------------
-Init Ejabberd Maintenance script
-------------------------
 true
 ```
 
