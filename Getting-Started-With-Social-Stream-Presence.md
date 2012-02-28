@@ -304,26 +304,23 @@ By default if you install ejabberd with `sudo apt-get install ejabberd` the user
 &nbsp;  
 If you execute the automatic installation, you can <a href="#permissions"> [ SKIP ] </a> the following steps :   
 
-&nbsp;&nbsp;&nbsp;2.3 Specify the domain served by ejabberd  
-`server_domain=social-stream-xmpp-node.com`    
-
-&nbsp;&nbsp;&nbsp;2.4 Specify the scripts path   
+&nbsp;&nbsp;&nbsp;2.3 Specify the scripts path   
 `scripts_path=/my_scripts_path`  
 
-&nbsp;&nbsp;&nbsp;2.5 Cookie name    
+&nbsp;&nbsp;&nbsp;2.4 Cookie name    
 Social Stream Presence allow two different user authentication methods: authentication by user and password (`http://social-stream-node.com/users/sign_in`), and authentication by encrypted session cookie (`http://social-stream-node.com/api/me`), if we will use authentication by encrypted cookie we need also specify the cookie name used in the Social Stream rails application.    
 So check this line in your `app/config/initializers/session_store.rb`:  
 `Global::Application.config.session_store :cookie_store, :key => '_rails_server_cookie'`  
 and write the __rails_server_cookie_ value in this ssconfig.cfg line:  
 `cookie_name=_rails_server_cookie`  
 
-&nbsp;&nbsp;&nbsp;2.6 Xmpp Server password  
+&nbsp;&nbsp;&nbsp;2.5 Xmpp Server password  
 In order to allow Ejabberd to call the API methods, we need to specify a password:    
 `ejabberd_password=password`  
 We must put the same password as we write in the Social Stream initializer: `yourApp/config/initializers/social_stream_presence.rb` .  
 When the initializer is generated, a random password is generated too, but if we want we can generate a new password with the provided script `social_stream/presence/ejabberd/ejabberd_scripts/development_scripts/generate_random_password` passing the password's length as a parameter.  
 
-&nbsp;&nbsp;&nbsp;2.7 Enable Secure Access to Social Stream Presence REST API  
+&nbsp;&nbsp;&nbsp;2.6 Enable Secure Access to Social Stream Presence REST API  
 By default the access will be performed with _basic access_, that it's perfectly valid (and recommended) to work in local mode or to work in remote mode when traffic between Web and Xmpp server is exchanged by trust networks.  
 Anyway, if you want to allow _secure access_ to [Social Stream Presence REST API](https://github.com/ging/social_stream/wiki/Social-Stream-Presence-REST-API), you need to change or add this line in the ssconfig.cfg file:      
   
