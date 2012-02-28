@@ -520,12 +520,7 @@ If the logs are empty, scripts are not running (look at script header issue) or 
 By default the ruby scripts header is:  
 `#!/usr/bin/env ruby`  
   
-Maybe you dont have _ruby_ in your path (or you are using [RVM](http://beginrescueend.com/)) and you need to change the scripts header, no problem:  
-`set_script_header.sh`  
-This bash script will write the ruby full path (getting by _which ruby_) to the scripts header. Also you can specify the path you want as a parameter:  
-`set_script_header.sh /usr/bin/ruby`  
-  
-Be careful modifying script headers, because, as shown in the <a href="#permissions"> file permissions scheme </a>,  different users can require different headers.   
+Maybe you dont have _ruby_ in your path (or you are using [RVM](http://beginrescueend.com/)) and you need to change the scripts header. In this case you must open the scripts and change the header manually. Be careful modifying script headers, because, as shown in the <a href="#permissions"> file permissions scheme </a>,  different users can require different headers.   
   
 ### <a name="issue_widget_refresh">Chat Widget not refresh automatically</a>  
    
