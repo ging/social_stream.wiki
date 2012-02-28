@@ -340,7 +340,7 @@ If the gem is going to work in **remote mode** accesing xmpp server via SSH, the
   
 Before starting take a look at this scheme:   
   
-[[/images/sspresence/permissions_scheme.jpg]]    
+[[/images/sspresence/permissions_scheme_b.jpg]]    
    
 Emanagement script require to execute ejabberdctl commands with `sudo -u ejabberd` (where _ejabberd_ is the xmpp server user), so, we need to do one more step (for all users except ejabberd):  
   
