@@ -61,9 +61,9 @@ that can be executed by this ruby function:
 `SocialStream::Presence::XmppServerOrder::addBuddyToRoster(userSid,buddySid,buddyNick,buddyGroup,subscription_type)`  
   
 Bidirectional Social Stream contacts are reflected to xmpp rosters using this emagement function:  
-`setBidireccionalBuddys userASid userBSid userANick userBNick groupForA groupForB`  
+`setBidireccionalBuddys userAJid userBJid userANick userBNick groupForA groupForB`  
 that can be executed by this ruby function:  
-`SocialStream::Presence::XmppServerOrder::setRosterForBidirectionalTie(userASid,userBSid,userANick,
+`SocialStream::Presence::XmppServerOrder::setRosterForBidirectionalTie(userAJid,userBJid,userANick,
 userBNick,groupForA,groupForB)`
    
 A **buddy** it's just a roster item, a contact added to a roster.  
