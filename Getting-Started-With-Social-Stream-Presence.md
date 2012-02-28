@@ -9,6 +9,7 @@ Social Stream Presence provides everything you need for including presence, inst
 * Dos.  
   
   
+&nbsp;    
 The services architecture is as shown below:  
 
 [[/images/sspresence/main_scheme.jpg]]  
