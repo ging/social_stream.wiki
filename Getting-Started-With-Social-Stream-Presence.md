@@ -35,7 +35,7 @@ Note that if you have already installed  [Social Stream](http://rubydoc.info/gem
 
 ## Installation
 
-Add to your Gemfile:  
+Add to your Gemfile (if you install only Social Stream Base) :  
 `gem 'social_stream-presence'`
 
 Then run:  
