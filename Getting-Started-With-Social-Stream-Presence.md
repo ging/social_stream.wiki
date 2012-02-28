@@ -75,7 +75,7 @@ You can find the Social Stream Presence initializer at `yourApp/config/initializ
   #config.enable = true
 ```
   
-In `config.domain` we must put our **Xmpp Server** domain (for example _social-stream-xmpp-node.com_).  
+In `config.domain` we must put our **Web Server domain** (for example _social-stream-xmpp-node.com_).  
   
 `config.bosh_service` default value is  `http://root_url/http-bind/` , which should be valid for local mode. For remote mode you must replace root_url by the correct xmpp server domain (for example `http://social-stream-xmpp-node.com/http-bind/`).  
   
