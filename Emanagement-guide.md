@@ -92,7 +92,7 @@ checkUserJid userJid
 checkBidirecctionalBuddys userAJid userBJid
 ```
   
-For example, to get the roster of a user with slug _demo_ and domain _localhost_:  
+For example, to get the roster of a user with jid _demo@localhost_ :  
 
 ```
 admin@localhost:~/ejabberd_scripts$ ./emanagement getRoster demo@localhost
