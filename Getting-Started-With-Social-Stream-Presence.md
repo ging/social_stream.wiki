@@ -77,7 +77,7 @@ You can find the Social Stream Presence initializer at `yourApp/config/initializ
   
 In `config.domain` we must put our **Web Server domain** (for example _social-stream-node.com_).  
   
-`config.bosh_service` default value is  `http://root_url/http-bind/` , which should be valid for local mode. For remote mode you must replace root_url by the correct xmpp server domain (for example `http://social-stream-xmpp-node.com/http-bind/`).  
+`config.bosh_service` default value is  `http://root_url/http-bind/` , which should be valid for local mode. For remote mode you must replace root_url by the correct **XMPP server domain** (for example `http://social-stream-xmpp-node.com/http-bind/`).  
   
 By default, the authentication method is by encrypted session cookie (recommended option), but we can change it to allow users login with its password (`config.auth_method = "password"`). This setting only affects the authentication performed from the browser, access from external xmpp clients is always perform using username and password.  
   
