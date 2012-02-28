@@ -55,7 +55,7 @@ You can find the Social Stream Presence initializer at `yourApp/config/initializ
 1. Main Parameters
 
 ```
-  #Configures XMPP Server Domain
+  #Configures Web Server Domain served by XMPP Server
   config.domain = "localhost"
   #Configures Bosh Service Path
   #config.bosh_service = "http://xmpp-proxy/http-bind"
