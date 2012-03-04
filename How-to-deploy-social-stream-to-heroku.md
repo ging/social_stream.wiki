@@ -38,7 +38,7 @@ But this time we are aiming higher, to the cloud!
 
 ***
 
-**3.) Git **
+**3.) Git**
 
 Git and heroku are highly related, in fact you will push a local git repository to heroku:
 
@@ -83,9 +83,19 @@ And you're done!!
 If everything went as expected you can now login to your heroku account -> My apps and see something like this:
 
 ![heroku final step](https://github.com/ging/social_stream/wiki/images/heroku/heroku_fina_step.png)
+
+***
+
+**5.) Post installation tips**
+
+After installing, remember to setup your default URL option at `config/environments/production.rb`:
+
+```ruby
+config.action_mailer.default_url_options = { :host => 'myapp.herokuapp.com'}
+```
+
+Otherwise some views will report a 500 error.
+
 ***
 
 Check out the result at: http://demo-social-stream.herokuapp.com/
-
-
- 
