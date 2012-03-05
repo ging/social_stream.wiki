@@ -14,7 +14,7 @@ API key: "your OpenTok API key"
 API secret: "your OpenTok API secret"
 ```
   
-
+&nbsp;  
 &nbsp;&nbsp;2. Update the initializer.  
 You can find the Social Stream Presence initializer at `yourApp/config/initializers/social_stream_presence.rb`.  
 You only need to fill two params with the keys mentioned above:   
