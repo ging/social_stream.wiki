@@ -235,7 +235,7 @@ We need to add two new files in this folder: **auth.log** and **scripts.log** wh
 ```
 &nbsp;  
 
-&nbsp;&nbsp;&nbsp;1.2. Setting up MUC (Multi-User-Chat) configuration  
+&nbsp;&nbsp;&nbsp;1.2. Setting up MUC (Multi-User-Chat) configuration.  
 &nbsp;&nbsp;&nbsp; You need to configure the MUC permissions:  
 
 ```
