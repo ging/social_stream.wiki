@@ -1,6 +1,6 @@
 Social Stream Presence uses [OpenTok](http://www.tokbox.com/opentok/api) to provide videoconference support.  
  
-1. Get your open tok api key  
+1. Get your OpenTok api key  
 Follow this instructions: [Get an OpenTok APIKey](http://www.tokbox.com/opentok/api/documentation/gettingstarted#getAPIKey).  
   
 
@@ -16,4 +16,4 @@ You only need to add two new fields:
   #config.opentok_api_secret = ""
 ```
   
-Since you specify an opentok api key, automatically, a new icon will be displayed in the chat windows to start the videoconference.  
+Since you specify an OpenTok api key, automatically, a new icon will be displayed in the chat windows to start the videoconference.  
