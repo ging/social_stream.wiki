@@ -6,7 +6,8 @@ Social Stream Presence provides everything you need for including presence, inst
   
 * Transparent presence service.   
 * Secure authentication for web clients and external Xmpp clients.  
-* Chat based on Xmpp.  
+* Chat based on Xmpp. 
+* Multi-User-Chat (MUC) service.   
 * Video chat service.   
 * Remote presence server support.  
 * Multidomain support.  
@@ -190,8 +191,12 @@ If you execute the automatic installation, you can <a href="#set_up_ejabberd"> [
 **mod-admin-extra** for implement many additional administrative commands using ejabberdctl:   
  Copy `social_stream/presence/ejabberd/mod_admin_extra/mod_admin_extra.beam` to ejabberds module path: `/lib/ejabberd/ebin/` or `/usr/lib/ejabberd/ebin/` by default.
 * 
+**mod-muc-admin** for implement many additional administrative MUC (Multi-User-Chat) commands using ejabberdctl:  
+ Copy `social_stream/presence/ejabberd/mod_muc_admin/mod_muc_admin.beam` to ejabberds module path: `/lib/ejabberd/ebin/` or `/usr/lib/ejabberd/ebin/` by default.  
+*
 **mod-sspresence** to comunicate Ejabberd Server with our Social Stream Rails Application:   
- Copy `social_stream/presence/ejabberd/mod_sspresence/mod_sspresence.beam` to ejabberds module path: `/lib/ejabberd/ebin/` or `/usr/lib/ejabberd/ebin/` by default.
+ Copy `social_stream/presence/ejabberd/mod_sspresence/mod_sspresence.beam` to ejabberds module path: `/lib/ejabberd/ebin/` or `/usr/lib/ejabberd/ebin/` by default.  
+*
 
 ## - Include Scripts
 We need to copy the scripts located in `social_stream/presence/ejabberd/ejabberd_scripts/` to the **scripts_path** folder previously determined (`/etc/ejabberd/ejabberd_scripts/` if you follow the example).  
