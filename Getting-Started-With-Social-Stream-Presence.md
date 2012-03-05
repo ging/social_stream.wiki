@@ -518,7 +518,7 @@ Start the ejabberd server
   
 We need to synchronize the Social Stream Rails Application database with Ejabberd database.  
 Synchronize rosters (xmpp server buddy lists).   
-`bundle exec rake presence:synchronize:rosters`
+`bundle exec rake presence:synchronize:rosters`  
 Synchronize rooms (Group's chat rooms).   
 `bundle exec rake presence:synchronize:rooms`
 
