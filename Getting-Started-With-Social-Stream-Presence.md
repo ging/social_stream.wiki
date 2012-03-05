@@ -229,6 +229,7 @@ We need to add two new files in this folder: **auth.log** and **scripts.log** wh
   {mod_http_bind, []},  
   {mod_sspresence, []},
   {mod_admin_extra, []},
+  {mod_muc_admin, []},
   {mod_...,    []},    
  ]}.  
 ```
