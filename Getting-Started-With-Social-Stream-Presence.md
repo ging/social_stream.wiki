@@ -235,10 +235,12 @@ We need to add two new files in this folder: **auth.log** and **scripts.log** wh
 ```
 &nbsp;  
 
-&nbsp;&nbsp;&nbsp; You need also to configure the MUC permissions:  
+&nbsp;&nbsp;&nbsp;1.2. Setting up MUC (Multi-User-Chat) configuration  
+&nbsp;&nbsp;&nbsp; You need to configure the MUC permissions:  
 
 ```
 %%  
+%% MODULES
 %% Modules enabled in all ejabberd virtual hosts.  
 %%  
  {modules,
@@ -254,6 +256,27 @@ We need to add two new files in this folder: **auth.log** and **scripts.log** wh
   } 
 ```
 &nbsp;  
+
+&nbsp;&nbsp;&nbsp; Define the access rules:  
+
+```
+%%%.   ============
+%%%'   ACCESS RULES
+
+[...]
+
+%%%%%%%%%%%%%%%%%%
+%% MUC permissions
+%%%%%%%%%%%%%%%%%%
+
+%% All users can create rooms:
+{access, muc_create, [{allow, all}]}.
+%% Admins of this server are also admins of the MUC service:
+{access, muc_admin, [{allow, admin}]}.
+%% All users are allowed to use the MUC service:
+{access, muc, [{allow, all}]}.
+```
+&nbsp; 
 
 &nbsp;&nbsp;&nbsp;1.2. Define the web domains served by ejabberd  
 `{hosts, ["social-stream-node.com"]}.`
