@@ -235,6 +235,26 @@ We need to add two new files in this folder: **auth.log** and **scripts.log** wh
 ```
 &nbsp;  
 
+&nbsp;&nbsp;&nbsp; You need also to configure the MUC permissions:  
+
+```
+%%  
+%% Modules enabled in all ejabberd virtual hosts.  
+%%  
+ {modules,
+ ...
+ {mod_muc,      [
+		  %%{host, "conference.@HOST@"},
+		  {access, muc},
+		  {access_create, muc_create},
+		  {access_persistent, muc_create},
+		  {access_admin, muc_admin}
+		 ]},
+  ....
+  } 
+```
+&nbsp;  
+
 &nbsp;&nbsp;&nbsp;1.2. Define the web domains served by ejabberd  
 `{hosts, ["social-stream-node.com"]}.`
   
