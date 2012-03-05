@@ -17,3 +17,5 @@ You only need to add two new fields:
 ```
   
 Since you specify an OpenTok api key, automatically, a new icon will be displayed in the chat windows to start the videoconference.  
+
+[[http://social-stream.dit.upm.es/wp-content/uploads/2012/02/ss-presence-rocks.png]]   
