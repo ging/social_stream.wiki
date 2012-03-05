@@ -1,12 +1,22 @@
-Social Stream Presence uses [OpenTok](http://www.tokbox.com/opentok/api) to provide videoconference support.  
+Social Stream Presence uses [OpenTok](http://www.tokbox.com/opentok/api) to provide videoconference support. Setting up this service is incredibly easy.  
  
 1. Get your OpenTok api key  
 Follow this instructions: [Get an OpenTok APIKey](http://www.tokbox.com/opentok/api/documentation/gettingstarted#getAPIKey).  
   
+After submit the form you will receive a email like this:   
 
+```
+TokBox
+Hi,
+This key is yours for developing with the OpenTok API:
+
+API key: "your OpenTok API key"
+API secret: "your OpenTok API secret"
+```
+  
 2. Update the initializer.  
 You can find the Social Stream Presence initializer at `yourApp/config/initializers/social_stream_presence.rb`.  
-You only need to add two new fields:   
+You only need to fill two new fields with the keys mentioned above:   
 
 ```
   #OpenTok settings (Only for videochat)
