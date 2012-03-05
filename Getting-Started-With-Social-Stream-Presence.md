@@ -516,9 +516,11 @@ Start the Social Stream Rails Application if you haven't started yet:
 Start the ejabberd server  
 `sudo /etc/init.d/ejabberd start`  
   
-Synchronize rosters (xmpp server buddy lists).  
 We need to synchronize the Social Stream Rails Application database with Ejabberd database.  
+Synchronize rosters (xmpp server buddy lists).   
 `bundle exec rake presence:synchronize:rosters`
+Synchronize rooms (Group's chat rooms).   
+`bundle exec rake presence:synchronize:rooms`
 
 To keep the presence synchronize we need to run the **presence:synchronize:connections** rake task before each deployment, for example, if you use capistrano, add the following lines to deploy.rb file could help:
 
