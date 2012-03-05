@@ -252,10 +252,9 @@ We need to add two new files in this folder: **auth.log** and **scripts.log** wh
 		  {access_persistent, muc_create},
 		  {access_admin, muc_admin}
 		 ]},
-  ....
+  ...
   } 
 ```
-&nbsp;  
 
 &nbsp;&nbsp;&nbsp; Define the access rules:  
 
@@ -278,10 +277,10 @@ We need to add two new files in this folder: **auth.log** and **scripts.log** wh
 ```
 &nbsp; 
 
-&nbsp;&nbsp;&nbsp;1.2. Define the web domains served by ejabberd  
+&nbsp;&nbsp;&nbsp;1.3. Define the web domains served by ejabberd  
 `{hosts, ["social-stream-node.com"]}.`
   
-&nbsp;&nbsp;&nbsp;1.3. Authentication method  
+&nbsp;&nbsp;&nbsp;1.4. Authentication method  
 We need to change the authentication method from internal (default option) to external, to allow ejabberd to authenticate using an external script. 
 Comment this line `%%{auth_method, internal}.`  
 And uncomment or add this line `{auth_method, external}.`  
@@ -314,17 +313,17 @@ Finally, this section of ejabberd.cfg should look something like this:
 ```
 &nbsp;   
 
-&nbsp;&nbsp;&nbsp;1.4. Allow secure communication with [TLS](http://en.wikipedia.org/wiki/Transport_Layer_Security).  
+&nbsp;&nbsp;&nbsp;1.5. Allow secure communication with [TLS](http://en.wikipedia.org/wiki/Transport_Layer_Security).  
 To allow this feature you need to generate a SSL certificate, if you want to generate a simple self-signed certificate for ejabberd the following instructions will help you:  
 
-&nbsp;&nbsp;&nbsp;1.4.1 Generate a simple self-signed certificate for ejabberd   
+&nbsp;&nbsp;&nbsp;1.5.1 Generate a simple self-signed certificate for ejabberd   
 We will use **make-ssl-cert** :  
 `apt-get install ssl-cert`  
 The template is located in `/usr/share/ssl-cert/ssleay.cnf`, we modify it to add this line `days = 7000`, to generate a 20 years duration certificate.    
 Finally we generate the certificate:  
 `make-ssl-cert /usr/share/ssl-cert/ssleay.cnf /etc/ejabberd/ejabberdCertificate.pem`  
 
-&nbsp;&nbsp;&nbsp;1.4.2 Enable TLS  
+&nbsp;&nbsp;&nbsp;1.5.2 Enable TLS  
 We need to specify the full path to the SSL certificate file and uncomment this line:  
 
 
