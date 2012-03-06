@@ -277,6 +277,14 @@ We need to add two new files in this folder: **auth.log** and **scripts.log** wh
 ```
 &nbsp; 
 
+&nbsp;&nbsp;&nbsp; If you want, you can deny creation room permissions to all users, the group rooms will continue create properly and users will be able to access them, but they will not be able to create new rooms:  
+
+```
+%% Any user can create rooms:
+{access, muc_create, [{deny, all}]}.
+```
+&nbsp;  
+  
 &nbsp;&nbsp;&nbsp;1.3. Define the web domains served by ejabberd  
 `{hosts, ["social-stream-node.com"]}.`
   
