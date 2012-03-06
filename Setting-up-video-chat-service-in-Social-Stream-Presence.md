@@ -28,9 +28,8 @@ You only need to fill two params with the keys mentioned above:
 ```
   
 Since you specify an OpenTok api key, automatically, a new icon will be displayed in the chat windows to start the videoconference.   
-  
-&nbsp;   
 
+&nbsp;   
 &nbsp;&nbsp;3. [Get access to OpenTok production environment](http://www.tokbox.com/opentok/api/tools/js/launch).  
 Finally you need to submit [this](http://www.tokbox.com/opentok/api/tools/js/launch) form.  
 That's all!  
