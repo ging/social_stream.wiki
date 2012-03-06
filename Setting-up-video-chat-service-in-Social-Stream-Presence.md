@@ -31,8 +31,9 @@ Since you specify an OpenTok api key, automatically, a new icon will be displaye
   
 &nbsp;   
 
-
-&nbsp;&nbsp;2. Get access to our production environment. http://www.tokbox.com/opentok/api/tools/js/launch
+&nbsp;&nbsp;4. [Get access to OpenTok production environment](http://www.tokbox.com/opentok/api/tools/js/launch).  
+Finally you need to submit [this](http://www.tokbox.com/opentok/api/tools/js/launch) form.  
+That's all!  
 &nbsp;   
   
 [[http://social-stream.dit.upm.es/wp-content/uploads/2012/02/ss-presence-rocks.png]]   
