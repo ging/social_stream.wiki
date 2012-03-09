@@ -40,6 +40,7 @@ sudo apt-get install libreadline-dev  zlib1g-dev libssl-dev
 * [[How to change controllers, models, views, assets, localizations...]]
 * [[How to add new activity types]]
 * [[Documents' paths]]
+* [[How to start only one resque worker]]
 
 #### Model
 
