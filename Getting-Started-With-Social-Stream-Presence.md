@@ -8,7 +8,8 @@ Social Stream Presence provides everything you need for including presence, inst
 * Secure authentication for web clients and external Xmpp clients.  
 * Chat based on Xmpp. 
 * Multi-User-Chat (MUC) service.   
-* Video chat service.   
+* Video chat service.  
+* Multiplayer games core.   
 * Remote presence server support.  
 * Multidomain support.  
 * Automatic installation and configuration.  
