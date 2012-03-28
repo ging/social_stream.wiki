@@ -33,6 +33,20 @@ Use `rake ts:rebuild` if you have changed or added the `define_index` method for
 
 Use `rake ts:start` and `rake ts:stop` to start and stop the sphinx server.
 
+## Deploying with capistrano
+
+You may want to rebuild the indexes every time your application is deployed, so changes in your code reach the index structure. Add this to your ```config/deploy.rb```
+
+```rb
+before 'deploy:restart', 'deploy:rebuild_sphinx'
+
+namespace :deploy do
+  task :rebuild_sphinx do
+    run "cd #{ release_path } && bundle exec \\"rake ts:rebuild RAILS_ENV=production\\""
+  end
+end
+```
+
 ## Setting up the cron job to index new items
 
 TODO
