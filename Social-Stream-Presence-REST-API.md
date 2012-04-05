@@ -101,7 +101,7 @@ We can write our own api calls in a easy way using rest_api_client_script:
 
 ```
 def myHook(param1,param2)
-    log(getMethodName,"(My message: #{param1},#{param2})")
+    log($script_title,"Call #{getMethodName}(#{param1},#{param2})")
     url = "http://" + getWebDomainUrlFromDomain(domain) + "/xmpp/hookRoute"
 
     params = {}
