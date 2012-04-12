@@ -426,10 +426,12 @@ For more control, we can replace `(ALL)` for `(ejabberd)` that ensures that the 
 &nbsp;&nbsp;&nbsp;<a href="#reverse_proxy">[ SKIP ]</a>  
 
 By default:  
+
 ```
 #Emanagement configuration
 users_require_sudo=all
 ```
+
   
 Instead of all, we can select the users allowed to execute emanegement commands as _sudo -u ejabberd_  in **ssconfig.cfg** (remember that it is not necessary to add the ejabberd user) in this way:  
 
