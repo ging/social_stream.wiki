@@ -57,4 +57,14 @@ end
 The sidebar is on the right-side of the views. It can be customized in the same way than the toolbar
 
 # Location
-A location method is available to include the breadcrums in the view is and the levels over it (Base > Messages > New Message, Base > Inbox, etc.). Check the documentation at [[http://rdoc.info/gems/social_stream-base/LocationHelper#location-instance_method]] 
+A location method is available to include the breadcrums in the view is and the levels over it (Base > Messages > New Message, Base > Inbox, etc.). Check the documentation at [[http://rdoc.info/gems/social_stream-base/LocationHelper#location-instance_method]]
+
+To remove the location at all, you can use the following code in `config/initializers/social_stream.rb`
+
+```ruby
+SocialStream::Views::Location.module_eval do
+  def location(*args)
+    ""
+  end
+end
+``` 
