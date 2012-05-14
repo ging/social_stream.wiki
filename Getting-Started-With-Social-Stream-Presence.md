@@ -590,7 +590,8 @@ If the logs are empty, scripts are not running (look at script header issue) or 
 ## Frequent issues  
 
 * <a href="#issue_script_header">Script headers</a> 
-* <a href="#issue_widget_refresh">Chat Widget not refresh automatically</a>  
+* <a href="#issue_widget_refresh">Chat Widget not refresh automatically</a> 
+* <a href="https://github.com/ging/social_stream/issues/251">Use HTTPS</a>  
 
 ### <a name="issue_script_header">Script headers</a>  
   
