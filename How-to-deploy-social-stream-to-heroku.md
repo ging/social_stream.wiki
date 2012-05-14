@@ -75,12 +75,12 @@ The first time you create an app you will be asked your heroku username & passwo
 N.B. You cannot use sqlite3 on Heroku 
 
 Add this to your Gemfile,
-`group :production do`
-`  gem 'pg'`
-`end`
-`group :development, :test do`
-`  gem 'sqlite3'`
-`end`
+`group :production do
+  gem 'pg'
+end
+group :development, :test do
+  gem 'sqlite3'
+end`
 
 then do a bundle update, git commit.
 
