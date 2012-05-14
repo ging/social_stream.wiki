@@ -72,6 +72,17 @@ Inside your app folder execute:
 
 The first time you create an app you will be asked your heroku username & password.
 
+N.B. You cannot use sqlite3 on Heroku 
+
+Add this to your Gemfile,
+group :production do
+  gem 'pg'
+end
+group :development, :test do
+  gem 'sqlite3'
+end
+then do a bundle update, git commit.
+
 Finally execute:
 
 `git push heroku master`
@@ -83,6 +94,9 @@ And you're done!!
 If everything went as expected you can now login to your heroku account -> My apps and see something like this:
 
 ![heroku final step](https://github.com/ging/social_stream/wiki/images/heroku/heroku_fina_step.png)
+
+
+
 
 ***
 
