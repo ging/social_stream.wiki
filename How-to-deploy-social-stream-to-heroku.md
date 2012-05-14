@@ -22,6 +22,19 @@ Look for your Gemfile and add this line:
 
 `gem 'social_stream'`
 
+
+N.B. You cannot use sqlite3 on Heroku 
+
+Add this to your Gemfile,
+
+    group :production do
+      gem 'pg'
+    end
+    group :development, :test do
+      gem 'sqlite3'
+    end
+
+
 Now run:
 
 `bundle update`
@@ -72,18 +85,6 @@ Inside your app folder execute:
 
 The first time you create an app you will be asked your heroku username & password.
 
-N.B. You cannot use sqlite3 on Heroku 
-
-Add this to your Gemfile,
-
-    group :production do
-      gem 'pg'
-    end
-    group :development, :test do
-      gem 'sqlite3'
-    end
-
-then do a bundle update, git commit.
 
 Finally execute:
 
