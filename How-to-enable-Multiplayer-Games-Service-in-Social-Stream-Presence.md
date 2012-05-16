@@ -1,4 +1,4 @@
-Social Stream Presence provides a Multiplayer Games Service, allowing users to play through chat.  
+Social Stream Presence provides a multiplayer games service, allowing users to play through chat.  
  
 1. Enable Multiplayer Games Service  in the initializer  
 You can find the Social Stream Presence initializer at `yourApp/config/initializers/social_stream_presence.rb`.  
