@@ -16,4 +16,4 @@ That's all!
 
 &nbsp;   
   
-[[http://social-stream.dit.upm.es/wp-content/uploads/2012/02/ss-presence-rocks.png]]   
+[[/images/sspresence/MultiplayerGamesExample.png]]   
