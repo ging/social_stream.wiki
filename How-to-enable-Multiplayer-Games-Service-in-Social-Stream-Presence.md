@@ -2,7 +2,7 @@ Social Stream Presence provides a multiplayer games service, allowing users to p
  
 1. Update the initializer  
 You can find the Social Stream Presence initializer at `yourApp/config/initializers/social_stream_presence.rb`.  
-You only need to write or uncomment one line:   
+You only need to add or uncomment one line:   
 
 ```
   #Multiplayer Games Service
