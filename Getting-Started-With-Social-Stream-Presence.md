@@ -1,6 +1,7 @@
 Social Stream Presence provides everything you need for including presence, instant messaging and video chat services in your social network website, including a complete chat fully integrated with Social Stream.  
 &nbsp;   
 Show [Social Stream Presence Demo](http://www.youtube.com/watch?v=mfxmNMdnHO0).  
+Or [download high quality video](https://github.com/ging/social_stream/wiki/doc/sspresence/DemoSSPresence.avi).  
 
 
 ##
