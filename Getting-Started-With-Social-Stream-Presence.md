@@ -619,6 +619,7 @@ It's probably a database synchronization problem, to check if the Ejabberd datab
 * [How to enable Social Stream Chat in external XMPP clients like Pidgin](https://github.com/ging/social_stream/wiki/How-to-enable-Social-Stream-Chat-in-external-XMPP-clients-like-Pidgin)
 * [Config a Social Stream Presence XMPP Client using Xmpp4r](https://github.com/ging/social_stream/wiki/Config-a-Social-Stream-Presence-XMPP-Client-using-Xmpp4r)
 * [How to Set Up Flash to recognize your camera](https://github.com/ging/social_stream/wiki/How-to-Set-Up-Flash-to-recognize-your-camera)
+* [How to enable Multiplayer Games Service in Social Stream Presence](https://github.com/ging/social_stream/wiki/How-to-enable-Multiplayer-Games-Service-in-Social-Stream-Presence)
 
 
 
