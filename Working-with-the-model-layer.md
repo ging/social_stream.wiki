@@ -43,3 +43,14 @@ LIKE
 l=Like.build(Actor.last, User.last, p.post_activity) 
 l.save 
 ```
+
+
+FOLLOW
+======
+```ruby
+a=Actor.first
+b=Actor.last
+contct=a.sent_contacts.find_or_create_by_receiver_id b.id 
+contct.relation_ids = Array.wrap(Relation::Follow.instance.id) # A starts following B
+contct.relation_ids = Array.new # A stops following B
+```
