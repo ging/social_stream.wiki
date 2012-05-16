@@ -10,7 +10,7 @@ You only need to add or uncomment one line:
   config.games = true
 ```
   
-Since you specify this param, a new icon will be displayed in the chat windows to start the multiplayer games service.   
+Since you specify this param, a new star icon will be displayed in the chat windows to start the multiplayer games service.   
 That's all!
 &nbsp;   
 
