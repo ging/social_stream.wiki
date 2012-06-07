@@ -20,7 +20,7 @@ p=Post.new do |p|
 p.text="Sample post" 
 p.author_id=User.last.actor.id 
 p.owner_id=Actor.first.id 
-p.user_author_id=User.last.id 
+p.user_author_id=User.last.actor.id 
 p.save! 
 ```
 
@@ -32,7 +32,7 @@ c = Comment.create! :text => "Sample comment",
                                 :updated_at => Time.now.to_i, 
                                 :author_id => User.first.actor.id, 
                                 :owner_id => p.owner_id, 
-                                :user_author_id => User.first.id, 
+                                :user_author_id => User.first.actor.id, 
                                 :_activity_parent_id => p.post_activity.id 
 ```
 
