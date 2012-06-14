@@ -46,7 +46,7 @@ namespace :deploy do
   end
 end
 ```
-## Quick setup Sphinx
+## Quick setup Sphinx on Ubuntu
 1，sudo apt-get install sphinxsearch
 
 2，rake thinking_sphinx:index or rake ts:index or rake ts:in
