@@ -46,6 +46,16 @@ namespace :deploy do
   end
 end
 ```
+## Quick setup Sphinx
+1，sudo apt-get install sphinxsearch
+
+2，rake thinking_sphinx:index or rake ts:index or rake ts:in
+
+3, rake thinking_sphinx:configure or rake ts:conf or rake ts:config
+
+4, rake thinking_sphinx:start or rake ts:start
+  
+5，rake thinking_sphinx:stop or rake ts:stop(if you want to stop)
 
 ## Setting up the cron job to index new items
 
