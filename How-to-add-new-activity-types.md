@@ -12,7 +12,7 @@ For adding new features on social_stream with diferent activities, remember:
 
 * All activities' models should `include SocialStream::Modules::Object` and include an `activity_object_id` integer field in their table.
 
-* Include them in `config/initializer/social_stream.rb` so they are available in for forms, search engine, etc. See the application' `config/initializers/social_stream.rb` for more details.
+* Include them in `config/initializers/social_stream.rb` so they are available in for forms, search engine, etc. See the application' `config/initializers/social_stream.rb` for more details.
 
 
 
