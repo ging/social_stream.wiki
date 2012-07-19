@@ -1,1 +1,1 @@
-[[https://github.com/ging/global3/raw/master/db/modelo_socialstream.png]]
+[[images/schema/social_stream-base.png]]
