@@ -8,7 +8,7 @@ Social Stream Base's database schema is made up of the following blocks:
 * **Objects (Activity Object subtypes)**. Social Stream Base provides [Post](http://rdoc.info/gems/social_stream-base/Post) and [Comment](http://rdoc.info/gems/social_stream-base/Comment), but other Social Stream's components provide more. See [Social-stream-database-schema].
 * **Activities Timeline**: the log of activities that appears in home page and profile page. It is made up of [Activities](http://rdoc.info/gems/social_stream-base/Activity)
 * **Visibility**: Controls who can see activities in the timeline, and contents
-* Mailboxer: the [Mailboxer](https://github.com/ging/mailboxer) provides with support for notifications and private messages
-* acts-as-taggable-on: the [acts-as-taggable-on](https://github.com/ging/mailboxer) gem provides with support for tagging content (Activity Objects)
+* **Mailboxer**: the [Mailboxer](https://github.com/ging/mailboxer) provides with support for notifications and private messages
+* **acts-as-taggable-on**: the [acts-as-taggable-on](https://github.com/mbleigh/acts-as-taggable-on) gem provides with support for tagging content (Activity Objects)
 
 [[images/schema/social_stream-base.png]]
