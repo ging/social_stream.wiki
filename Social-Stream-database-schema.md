@@ -1,0 +1,1 @@
+[[images/schema/social_stream.png]]
