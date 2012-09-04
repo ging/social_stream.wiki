@@ -1,5 +1,4 @@
-
-![S2S decentralized](https://github.com/ging/social2social/wiki/images/SS.decentralized.jpg)
+![S2S decentralized](https://github.com/ging/social_stream/wiki/images/SS.decentralized.jpg)
 
 ***
 # Scenario
