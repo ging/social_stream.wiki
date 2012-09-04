@@ -65,3 +65,4 @@ sudo apt-get install libreadline-dev  zlib1g-dev libssl-dev
 
 * [[Screenshots | http://social-stream.dit.upm.es/?page_id=6]]
 * [[Decentralized policy]]
+* [[Social2Social]]
