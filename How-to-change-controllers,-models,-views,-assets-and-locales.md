@@ -6,9 +6,9 @@ Social Stream is distributed as a gem. To find where Social Stream is installed,
 
 The same applies to localization messages. Entries in you application's `config/locales/*` take precedence over Social Stream's.
 
-# Mixins
+# Decorators
 
-Note that files copied to your application will not be updated when Social Stream is updated. They will not get new features and bug fixes. There is a way to avoid this in the case of `app/models`. Some of them use [[ActiveSupport lazy load hooks|http://api.rubyonrails.org/classes/ActiveSupport.html]] to add functionalities on models. All you have to do is:
+Note that files copied to your application will not be updated when Social Stream is updated. They will not get new features and bug fixes. The a way to avoid this is using *decorators*. They are implemented in the [rails_engine_decorators gem](https://github.com/atd/rails_engine_decorators). All you have to do is:
 
 * Create a module that adds the functionality:
 
@@ -18,10 +18,10 @@ module MyFunctionality
 end
 ```
 
-* Create an initializer in `config/initializers` that includes the module using lazy hooks:
+* Create a decorator in `app/decorators/models/social_stream/base/user` that includes the module using class_eval:
 
 ```ruby
-ActiveSupport.on_load(:user) do
+User.class_eval do
   include MyFunctionality
 end
 ```
