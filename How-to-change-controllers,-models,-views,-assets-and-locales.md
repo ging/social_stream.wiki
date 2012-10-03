@@ -6,7 +6,7 @@ Social Stream is distributed as a gem. To find where Social Stream is installed,
 
 The same applies to localization messages. Entries in you application's `config/locales/*` take precedence over Social Stream's.
 
-# Decorator and mixins
+# Decorators and mixins
 
 Note that files copied to your application will not be updated when Social Stream is updated. They will not get new features and bug fixes. The a way to avoid this is using *decorators*. They are implemented in the [rails_engine_decorators gem](https://github.com/atd/rails_engine_decorators). All you have to do is:
 
