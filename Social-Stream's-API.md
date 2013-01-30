@@ -23,6 +23,91 @@ For example:
 `http://example.com/api/users/options?auth_token=88YeDq13BVzUX4caGt6R`
 
 ## 4. Current api methods
+
+### Home
+
+<table>
+<tr>
+<th>Method</th>
+<th>Path</th>
+<th>Purpose</th>
+</tr>
+<tr>
+<td>
+GET
+</td>
+<td>
+<tt>/home.json</tt>
+</td>
+<td>
+JSON with basic information about the logged user (name, etc.)
+</td>
+</tr>
+</table>
+
+### Images
+<table>
+<tr>
+<th>Method</th>
+<th>Path</th>
+<th>Params</th>
+<th>Purpose</th>
+</tr>
+<tr>
+<td>
+GET
+</td>
+<td>
+<tt>/search.json</tt>
+</td>
+<td>
+q=lince&type=picture
+</td>
+<td>
+Search the word "lince" in the image pool. Returns the json object of the matching images
+</td>
+</tr>
+<tr>
+<td>
+POST
+</td>
+<td>
+<tt>/documents.json</tt>
+</td>
+<td>
+document[file]=<data>&
+document[title]=lince&
+document[description]=description&
+document[tag_list]=one,two
+</td>
+<td>
+Create a new image from file. Returns the json of the new object
+</td>
+</tr>
+</table>
+
+# Global search
+<table>
+<tr>
+<th>Method</th>
+<th>Path</th>
+<th>Purpose</th>
+</tr>
+<tr>
+<td>
+GET
+</td>
+<td>
+<tt>/search?q=lince&type=slide</tt>
+</td>
+<td>
+Search in resources. The `query` parameter includes the search string. The `type` parameter filters by content type
+</td>
+</tr>
+</table>
+
+# Old stuff (needs review)
+
 ### 4.1 Feeds
 
 <table>
