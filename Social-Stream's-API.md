@@ -86,7 +86,7 @@ Create a new image from file. Returns the json of the new object
 </tr>
 </table>
 
-# Global search
+### Global search
 <table>
 <tr>
 <th>Method</th>
