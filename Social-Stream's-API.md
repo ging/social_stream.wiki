@@ -1,6 +1,6 @@
 ## 1. Description
 
-Social Stream t-API (transmitter API) is the easy to use data api for social stream. Right now the API is just a draft and all methods and policies are open for discussion.
+Social Stream API are methods available to get information from any social network built with Social Stream.
 
 ## 2. Authentication
 
