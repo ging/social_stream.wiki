@@ -40,7 +40,28 @@ GET
 <tt>/home.json</tt>
 </td>
 <td>
-JSON with basic information about the logged user (name, etc.)
+JSON with useful information for the logged user (name, timeline, etc.)
+</td>
+</tr>
+</table>
+
+### User
+
+<table>
+<tr>
+<th>Method</th>
+<th>Path</th>
+<th>Purpose</th>
+</tr>
+<tr>
+<td>
+GET
+</td>
+<td>
+<tt>/user.json</tt>
+</td>
+<td>
+JSON with basic information about the logged user (name, email, etc.)
 </td>
 </tr>
 </table>
