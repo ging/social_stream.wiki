@@ -124,7 +124,3 @@ config.action_mailer.default_url_options = { :host => 'myapp.herokuapp.com'}
 ```
 
 Otherwise some views will report a 500 error.
-
-***
-
-Check out the result at: http://demo-social-stream.herokuapp.com/
