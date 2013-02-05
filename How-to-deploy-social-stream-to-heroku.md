@@ -18,30 +18,23 @@ Create a new rails application:
 
 `rails new myawesomesocialstream`
 
-Look for your Gemfile and add this line:
+Next, follow the standard installation instructions for the social_stream gem:
 
-`gem 'social_stream'`
+[[https://github.com/ging/social_stream#installation]]
 
-
-N.B. You cannot use sqlite3 on Heroku 
-
-Add this to your Gemfile,
+You cannot use sqlite3 on Heroku, therefore you must add something like this to your Gemfile:
 
     group :production do
       gem 'pg'
     end
+
     group :development, :test do
       gem 'sqlite3'
     end
 
-
 Now run:
 
 `bundle update`
-
-`rails generate social_stream:install`
-
-`rake db:migrate`
 
 Your app is now ready to be executed locally with:
 
@@ -53,7 +46,7 @@ But this time we are aiming higher, to the cloud!
 
 **Warning**
 
-Make sure to set this in your config/application.rb before proceeding:
+Despite the instructions in contrary, make sure to set this in your config/application.rb before proceeding:
 
 `config.assets.initialize_on_precompile = true`
 
@@ -61,7 +54,7 @@ And run:
 
 `rake assets:precompile`
 
-It is required since the introduction of the new Assets pipeline in Rails 3.1+ for Heroku's Cedar stack if you use the i18n-js (which is included in social_stream by default).
+This command will precompile your assets locally before before uploading to Heroku. You must repeat this command every time you change your assets and before deployment, because Heroku doesn't support initializing the environment during precompilation but the i18n-js gem needs it.
 
 **3.) Git**
 
