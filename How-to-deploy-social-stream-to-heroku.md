@@ -55,13 +55,13 @@ But this time we are aiming higher, to the cloud!
 
 Make sure to set this in your config/application.rb before proceeding:
 
-`config.assets.initialize_on_precompile = false`
+`config.assets.initialize_on_precompile = true`
 
 And run:
 
 `rake assets:precompile`
 
-It is required since the introduction of the new Assets pipeline in Rails 3.1+ for Heroku's Cedar stack.
+It is required since the introduction of the new Assets pipeline in Rails 3.1+ for Heroku's Cedar stack if you use the i18n-js (which is included in social_stream by default).
 
 **3.) Git**
 
