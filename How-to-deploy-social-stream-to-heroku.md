@@ -51,6 +51,18 @@ But this time we are aiming higher, to the cloud!
 
 ***
 
+**Warning**
+
+Make sure to set this in your config/application.rb before proceeding:
+
+`config.assets.initialize_on_precompile = false`
+
+And run:
+
+`rake assets:precompile`
+
+It is required since the introduction of the new Assets pipeline in Rails 3.1+ for Heroku's Cedar stack.
+
 **3.) Git**
 
 Git and heroku are highly related, in fact you will push a local git repository to heroku:
