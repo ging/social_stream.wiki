@@ -25,3 +25,8 @@ User.class_eval do
   include MyFunctionality
 end
 ```
+
+
+Here is a link to a sample application, which just extends the User model:
+
+https://github.com/papeldeorigami/ss_model_decorator
