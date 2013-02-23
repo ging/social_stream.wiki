@@ -12,10 +12,11 @@ add the following anywhere in the file:
 
 gem 'social_stream', :git => 'git://github.com/ging/social_stream.git'
 
+<p>
 group :development do
   gem 'meta_request'
   gem 'pry-rails'
-end
+end</p>
 
 # Run Bundler
 $ bundle
