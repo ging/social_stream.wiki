@@ -1,3 +1,7 @@
+## Installation
+Installing edge Social Stream locally on SQlite.
+https://github.com/ging/social_stream/wiki/Install-Edge-Social-Stream-(2.0.0)
+
 ## Deployment
 
 * [[How to deploy social stream to heroku]]
