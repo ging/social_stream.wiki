@@ -36,6 +36,8 @@ sudo apt-get install libreadline-dev  zlib1g-dev libssl-dev
 ## Upgrade
 
 [[About upgrading Social Stream]]
+[[Upgrading to Social Stream 2.0]]
+
 
 ## Development
 
