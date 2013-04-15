@@ -34,7 +34,7 @@ Social Stream 2.0 uses new thumbnail sizes, in order to optimize bandwidth.
 
 Social Stream 2.0 uses [Sass](http://sass-lang.com/) to fully decouple the views from the style. However, social_stream stylesheets must be compiled at once.
 
-* Change `application.css` to ` *= require social_stream.css.sass` only. Then, create a `app/assets/stylesheets/social_stream.css.sass` with all the `@import social_stream-base`, `@import social_stream-documents`, etc. directives.
+* Change `application.css` to ` *= require social_stream.css.sass` only. Then, create a `app/assets/stylesheets/social_stream.css.sass` with all the imports, like https://github.com/ging/social_stream/blob/master/spec/dummy/app/assets/stylesheets/social_stream.css.sass
 
 # Deface
 
