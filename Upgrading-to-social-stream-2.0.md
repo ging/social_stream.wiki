@@ -17,7 +17,18 @@ Avatars have received an important refactorization. Support for multiple avatars
 
 Social Stream 2.0 uses new thumbnail sizes, in order to optimize bandwidth.
 
-* Run `rake social_stream:attachments:fix` to regenerate the thumbnails.
+* Run `rake social_stream:attachments:fix` to regenerate the thumbnails. You can save the generation of the most heavy formats placing a file in `public/system/paperclip_attachments.yml` with the following content:
+```yaml
+---
+:Video:
+  :file:
+    - :flv
+    - :mp4
+    - :webm
+:Audio:
+  :file:
+    - :webma
+```
 
 # Sass
 
