@@ -14,7 +14,7 @@ After the registration you should have an OAUTH ID/SECRET.
 
 ## Copy & Paste
 
-Once you have them, look for the Omniauth block in config/initializers/devise.rb. Once there, substitute the example `APP_ID` and `APP_SECRET` with the ones you've got from the providers in the corresponding lines. If you are not interesting in using any of those providers, just comment out the corresponding line.
+Once you have them, look for the Omniauth block in `config/initializers/devise.rb`. Once there, substitute the example `APP_ID` and `APP_SECRET` with the ones you've got from the providers in the corresponding lines. If you are not interesting in using any of those providers, just comment out the corresponding line.
 
 Remember to restart your app to apply the changes.
 
