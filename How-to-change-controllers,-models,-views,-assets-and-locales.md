@@ -21,7 +21,7 @@ end
 * Create a decorator in `app/decorators/models/social_stream/base/user_decorator.rb` that includes the module using class_eval:
 
 ```ruby
-requiere "MyFunctionality"
+require "MyFunctionality"
 
 User.class_eval do
   include MyFunctionality
