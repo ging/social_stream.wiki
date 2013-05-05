@@ -18,7 +18,7 @@ module MyFunctionality
 end
 ```
 
-* Create a decorator in `app/decorators/models/social_stream/base/user` that includes the module using class_eval:
+* Create a decorator in `app/decorators/models/social_stream/base/user_decorator.rb` that includes the module using class_eval:
 
 ```ruby
 User.class_eval do
