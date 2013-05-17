@@ -1,14 +1,14 @@
-Social Stream 2.0 principal changes consist on a full rewrite of the views. It should not be too hard to migrate from version 1.0 to 2.0 if you have not touched your views.
+Social Stream 2.0 principal changes consist on a full rewrite of the views. It should not be too hard to migrate from version 1.0 to 2.0 if you have not touched your views or you have totally rewrite them.
 
-These are the issues you must consider in your migration:
+These are the issues you must consider in your upgrade:
 
 # Database migrations
 
-* Run `rake social_stream:migrations:update` to copy missing migrations to your application and migrate using `rake db:migrate`
+* Run `rake social_stream:migrations:update` in order to copy new migrations to your application and migrate using `rake db:migrate`
 
 # Avatars for Rails
 
-Avatars have received an important refactorization. Support for multiple avatars have been dropped, saving the number of database queries
+Avatars have received an important refactorization. Support for multiple avatars have been dropped, saving in the number of database queries
 
 * Check your `config/initializers/avatars_for_rails.rb` if it exists in your application, and compare it with https://github.com/ging/avatars_for_rails/blob/master/lib/generators/avatars_for_rails/templates/initializer.rb
 * After running the migrations, you avatars will move to a new location inside the `public/` directory
