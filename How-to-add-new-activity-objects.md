@@ -15,4 +15,5 @@ For adding new features on social_stream, remember:
 * All activity object models should `include SocialStream::Models::Object` and include an `activity_object_id` integer field in their table.
 
 * Include them in `config/initializers/social_stream.rb` so they are available in for forms, search engine, etc. See the application' `config/initializers/social_stream.rb` for more details.
-Once you create the activity object, it is necessary that you write some views for showing, creating, and managing the activity object. You can use the views under app/views/links in the linkser gem as reference for building your own views.
+
+* Once you create the activity object, it is necessary that you write some views for showing, creating, and managing the activity object. You can use the views under app/views/links in the linkser gem as reference for building your own views.
