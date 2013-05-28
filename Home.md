@@ -54,10 +54,6 @@ sudo apt-get install libreadline-dev  zlib1g-dev libssl-dev
 * [[Social Stream Database schema]] include full-features (documents, events and chat)
 * [[How to integrate with an existing database schema]]
 
-#### Themes
-
-* [[CSS Theme]]
-
 ### Social Stream API
 
 * [[Social-Stream's API]]
