@@ -21,7 +21,7 @@ For adding new features on social_stream, remember:
   * Finally, you must create the appropiate views. You can use the views under  in the linkser gem as reference for building your own views: https://github.com/ging/social_stream/tree/master/linkser/app/views/links
     Current views are:
       * `app/views/my_objects/_timeline.html.erb` shows the object in the activities timeline
+      * `app/views/my_objects/_my_object.erb` the object in the repository
       * `app/views/my_objects/_quick_search_result.html.erb` the object in the search hints from the header
       * `app/views/my_objects/_search_result.html.erb` the object in the full search result
-      * `app/views/my_objects/_my_object.erb` the object in the repository
 
