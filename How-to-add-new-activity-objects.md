@@ -12,9 +12,9 @@ Besides, some aspects can be customized in the file `config/initializers/social_
 
 For adding new features on social_stream, remember:
 
-* All activity object models should `include SocialStream::Models::Object` and include an `activity_object_id` integer field in their table.
+* All activity object models should `include SocialStream::Models::Object`, include an `activity_object_id` integer field in their table and you need to add them to the `config/initializers/social_stream.rb`, at least in the `config.objects` section.
 
-* If you want to create new object from the wall input, you must add the object to `config/initializers/social_stream.rb` and create a view in `app/views/my_models/_new_activity.html.erb`. Take a look at linkser example at https://github.com/ging/social_stream/blob/master/linkser/app/views/links/_new_activity.html.erb
+* If you want to create new object from the wall input, you must add the object to the `config.activity_forms` section in `config/initializers/social_stream.rb`, and create a view in `app/views/my_models/_new_activity.html.erb`. Take a look at linkser example at https://github.com/ging/social_stream/blob/master/linkser/app/views/links/_new_activity.html.erb. If you don't want to use the wall input to create your object, then you should not add your object to this section.
 
 * Once you create the activity object, it is necessary that you write some views for showing new objects in timeline, search engine, repository etc...
   * Firstly, you must include it in `config/initializers/social_stream.rb` so they are included in the views. See the application' `config/initializers/social_stream.rb` for more details.
