@@ -43,6 +43,7 @@ sudo apt-get install libreadline-dev  zlib1g-dev libssl-dev
 
 ### Internal programming
 
+* [Get started with Social Stream](http://social-stream.dit.upm.es/started/)
 * [[How to change controllers, models, views, assets and locales]]
 * [[How to add new activity objects]]
 * [[Documents' paths]]
