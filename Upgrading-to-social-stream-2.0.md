@@ -11,7 +11,7 @@ These are the issues you must consider in your upgrade:
 Avatars have received an important refactorization. Support for multiple avatars have been dropped, saving in the number of database queries
 
 * Check your `config/initializers/avatars_for_rails.rb` if it exists in your application, and compare it with https://github.com/ging/avatars_for_rails/blob/master/lib/generators/avatars_for_rails/templates/initializer.rb
-* After running the migrations, you avatars will move to a new location inside the `public/` directory
+* After running the migrations, your avatars will move to a new location inside the `public/` directory
 
 # Fix paperclip attachments
 
