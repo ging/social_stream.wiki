@@ -56,6 +56,12 @@ And run:
 
 This command will precompile your assets locally before before uploading to Heroku. You must repeat this command every time you change your assets and before deployment, because Heroku doesn't support initializing the environment during precompilation but the i18n-js gem needs it.
 
+If you find that after deployment your dev website starts producing Javascript errors like `Object [object Object] has no method 'select2'` you need to remove the precompiled assets from your dev environment by running:
+
+`rake assets:clean`
+
+This should fix the problem.
+
 **3.) Git**
 
 Git and heroku are highly related, in fact you will push a local git repository to heroku:
