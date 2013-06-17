@@ -123,3 +123,14 @@ config.action_mailer.default_url_options = { :host => 'myapp.herokuapp.com'}
 ```
 
 Otherwise some views will report a 500 error.
+
+You also should use a service such as Amazon S3 to save files and avatars. Otherwise, they will be lost across deployments. Configure your paperclip `s3_host_name` to the appropriate location in your `config/environments/production.rb`
+
+```ruby
+config.paperclip.defaults = {
+  :s3_credentials => {
+    ...
+    :s3_host_name => 'ses3-us-west-2.amazonaws.com'
+  } 
+} 
+```
