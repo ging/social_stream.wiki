@@ -52,9 +52,9 @@ Despite the instructions in contrary, make sure to set this in your config/appli
 
 And run:
 
-`rake assets:precompile`
+`rake assets:precompile RAILS_ENV=production`
 
-This command will precompile your assets locally before before uploading to Heroku. You must repeat this command every time you change your assets and before deployment, because Heroku doesn't support initializing the environment during precompilation but the i18n-js gem needs it.
+This command will precompile your assets locally before before uploading to Heroku. You must repeat this command every time you change your assets and before deployment, because Heroku doesn't support initializing the environment during precompilation but the i18n-js gem needs it. Note: replace "production" with whatever other environment your Heroku app is running in if necessary.
 
 If you find that after deployment your dev website starts producing Javascript errors like `Object [object Object] has no method 'select2'` you need to remove the precompiled assets from your dev environment by running:
 
