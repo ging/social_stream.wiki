@@ -25,6 +25,7 @@ For adding new features on social_stream, remember:
     end
 ```
   * Add the model name to `config/initializers/social_stream.rb`, at least in the `config.objects` section.
+  * Remove the line in `config/routes.rb` created for your model (e.g.`resources :myobjects`). Social Stream created the routes for you with the previous step.
   * The specific attributes of your model need to be added to the allowed_params method in your controller, in order to create and update them correctly. Like this:
 ```ruby
 class MyObjectsController < ApplicationController
